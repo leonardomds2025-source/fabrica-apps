@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Painel Exemplo</title>
+<style>
+  :root { --navy:#0F1F3D; --creme:#F4EDE1; --ouro:#C9A55C; --txt:#1B2433; }
+  * { box-sizing:border-box; margin:0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--creme); color:var(--txt);
+         padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); min-height:100vh; }
+  header { background:var(--navy); color:var(--creme); padding:20px 24px; }
+  header h1 { font-size:20px; font-weight:600; }
+  header p { opacity:.7; font-size:13px; margin-top:4px; }
+  main { padding:20px; max-width:1100px; margin:0 auto; display:grid; gap:16px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; }
+  .card { background:#fff; border-radius:14px; padding:16px; box-shadow:0 1px 3px rgba(15,31,61,.08); }
+  .kpi small { color:#6b7280; font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+  .kpi b { display:block; font-size:28px; color:var(--navy); margin-top:6px; }
+  .barras { display:flex; align-items:flex-end; gap:8px; height:160px; margin-top:12px; }
+  .barras div { flex:1; background:var(--navy); border-radius:6px 6px 0 0; position:relative; }
+  .barras div span { position:absolute; bottom:-20px; left:0; right:0; text-align:center; font-size:11px; color:#6b7280; }
+  .acoes { display:flex; flex-wrap:wrap; gap:10px; }
+  button { background:var(--navy); color:var(--creme); border:0; border-radius:10px; padding:12px 18px; font-size:15px; cursor:pointer; }
+  button.sec { background:var(--ouro); color:var(--navy); }
+  #info { font-size:13px; color:#6b7280; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Painel Exemplo</h1>
+  <p>Fábrica de Apps · app de teste</p>
+</header>
+<main>
+  <section class="kpis">
+    <div class="card kpi"><small>Avaliações</small><b id="k1">—</b></div>
+    <div class="card kpi"><small>Nota média</small><b id="k2">—</b></div>
+    <div class="card kpi"><small>Acessos neste aparelho</small><b id="k3">—</b></div>
+  </section>
+  <section class="card">
+    <strong>Volume por semana</strong>
+    <div class="barras" id="barras"></div>
+    <div style="height:20px"></div>
+  </section>
+  <section class="card">
+    <div class="acoes">
+      <button id="csv">Exportar CSV</button>
+      <button class="sec" id="novo">Gerar novos dados</button>
+    </div>
+    <p id="info" style="margin-top:10px"></p>
+  </section>
+</main>
+<script>
+  var dados = [];
+  function gerar() {
+    dados = [1,2,3,4,5,6].map(function (s) { return { semana: "S" + s, avaliacoes: 40 + Math.round(Math.random() * 60), nota: +(7 + Math.random() * 3).toFixed(1) }; });
+    desenhar();
+  }
+  function desenhar() {
+    var total = dados.reduce(function (a, d) { return a + d.avaliacoes; }, 0);
+    var media = dados.reduce(function (a, d) { return a + d.nota; }, 0) / dados.length;
+    document.getElementById("k1").textContent = total;
+    document.getElementById("k2").textContent = media.toFixed(1);
+    var max = Math.max.apply(null, dados.map(function (d) { return d.avaliacoes; }));
+    document.getElementById("barras").innerHTML = dados.map(function (d) {
+      return '<div style="height:' + (d.avaliacoes / max * 100) + '%"><span>' + d.semana + '</span></div>';
+    }).join("");
+  }
+  // Teste de persistência (localStorage)
+  try { var n = +(localStorage.getItem("acessos") || 0) + 1; localStorage.setItem("acessos", n); document.getElementById("k3").textContent = n; } catch (e) {}
+  // Teste da ponte de downloads
+  document.getElementById("csv").onclick = function () {
+    var csv = "semana;avaliacoes;nota\n" + dados.map(function (d) { return d.semana + ";" + d.avaliacoes + ";" + String(d.nota).replace(".", ","); }).join("\n");
+    var url = URL.createObjectURL(new Blob(["﻿" + csv], { type: "text/csv" }));
+    var a = document.createElement("a"); a.href = url; a.download = "painel-exemplo.csv"; a.click();
+  };
+  document.getElementById("novo").onclick = gerar;
+  document.getElementById("info").textContent = window.Capacitor ? "Rodando como app Android" : (window.__TAURI_INTERNALS__ ? "Rodando como app Windows" : "Rodando no navegador");
+  gerar();
+</script>
+</body>
+</html>

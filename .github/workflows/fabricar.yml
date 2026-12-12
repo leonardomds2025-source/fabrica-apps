@@ -1,0 +1,167 @@
+name: Fabricar App
+
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: "Pasta do app dentro de apps/ (ex.: exemplo-painel)"
+        required: true
+      alvos:
+        description: "O que gerar"
+        type: choice
+        options: [ambos, android, windows]
+        default: ambos
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fabricar-${{ github.event.inputs.app }}
+  cancel-in-progress: true
+
+env:
+  APP: ${{ github.event.inputs.app }}
+
+jobs:
+  android:
+    if: github.event.inputs.alvos != 'windows'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      versao: ${{ steps.prep.outputs.versao }}
+      nome: ${{ steps.prep.outputs.nome }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: android-actions/setup-android@v3
+
+      - name: Preparar painel
+        id: prep
+        run: node fabrica/preparar.mjs "$APP" android
+
+      - name: Montar projeto Android (Capacitor)
+        working-directory: ${{ steps.prep.outputs.pasta }}
+        env:
+          COR: ${{ steps.prep.outputs.cor }}
+        run: |
+          npm install --no-audit --no-fund
+          npx cap add android
+          npx capacitor-assets generate --android --iconBackgroundColor "$COR" --splashBackgroundColor "$COR"
+          npx cap sync android
+
+      - name: Versão do app
+        working-directory: ${{ steps.prep.outputs.pasta }}/android
+        env:
+          VERSAO: ${{ steps.prep.outputs.versao }}
+        run: |
+          sed -i -E "s/versionCode [0-9]+/versionCode ${GITHUB_RUN_NUMBER}/; s/versionName \"[^\"]*\"/versionName \"${VERSAO}\"/" app/build.gradle
+          grep -E "versionCode|versionName" app/build.gradle
+
+      - name: Compilar APK
+        working-directory: ${{ steps.prep.outputs.pasta }}/android
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KEYSTORE_SENHA: ${{ secrets.ANDROID_KEYSTORE_SENHA }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          VERSAO: ${{ steps.prep.outputs.versao }}
+        run: |
+          chmod +x gradlew
+          mkdir -p "$GITHUB_WORKSPACE/saida"
+          SAIDA="$GITHUB_WORKSPACE/saida/${APP}-${VERSAO}-android.apk"
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "🔐 Assinando com a chave da fábrica"
+            ./gradlew assembleRelease --no-daemon
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/fabrica.jks"
+            BT=$(ls -d "$ANDROID_SDK_ROOT"/build-tools/* | sort -V | tail -1)
+            "$BT/zipalign" -f -p 4 app/build/outputs/apk/release/app-release-unsigned.apk "$RUNNER_TEMP/alinhado.apk"
+            "$BT/apksigner" sign --ks "$RUNNER_TEMP/fabrica.jks" --ks-pass env:KEYSTORE_SENHA \
+              --ks-key-alias "$KEY_ALIAS" --out "$SAIDA" "$RUNNER_TEMP/alinhado.apk"
+            "$BT/apksigner" verify "$SAIDA"
+          else
+            echo "⚠ Sem chave configurada: gerando APK de teste (debug)"
+            ./gradlew assembleDebug --no-daemon
+            cp app/build/outputs/apk/debug/app-debug.apk "$SAIDA"
+          fi
+          ls -lh "$GITHUB_WORKSPACE/saida"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: saida/*.apk
+
+  windows:
+    if: github.event.inputs.alvos != 'android'
+    runs-on: windows-latest
+    timeout-minutes: 40
+    outputs:
+      versao: ${{ steps.prep.outputs.versao }}
+      nome: ${{ steps.prep.outputs.nome }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: build/${{ github.event.inputs.app }}/windows/src-tauri -> target
+
+      - name: Preparar painel
+        id: prep
+        shell: bash
+        run: node fabrica/preparar.mjs "$APP" windows
+
+      - name: Compilar instalador (Tauri)
+        shell: bash
+        working-directory: ${{ steps.prep.outputs.pasta }}
+        env:
+          VERSAO: ${{ steps.prep.outputs.versao }}
+        run: |
+          npm install --no-audit --no-fund
+          npx tauri icon app-icon.png
+          npx tauri build
+          mkdir -p "$GITHUB_WORKSPACE/saida"
+          B=src-tauri/target/release/bundle
+          cp $B/nsis/*.exe "$GITHUB_WORKSPACE/saida/${APP}-${VERSAO}-windows-setup.exe"
+          cp $B/msi/*.msi  "$GITHUB_WORKSPACE/saida/${APP}-${VERSAO}-windows.msi"
+          ls -lh "$GITHUB_WORKSPACE/saida"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: saida/*
+
+  publicar:
+    needs: [android, windows]
+    if: always() && !cancelled() && (needs.android.result == 'success' || needs.windows.result == 'success')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: saida, merge-multiple: true }
+
+      - name: Criar Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSAO: ${{ needs.android.outputs.versao || needs.windows.outputs.versao }}
+          NOME: ${{ needs.android.outputs.nome || needs.windows.outputs.nome }}
+          R_ANDROID: ${{ needs.android.result }}
+          R_WINDOWS: ${{ needs.windows.result }}
+        run: |
+          TAG="${APP}-v${VERSAO}-b${GITHUB_RUN_NUMBER}"
+          {
+            echo "## ${NOME} — v${VERSAO}"
+            echo
+            echo "| Plataforma | Status |"
+            echo "|---|---|"
+            echo "| Android | ${R_ANDROID} |"
+            echo "| Windows | ${R_WINDOWS} |"
+            echo
+            echo "**Android:** baixe o .apk no celular e permita instalar de fontes desconhecidas."
+            echo
+            echo "**Windows:** rode o -setup.exe. Se aparecer o aviso do SmartScreen, clique em Mais informações → Executar assim mesmo."
+          } > notas.md
+          gh release create "$TAG" saida/* --repo "$GITHUB_REPOSITORY" \
+            --title "${NOME} v${VERSAO} (build ${GITHUB_RUN_NUMBER})" --notes-file notas.md
+          echo "📦 https://github.com/${GITHUB_REPOSITORY}/releases/tag/${TAG}" >> "$GITHUB_STEP_SUMMARY"
