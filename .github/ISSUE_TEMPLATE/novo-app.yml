@@ -1,0 +1,30 @@
+name: Novo app
+description: Solicitar o empacotamento de um painel HTML
+title: "[App] "
+labels: [novo-app]
+body:
+  - type: input
+    id: nome
+    attributes: { label: Nome do app, placeholder: Painel de Retenção }
+    validations: { required: true }
+  - type: input
+    id: pasta
+    attributes: { label: Pasta em apps/, placeholder: painel-retencao }
+    validations: { required: true }
+  - type: dropdown
+    id: alvos
+    attributes:
+      label: Plataformas
+      options: [Android e Windows, Somente Android, Somente Windows]
+    validations: { required: true }
+  - type: input
+    id: cliente
+    attributes: { label: Cliente / uso, placeholder: Uso próprio }
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist do painel
+      options:
+        - label: Funciona offline (sem CDN)
+        - label: Layout responsivo para celular
+        - label: Ícone PNG quadrado (1024 px)

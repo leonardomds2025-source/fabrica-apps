@@ -1,0 +1,17 @@
+name: Problema em um app
+description: Reportar falha em um app já fabricado
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: input
+    id: app
+    attributes: { label: App e versão, placeholder: painel-exemplo 1.0.0 }
+    validations: { required: true }
+  - type: dropdown
+    id: plataforma
+    attributes: { label: Plataforma, options: [Android, Windows, Ambas] }
+    validations: { required: true }
+  - type: textarea
+    id: descricao
+    attributes: { label: O que aconteceu e como reproduzir }
+    validations: { required: true }
