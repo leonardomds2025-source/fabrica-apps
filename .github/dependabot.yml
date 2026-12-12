@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    labels: [dependencias]
+  - package-ecosystem: npm
+    directory: /fabrica/capacitor
+    schedule: { interval: monthly }
+    labels: [dependencias]
+    groups:
+      capacitor:
+        patterns: ["@capacitor/*"]

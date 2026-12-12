@@ -1,0 +1,32 @@
+name: Validar
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+
+      - name: Validar todos os apps (android + windows)
+        run: |
+          set -e
+          for d in apps/*/; do
+            app=$(basename "$d")
+            echo "::group::$app"
+            node fabrica/preparar.mjs "$app" android
+            node fabrica/preparar.mjs "$app" windows
+            echo "::endgroup::"
+          done
+
+      - name: Verificar scripts shell
+        run: shellcheck fabrica/*.sh
+
+      - name: Verificar JavaScript
+        run: node --check fabrica/preparar.mjs && node --check fabrica/ponte-download.js
