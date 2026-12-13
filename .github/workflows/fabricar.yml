@@ -105,14 +105,14 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - uses: dtolnay/rust-toolchain@stable
-      - uses: Swatinem/rust-cache@v2
-        with:
-          workspaces: build/${{ github.event.inputs.app }}/windows/src-tauri -> target
-
       - name: Preparar painel
         id: prep
         shell: bash
         run: node fabrica/preparar.mjs "$APP" windows
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: build/${{ github.event.inputs.app }}/windows/src-tauri -> target
 
       - name: Compilar instalador (Tauri)
         shell: bash

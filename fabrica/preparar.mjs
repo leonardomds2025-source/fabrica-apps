@@ -3,9 +3,10 @@
 // Uso: node fabrica/preparar.mjs <pasta-do-app> <android|windows>
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 const [, , app, alvo] = process.argv;
-const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ORIGEM = path.join(RAIZ, "apps", app || "");
 const DESTINO = path.join(RAIZ, "build", app || "", alvo || "");
 
