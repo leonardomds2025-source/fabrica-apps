@@ -87,7 +87,7 @@ jobs:
           fi
           ls -lh "$GITHUB_WORKSPACE/saida"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: android
           path: saida/*.apk
@@ -128,7 +128,7 @@ jobs:
           cp $B/msi/*.msi  "$GITHUB_WORKSPACE/saida/${APP}-${VERSAO}-windows.msi"
           ls -lh "$GITHUB_WORKSPACE/saida"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: windows
           path: saida/*
