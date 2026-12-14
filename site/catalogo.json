@@ -1,7 +1,7 @@
 {
   "laboratorio": "Laboratório Leonardo Miguel",
   "repositorio": "leonardomds2025-source/fabrica-apps",
-  "gerado_em": "2026-12-14T02:13:46.312Z",
+  "gerado_em": "2026-12-14T02:26:29.185Z",
   "apps": [
     {
       "pasta": "exemplo-painel",
@@ -11,29 +11,53 @@
       "cor": "#1F2550",
       "icone": "icones/exemplo-painel.png",
       "status": "publicado",
-      "publicado_em": "2026-12-14T00:06:20Z",
+      "publicado_em": "2026-12-14T02:26:28Z",
       "versao_publicada": "1.1.0",
-      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/exemplo-painel-v1.1.0-b3",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/exemplo-painel-v1.1.0-b4",
       "downloads": {
         "android": {
           "arquivo": "exemplo-painel-1.1.0-android.apk",
-          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b3/exemplo-painel-1.1.0-android.apk",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b4/exemplo-painel-1.1.0-android.apk",
           "mb": 5.7
         },
         "windows": {
           "arquivo": "exemplo-painel-1.1.0-windows-setup.exe",
-          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b3/exemplo-painel-1.1.0-windows-setup.exe",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b4/exemplo-painel-1.1.0-windows-setup.exe",
           "mb": 1.2
         },
         "windows-msi": {
           "arquivo": "exemplo-painel-1.1.0-windows.msi",
-          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b3/exemplo-painel-1.1.0-windows.msi",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b4/exemplo-painel-1.1.0-windows.msi",
           "mb": 1.6
         }
       }
     }
   ],
   "historico": [
+    {
+      "app": "exemplo-painel",
+      "versao": "1.1.0",
+      "build": 4,
+      "publicado_em": "2026-12-14T02:26:28Z",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/exemplo-painel-v1.1.0-b4",
+      "arquivos": [
+        {
+          "nome": "exemplo-painel-1.1.0-android.apk",
+          "mb": 5.7,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b4/exemplo-painel-1.1.0-android.apk"
+        },
+        {
+          "nome": "exemplo-painel-1.1.0-windows-setup.exe",
+          "mb": 1.2,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b4/exemplo-painel-1.1.0-windows-setup.exe"
+        },
+        {
+          "nome": "exemplo-painel-1.1.0-windows.msi",
+          "mb": 1.6,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b4/exemplo-painel-1.1.0-windows.msi"
+        }
+      ]
+    },
     {
       "app": "exemplo-painel",
       "versao": "1.1.0",
@@ -84,6 +108,14 @@
     }
   ],
   "esteira": [
+    {
+      "numero": 4,
+      "status": "completed",
+      "resultado": "success",
+      "inicio": "2026-12-14T02:23:24Z",
+      "fim": "2026-12-14T02:26:29.433Z",
+      "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49198072005"
+    },
     {
       "numero": 3,
       "status": "completed",
