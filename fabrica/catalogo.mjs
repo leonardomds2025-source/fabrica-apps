@@ -67,6 +67,50 @@ for (const pasta of fs.readdirSync(path.join(RAIZ, "apps")).sort()) {
   });
 }
 
-const catalogo = { laboratorio: "Laboratório Leonardo Miguel", repositorio: REPO, gerado_em: new Date().toISOString(), apps };
+// Histórico de todas as versões publicadas (para a central)
+const pastas = new Set(apps.map((a) => a.pasta));
+const historico = lista
+  .filter((r) => !r.draft)
+  .map((r) => {
+    const m = r.tag_name.match(/^(.+)-v([\d.]+)-b(\d+)$/) || [];
+    return {
+      app: m[1] || r.tag_name,
+      versao: m[2] || null,
+      build: m[3] ? Number(m[3]) : null,
+      publicado_em: r.published_at,
+      release: r.html_url,
+      arquivos: (r.assets || []).map((a) => ({ nome: a.name, mb: +(a.size / 1048576).toFixed(1), url: a.browser_download_url })),
+    };
+  })
+  .filter((h) => pastas.has(h.app))
+  .sort((a, b) => new Date(b.publicado_em) - new Date(a.publicado_em))
+  .slice(0, 50);
+
+// Últimas execuções da esteira
+async function esteira() {
+  if (!TOKEN) return [];
+  const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/fabricar.yml/runs?per_page=10`, {
+    headers: { Authorization: `Bearer ${TOKEN}`, Accept: "application/vnd.github+json" },
+  });
+  if (!r.ok) { console.warn(`⚠ Execuções indisponíveis (${r.status})`); return []; }
+  const j = await r.json();
+  return (j.workflow_runs || []).map((w) => ({
+    numero: w.run_number,
+    status: w.status,
+    resultado: w.conclusion,
+    inicio: w.run_started_at || w.created_at,
+    fim: w.updated_at,
+    url: w.html_url,
+  }));
+}
+
+const catalogo = {
+  laboratorio: "Laboratório Leonardo Miguel",
+  repositorio: REPO,
+  gerado_em: new Date().toISOString(),
+  apps,
+  historico,
+  esteira: await esteira(),
+};
 fs.writeFileSync(path.join(SITE, "catalogo.json"), JSON.stringify(catalogo, null, 2) + "\n");
 console.log(`✔ Catálogo: ${apps.length} app(s), ${apps.filter((a) => a.release).length} publicado(s)`);
