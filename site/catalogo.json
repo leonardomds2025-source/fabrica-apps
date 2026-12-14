@@ -1,7 +1,7 @@
 {
   "laboratorio": "Laboratório Leonardo Miguel",
   "repositorio": "leonardomds2025-source/fabrica-apps",
-  "gerado_em": "2026-12-14T00:00:25.945Z",
+  "gerado_em": "2026-12-14T00:06:21.192Z",
   "apps": [
     {
       "pasta": "exemplo-painel",
@@ -10,11 +10,27 @@
       "versao": "1.1.0",
       "cor": "#1F2550",
       "icone": "icones/exemplo-painel.png",
-      "status": "em preparo",
-      "publicado_em": null,
-      "versao_publicada": null,
-      "release": null,
-      "downloads": {}
+      "status": "publicado",
+      "publicado_em": "2026-12-14T00:06:20Z",
+      "versao_publicada": "1.1.0",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/exemplo-painel-v1.1.0-b3",
+      "downloads": {
+        "android": {
+          "arquivo": "exemplo-painel-1.1.0-android.apk",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b3/exemplo-painel-1.1.0-android.apk",
+          "mb": 5.7
+        },
+        "windows": {
+          "arquivo": "exemplo-painel-1.1.0-windows-setup.exe",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b3/exemplo-painel-1.1.0-windows-setup.exe",
+          "mb": 1.2
+        },
+        "windows-msi": {
+          "arquivo": "exemplo-painel-1.1.0-windows.msi",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/exemplo-painel-v1.1.0-b3/exemplo-painel-1.1.0-windows.msi",
+          "mb": 1.6
+        }
+      }
     }
   ]
 }
