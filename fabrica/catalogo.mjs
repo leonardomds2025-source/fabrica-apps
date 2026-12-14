@@ -1,0 +1,72 @@
+#!/usr/bin/env node
+// Laboratório Leonardo Miguel — gera o catálogo da vitrine (site/catalogo.json).
+// Lê apps/*/app.json e, quando há GITHUB_TOKEN, a última Release de cada app.
+// Uso: node fabrica/catalogo.mjs   (no Actions: GITHUB_TOKEN e GITHUB_REPOSITORY já existem)
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const SITE = path.join(RAIZ, "site");
+const REPO = process.env.GITHUB_REPOSITORY || "leonardomds2025-source/fabrica-apps";
+const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "";
+
+async function releases() {
+  if (!TOKEN) return [];
+  const todas = [];
+  for (let pag = 1; pag <= 5; pag++) {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/releases?per_page=100&page=${pag}`, {
+      headers: { Authorization: `Bearer ${TOKEN}`, Accept: "application/vnd.github+json" },
+    });
+    if (!r.ok) { console.warn(`⚠ Releases indisponíveis (${r.status})`); return todas; }
+    const lote = await r.json();
+    todas.push(...lote);
+    if (lote.length < 100) break;
+  }
+  return todas;
+}
+
+const plataforma = (nome) =>
+  nome.endsWith(".apk") ? "android" : nome.endsWith("-setup.exe") ? "windows" : nome.endsWith(".msi") ? "windows-msi" : null;
+
+const lista = await releases();
+fs.mkdirSync(path.join(SITE, "icones"), { recursive: true });
+
+const apps = [];
+for (const pasta of fs.readdirSync(path.join(RAIZ, "apps")).sort()) {
+  const arq = path.join(RAIZ, "apps", pasta, "app.json");
+  if (!fs.existsSync(arq)) continue;
+  const cfg = JSON.parse(fs.readFileSync(arq, "utf8"));
+
+  const iconeApp = path.join(RAIZ, "apps", pasta, cfg.icone || "icon.png");
+  const icone = fs.existsSync(iconeApp) ? iconeApp : path.join(RAIZ, "marca", "icone-app-1024.png");
+  fs.copyFileSync(icone, path.join(SITE, "icones", `${pasta}.png`));
+
+  const rel = lista
+    .filter((r) => !r.draft && r.tag_name.startsWith(`${pasta}-v`))
+    .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))[0];
+
+  const downloads = {};
+  for (const a of rel?.assets || []) {
+    const p = plataforma(a.name);
+    if (p) downloads[p] = { arquivo: a.name, url: a.browser_download_url, mb: +(a.size / 1048576).toFixed(1) };
+  }
+
+  apps.push({
+    pasta,
+    nome: cfg.nome,
+    descricao: cfg.descricao || "",
+    versao: cfg.versao,
+    cor: cfg.cor || "#1F2550",
+    icone: `icones/${pasta}.png`,
+    status: rel ? "publicado" : "em preparo",
+    publicado_em: rel?.published_at || null,
+    versao_publicada: rel ? (rel.tag_name.match(/-v([\d.]+)/) || [])[1] || null : null,
+    release: rel?.html_url || null,
+    downloads,
+  });
+}
+
+const catalogo = { laboratorio: "Laboratório Leonardo Miguel", repositorio: REPO, gerado_em: new Date().toISOString(), apps };
+fs.writeFileSync(path.join(SITE, "catalogo.json"), JSON.stringify(catalogo, null, 2) + "\n");
+console.log(`✔ Catálogo: ${apps.length} app(s), ${apps.filter((a) => a.release).length} publicado(s)`);

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Laboratório Leonardo Miguel</title>
+<meta name="description" content="Onde nascem as ferramentas Leonardo Miguel: apps para Android e Windows.">
+<meta name="theme-color" content="#1F2550">
+<link rel="icon" type="image/svg+xml" href="marca/favicon-32.svg">
+<link rel="apple-touch-icon" href="marca/favicon-64.png">
+<style>
+  :root {
+    --indigo:#1F2550; --tinta:#14172E; --creme:#F7F5F0; --ardosia:#5D6690;
+    --nevoa:#A9AEC0; --linha:#E6E1D6; --branco:#FFFFFF;
+    --raio:16px;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { -webkit-text-size-adjust:100%; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    background:var(--creme); color:var(--tinta); line-height:1.5; min-height:100vh;
+    display:flex; flex-direction:column;
+  }
+  a { color:inherit; }
+
+  /* Capa */
+  .capa { background:var(--indigo); color:var(--creme); padding: calc(28px + env(safe-area-inset-top)) 0 0; position:relative; overflow:hidden; }
+  .capa::after { /* rosa dos ventos sutil ao fundo */
+    content:""; position:absolute; right:-120px; top:-80px; width:420px; height:420px; border-radius:50%;
+    border:1px solid rgba(247,245,240,.08); box-shadow: 0 0 0 40px rgba(247,245,240,.03), 0 0 0 80px rgba(247,245,240,.02);
+    pointer-events:none;
+  }
+  .wrap { width:min(1080px, 100% - 40px); margin:0 auto; }
+  .logo { height:44px; width:auto; display:block; }
+  .capa h1 { font-size: clamp(30px, 6vw, 46px); font-weight:650; letter-spacing:-.02em; margin-top:44px; line-height:1.1; }
+  .capa p.sub { color:var(--nevoa); font-size: clamp(15px, 2.4vw, 18px); margin-top:10px; max-width:560px; }
+  .numeros { display:flex; gap:28px; margin-top:32px; padding:20px 0 26px; border-top:1px solid rgba(247,245,240,.12); flex-wrap:wrap; }
+  .numeros div b { display:block; font-size:26px; font-weight:650; color:var(--creme); font-variant-numeric:tabular-nums; }
+  .numeros div span { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--nevoa); }
+
+  /* Catálogo */
+  main { flex:1; padding:36px 0 48px; }
+  .cabeca { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:18px; flex-wrap:wrap; }
+  .cabeca h2 { font-size:20px; font-weight:650; color:var(--indigo); }
+  .cabeca small { color:var(--ardosia); font-size:13px; }
+  .grade { display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:16px; }
+
+  .app { background:var(--branco); border:1px solid var(--linha); border-radius:var(--raio); padding:20px; display:flex; flex-direction:column; gap:16px; }
+  .app header { display:flex; gap:14px; align-items:center; }
+  .app img { width:56px; height:56px; border-radius:14px; flex:none; }
+  .app h3 { font-size:17px; font-weight:650; color:var(--tinta); line-height:1.25; }
+  .app .desc { color:var(--ardosia); font-size:14px; margin-top:2px; }
+  .meta { display:flex; gap:8px; flex-wrap:wrap; font-size:12px; }
+  .tag { padding:3px 10px; border-radius:999px; background:var(--creme); color:var(--indigo); border:1px solid var(--linha); font-variant-numeric:tabular-nums; }
+  .tag.ok { background:var(--indigo); color:var(--creme); border-color:var(--indigo); }
+  .tag.prep { color:var(--ardosia); }
+
+  .baixar { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:auto; }
+  .btn { display:flex; align-items:center; justify-content:center; gap:8px; text-decoration:none; font-size:14px; font-weight:600;
+         padding:11px 12px; border-radius:12px; border:1.5px solid var(--indigo); color:var(--indigo); background:transparent; min-height:44px; }
+  .btn.cheio { background:var(--indigo); color:var(--creme); }
+  .btn svg { width:18px; height:18px; flex:none; }
+  .btn small { font-weight:400; opacity:.75; font-size:12px; white-space:nowrap; }
+  .btn[aria-disabled="true"] { opacity:.35; pointer-events:none; border-style:dashed; }
+  .btn:focus-visible { outline:3px solid var(--ardosia); outline-offset:2px; }
+  .extra { display:flex; justify-content:space-between; font-size:13px; color:var(--ardosia); }
+  .extra a { text-decoration:underline; text-underline-offset:3px; }
+
+  .vazio, .erro { background:var(--branco); border:1px dashed var(--nevoa); border-radius:var(--raio); padding:28px; text-align:center; color:var(--ardosia); }
+  .aviso { margin-top:22px; font-size:13px; color:var(--ardosia); display:flex; gap:8px; align-items:flex-start; }
+  .aviso svg { width:16px; height:16px; flex:none; margin-top:2px; }
+
+  /* Rodapé: assinatura colorida (modo pessoal) */
+  footer { border-top:1px solid var(--linha); padding:24px 0 calc(28px + env(safe-area-inset-bottom)); }
+  footer .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  footer img { height:30px; width:auto; display:block; }
+  footer small { color:var(--ardosia); font-size:12px; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .app { transition: transform .15s ease, box-shadow .15s ease; }
+    .app:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(31,37,80,.08); }
+  }
+</style>
+</head>
+<body>
+
+<section class="capa">
+  <div class="wrap">
+    <img class="logo" src="marca/logo-horizontal-negativo.svg" alt="Leonardo Miguel — Direção que gera evolução">
+    <h1>Laboratório</h1>
+    <p class="sub">A maternidade das ferramentas Leonardo Miguel. Cada painel nasce aqui e sai pronto para o celular e para o computador.</p>
+    <div class="numeros" aria-live="polite">
+      <div><b id="n-apps">—</b><span>Ferramentas</span></div>
+      <div><b id="n-pub">—</b><span>Publicadas</span></div>
+      <div><b id="n-data">—</b><span>Última entrega</span></div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <div class="wrap">
+    <div class="cabeca">
+      <h2>Catálogo</h2>
+      <small id="atualizado"></small>
+    </div>
+    <div class="grade" id="grade" aria-busy="true"></div>
+    <p class="aviso">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      <span>Downloads com acesso restrito: entre no GitHub com a conta do laboratório para baixar.</span>
+    </p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="marca/assinatura-rodape-cor.svg" alt="Leo Miguel — Direção que gera evolução">
+    <small>Laboratório pessoal · Android e Windows</small>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var ICONE_ANDROID = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>';
+  var ICONE_WINDOWS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>';
+
+  function esc(t) { return String(t == null ? "" : t).replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
+  function data(iso) { return iso ? new Date(iso).toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" }) : "—"; }
+
+  function botao(d, rotulo, icone, cheio) {
+    if (!d) return '<a class="btn" aria-disabled="true">' + icone + rotulo + '</a>';
+    return '<a class="btn' + (cheio ? ' cheio' : '') + '" href="' + esc(d.url) + '" rel="noopener">' + icone + rotulo + ' <small>' + d.mb + ' MB</small></a>';
+  }
+
+  function card(a) {
+    var pub = a.status === "publicado";
+    var d = a.downloads || {};
+    return '<article class="app">' +
+      '<header><img src="' + esc(a.icone) + '" alt="" loading="lazy" width="56" height="56">' +
+      '<div><h3>' + esc(a.nome) + '</h3>' + (a.descricao ? '<p class="desc">' + esc(a.descricao) + '</p>' : '') + '</div></header>' +
+      '<div class="meta">' +
+        '<span class="tag ' + (pub ? 'ok' : 'prep') + '">' + (pub ? 'Publicado' : 'Em preparo') + '</span>' +
+        '<span class="tag">v' + esc(a.versao_publicada || a.versao) + '</span>' +
+        (pub ? '<span class="tag">' + data(a.publicado_em) + '</span>' : '') +
+      '</div>' +
+      '<div class="baixar">' + botao(d.android, "Android", ICONE_ANDROID, true) + botao(d.windows, "Windows", ICONE_WINDOWS, false) + '</div>' +
+      '<div class="extra"><span>' + (d["windows-msi"] ? '<a href="' + esc(d["windows-msi"].url) + '" rel="noopener">Instalador .msi</a>' : '&nbsp;') + '</span>' +
+        (a.release ? '<a href="' + esc(a.release) + '" rel="noopener">Notas da versão</a>' : '') + '</div>' +
+    '</article>';
+  }
+
+  var grade = document.getElementById("grade");
+  fetch("catalogo.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (c) {
+      var apps = c.apps || [];
+      var pubs = apps.filter(function (a) { return a.status === "publicado"; });
+      var ultima = pubs.map(function (a) { return a.publicado_em; }).sort().pop();
+      document.getElementById("n-apps").textContent = apps.length;
+      document.getElementById("n-pub").textContent = pubs.length;
+      document.getElementById("n-data").textContent = ultima ? data(ultima) : "—";
+      document.getElementById("atualizado").textContent = "Atualizado em " + data(c.gerado_em);
+      apps.sort(function (a, b) { return (b.publicado_em || "").localeCompare(a.publicado_em || ""); });
+      grade.innerHTML = apps.length ? apps.map(card).join("") : '<div class="vazio">Nenhuma ferramenta no laboratório ainda.</div>';
+    })
+    .catch(function () { grade.innerHTML = '<div class="erro">Não foi possível carregar o catálogo agora. Tente novamente em instantes.</div>'; })
+    .finally(function () { grade.setAttribute("aria-busy", "false"); });
+})();
+</script>
+</body>
+</html>
