@@ -93,9 +93,9 @@
       <img class="logo" src="marca/logo-horizontal-negativo.svg" alt="Leonardo Miguel — Direção que gera evolução">
       <a class="ir-central" href="central">Central</a>
     </div>
-    <h1>Laboratório</h1>
-    <p class="sub">A maternidade das ferramentas Leonardo Miguel. Cada painel nasce aqui e sai pronto para o celular e para o computador.</p>
-    <div class="numeros" aria-live="polite">
+    <h1 data-revelar style="--i:0">Laboratório</h1>
+    <p class="sub" data-revelar style="--i:1">A maternidade das ferramentas Leonardo Miguel. Cada painel nasce aqui e sai pronto para o celular e para o computador.</p>
+    <div class="numeros" aria-live="polite" data-revelar style="--i:2">
       <div><b id="n-apps">—</b><span>Ferramentas</span></div>
       <div><b id="n-pub">—</b><span>Publicadas</span></div>
       <div><b id="n-data">—</b><span>Última entrega</span></div>
@@ -105,11 +105,11 @@
 
 <main>
   <div class="wrap">
-    <div class="cabeca">
+    <div class="cabeca" data-revelar style="--i:3">
       <h2>Catálogo</h2>
       <small id="atualizado"></small>
     </div>
-    <div class="grade" id="grade" aria-busy="true"></div>
+    <div class="grade" id="grade" aria-busy="true"><div class="app carregando" style="min-height:220px" aria-hidden="true"></div></div>
     <p class="aviso">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
       <span>Downloads com acesso restrito: entre no GitHub com a conta do laboratório para baixar.</span>
@@ -124,6 +124,7 @@
   </div>
 </footer>
 
+<script src="js/movimento.js"></script>
 <script>
 (function () {
   var ICONE_ANDROID = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>';
@@ -137,11 +138,11 @@
     return '<a class="btn' + (cheio ? ' cheio' : '') + '" href="' + esc(d.url) + '" rel="noopener">' + icone + rotulo + ' <small>' + d.mb + ' MB</small></a>';
   }
 
-  function card(a) {
+  function card(a, i) {
     var pub = a.status === "publicado";
     var d = a.downloads || {};
-    return '<article class="app">' +
-      '<header><img src="' + esc(a.icone) + '" alt="" loading="lazy" width="56" height="56">' +
+    return '<article class="app" data-revelar style="--i:' + (4 + i) + '">' +
+      '<header><img class="nascer" style="--i:' + (4 + i) + '" src="' + esc(a.icone) + '" alt="" width="56" height="56">' +
       '<div><h3>' + esc(a.nome) + '</h3>' + (a.descricao ? '<p class="desc">' + esc(a.descricao) + '</p>' : '') + '</div></header>' +
       '<div class="meta">' +
         '<span class="tag ' + (pub ? 'ok' : 'prep') + '">' + (pub ? 'Publicado' : 'Em preparo') + '</span>' +
@@ -161,12 +162,13 @@
       var apps = c.apps || [];
       var pubs = apps.filter(function (a) { return a.status === "publicado"; });
       var ultima = pubs.map(function (a) { return a.publicado_em; }).sort().pop();
-      document.getElementById("n-apps").textContent = apps.length;
-      document.getElementById("n-pub").textContent = pubs.length;
+      Movimento.contar(document.getElementById("n-apps"), apps.length);
+      Movimento.contar(document.getElementById("n-pub"), pubs.length);
       document.getElementById("n-data").textContent = ultima ? data(ultima) : "—";
       document.getElementById("atualizado").textContent = "Atualizado em " + data(c.gerado_em);
       apps.sort(function (a, b) { return (b.publicado_em || "").localeCompare(a.publicado_em || ""); });
       grade.innerHTML = apps.length ? apps.map(card).join("") : '<div class="vazio">Nenhuma ferramenta no laboratório ainda.</div>';
+      Movimento.revelar(grade);
     })
     .catch(function () { grade.innerHTML = '<div class="erro">Não foi possível carregar o catálogo agora. Tente novamente em instantes.</div>'; })
     .finally(function () { grade.setAttribute("aria-busy", "false"); });
