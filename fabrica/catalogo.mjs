@@ -94,14 +94,19 @@ async function esteira() {
   });
   if (!r.ok) { console.warn(`⚠ Execuções indisponíveis (${r.status})`); return []; }
   const j = await r.json();
-  return (j.workflow_runs || []).map((w) => ({
-    numero: w.run_number,
-    status: w.status,
-    resultado: w.conclusion,
-    inicio: w.run_started_at || w.created_at,
-    fim: w.updated_at,
-    url: w.html_url,
-  }));
+  const atual = String(process.env.GITHUB_RUN_ID || "");
+  return (j.workflow_runs || []).map((w) => {
+    // A execução que está gerando este catálogo chegou à publicação: registra como concluída com sucesso.
+    const esta = atual && String(w.id) === atual;
+    return {
+      numero: w.run_number,
+      status: esta ? "completed" : w.status,
+      resultado: esta ? "success" : w.conclusion,
+      inicio: w.run_started_at || w.created_at,
+      fim: esta ? new Date().toISOString() : w.updated_at,
+      url: w.html_url,
+    };
+  });
 }
 
 const catalogo = {

@@ -24,6 +24,26 @@ env:
   APP: ${{ github.event.inputs.app }}
 
 jobs:
+  anunciar:
+    name: anunciar
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Avisar a central (fabricando)
+        env:
+          ESTADO: fabricando
+        run: |
+          node fabrica/status.mjs fabricando
+          git config user.name "Laboratório Leonardo Miguel"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/status.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "status: ${APP} ${ESTADO} (build ${GITHUB_RUN_NUMBER})"
+          for t in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 4; done
+
   android:
     if: github.event.inputs.alvos != 'windows'
     runs-on: ubuntu-latest
@@ -183,3 +203,26 @@ jobs:
           if git diff --cached --quiet; then echo "Catálogo sem mudanças"; exit 0; fi
           git commit -m "catálogo: ${APP} v${VERSAO}"
           for t in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+
+  encerrar:
+    name: encerrar
+    needs: [anunciar, android, windows, publicar]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Avisar a central (resultado)
+        env:
+          ESTADO: ${{ needs.publicar.result == 'success' && 'sucesso' || 'falha' }}
+        run: |
+          git pull -q --rebase origin main || true
+          node fabrica/status.mjs "$ESTADO"
+          git config user.name "Laboratório Leonardo Miguel"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/status.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "status: ${APP} ${ESTADO} (build ${GITHUB_RUN_NUMBER})"
+          for t in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 4; done

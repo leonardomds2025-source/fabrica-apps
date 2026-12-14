@@ -78,6 +78,12 @@
   .check li::before { content:"○ "; color:var(--indigo); }
 
   .vazio { color:var(--ardosia); font-size:14px; padding:6px 0; }
+  #cena { max-width:780px; margin:0 auto; }
+  .legenda { justify-content:center; text-align:center; font-size:13px; color:var(--ardosia); margin:10px 0 6px; display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .legenda a { text-underline-offset:3px; }
+  #cena-ao-vivo { display:inline-flex; align-items:center; gap:6px; }
+  #cena-ao-vivo.on::before { content:""; width:8px; height:8px; border-radius:50%; background:#B4443B; animation:mov-vivo 1.2s ease-in-out infinite; }
+  @keyframes mov-vivo { 50% { opacity:.25; } }
   footer { padding:6px 0 calc(28px + env(safe-area-inset-bottom)); }
   footer .wrap { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; border-top:1px solid var(--linha); padding-top:18px; }
   footer img { height:28px; width:auto; display:block; }
@@ -111,13 +117,13 @@
 
 <main class="wrap">
   <section class="kpis" aria-label="Indicadores">
-    <div class="kpi"><span>Ferramentas</span><b id="k-apps">—</b><small id="k-apps-sub">&nbsp;</small></div>
-    <div class="kpi"><span>Versões entregues</span><b id="k-versoes">—</b><small id="k-versoes-sub">&nbsp;</small></div>
-    <div class="kpi"><span>Esteira</span><b id="k-taxa">—</b><small id="k-taxa-sub">&nbsp;</small></div>
-    <div class="kpi"><span>Última fabricação</span><b id="k-ultima" style="font-size:18px;line-height:1.5">—</b><small id="k-ultima-sub">&nbsp;</small></div>
+    <div class="kpi" data-revelar style="--i:0"><span>Ferramentas</span><b id="k-apps">—</b><small id="k-apps-sub">&nbsp;</small></div>
+    <div class="kpi" data-revelar style="--i:1"><span>Versões entregues</span><b id="k-versoes">—</b><small id="k-versoes-sub">&nbsp;</small></div>
+    <div class="kpi" data-revelar style="--i:2"><span>Esteira</span><b id="k-taxa">—</b><small id="k-taxa-sub">&nbsp;</small></div>
+    <div class="kpi" data-revelar style="--i:3"><span>Última fabricação</span><b id="k-ultima" style="font-size:18px;line-height:1.5">—</b><small id="k-ultima-sub">&nbsp;</small></div>
   </section>
 
-  <section aria-labelledby="t-apps">
+  <section aria-labelledby="t-apps" data-revelar style="--i:4">
     <h2 id="t-apps">Ferramentas <small>versão no repositório × versão publicada</small></h2>
     <table class="tabela-apps">
       <thead><tr><th>App</th><th>Status</th><th>Versão</th><th>Entrega</th><th>Links</th></tr></thead>
@@ -126,18 +132,20 @@
   </section>
 
   <div class="grade2">
-    <section aria-labelledby="t-hist">
+    <section aria-labelledby="t-esteira" data-revelar style="--i:5;grid-column:1/-1">
+      <h2 id="t-esteira">Esteira de fabricação <small id="cena-ao-vivo"></small></h2>
+      <div id="cena" aria-describedby="cena-legenda"></div>
+      <p id="cena-legenda" class="legenda" aria-live="polite">&nbsp;</p>
+      <div class="lista" id="esteira"><p class="vazio">Carregando…</p></div>
+    </section>
+    <section aria-labelledby="t-hist" data-revelar style="--i:6;grid-column:1/-1">
       <h2 id="t-hist">Histórico de versões</h2>
       <div class="lista" id="historico"><p class="vazio">Carregando…</p></div>
-    </section>
-    <section aria-labelledby="t-esteira">
-      <h2 id="t-esteira">Esteira de fabricação <small>últimas execuções</small></h2>
-      <div class="lista" id="esteira"><p class="vazio">Carregando…</p></div>
     </section>
   </div>
 
   <div class="grade2">
-    <section aria-labelledby="t-novo">
+    <section aria-labelledby="t-novo" data-revelar style="--i:7">
       <h2 id="t-novo">Nascer um novo app</h2>
       <div class="comando">
         <code id="cmd">empacota o painel [nome] para Android e Windows</code>
@@ -150,7 +158,7 @@
         <li>Bibliotecas de CDN são embutidas para funcionar offline</li>
       </ul>
     </section>
-    <section aria-labelledby="t-atalhos">
+    <section aria-labelledby="t-atalhos" data-revelar style="--i:8">
       <h2 id="t-atalhos">Atalhos</h2>
       <div class="atalhos">
         <a class="atalho" href="https://app.notion.com/p/436190999ae681a38100e1e17f1efb30" rel="noopener"><b>Catálogo no Notion</b><small>Status, clientes, observações</small></a>
@@ -171,6 +179,8 @@
   </div>
 </footer>
 
+<script src="js/movimento.js"></script>
+<script src="js/fabrica.js"></script>
 <script>
 (function () {
   function $(id) { return document.getElementById(id); }
@@ -195,9 +205,53 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, ok); else ok();
   });
 
-  fetch("catalogo.json", { cache: "no-store" })
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (c) {
+  function json(url) {
+    return fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  function ha(iso) {
+    if (!iso) return "";
+    var m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
+    if (m < 1) return "agora";
+    if (m < 60) return "há " + m + " min";
+    var h = Math.round(m / 60);
+    return h < 24 ? "há " + h + " h" : "há " + Math.round(h / 24) + " d";
+  }
+
+  // Decide o estado da cena: status.json (ao vivo) tem prioridade; senão, a última execução.
+  function estadoCena(st, est) {
+    var agora = Date.now();
+    if (st && st.estado === "fabricando" && agora - new Date(st.inicio) < 45 * 60000) return { estado: "fabricando", ref: st };
+    var ult = st && st.estado !== "fabricando" ? st : null;
+    if (!ult && est[0]) ult = { estado: est[0].status !== "completed" ? "parada" : (est[0].resultado === "success" ? "sucesso" : "falha"), fim: est[0].fim, build: est[0].numero, url: est[0].url };
+    if (!ult) return { estado: "parada", ref: null };
+    if (ult.estado === "falha") return { estado: "falha", ref: ult };
+    if (ult.estado === "sucesso" && agora - new Date(ult.fim) < 15 * 60000) return { estado: "sucesso", ref: ult };
+    return { estado: "parada", ref: ult };
+  }
+
+  function legenda(e) {
+    var r = e.ref || {};
+    var nome = esc(r.nome || r.app || "app"), v = r.versao ? " v" + esc(r.versao) : "", b = r.build ? " · build " + esc(r.build) : "";
+    var log = r.url ? ' · <a href="' + esc(r.url) + '" rel="noopener">ver execução</a>' : "";
+    if (e.estado === "fabricando") return "<strong>Fabricando " + nome + v + "</strong>" + b + " · começou " + ha(r.inicio) + log;
+    if (e.estado === "sucesso") return "<strong>Entregue: " + nome + v + "</strong>" + b + " · " + ha(r.fim) + log;
+    if (e.estado === "falha") return "<strong>A fabricação" + b.replace(" · ", " do ") + " falhou</strong> · " + ha(r.fim) + log;
+    return r.build ? "Esteira parada · última fabricação" + b + " concluída " + ha(r.fim) + log : "Esteira parada · nenhuma fabricação ainda";
+  }
+
+  var timer = null, primeira = true;
+  function carregar() {
+    return Promise.all([json("catalogo.json"), json("status.json").catch(function () { return null; })])
+      .then(function (res) { desenhar(res[0], res[1]); })
+      .catch(function () {
+        $("atualizado").textContent = "Não foi possível carregar os dados agora.";
+        ["apps", "historico", "esteira"].forEach(function (id) {
+          var el = $(id); el.innerHTML = id === "apps" ? '<tr><td colspan="5" class="vazio">Sem dados.</td></tr>' : '<p class="vazio">Sem dados.</p>';
+        });
+      });
+  }
+
+  function desenhar(c, st) {
       var repo = "https://github.com/" + c.repositorio;
       $("l-repo").href = repo;
       $("l-actions").href = repo + "/actions/workflows/fabricar.yml";
@@ -208,15 +262,30 @@
       var apps = c.apps || [], hist = c.historico || [], est = c.esteira || [];
       var pubs = apps.filter(function (a) { return a.status === "publicado"; });
       var pend = apps.filter(function (a) { return a.versao_publicada && a.versao !== a.versao_publicada; });
-      $("k-apps").textContent = apps.length;
+      var cena = estadoCena(st, est);
+      FabricaCena.render($("cena"), cena.estado);
+      $("cena-legenda").innerHTML = legenda(cena);
+      $("cena-ao-vivo").textContent = cena.estado === "fabricando" ? "ao vivo" : "últimas execuções";
+      $("cena-ao-vivo").className = cena.estado === "fabricando" ? "on" : "";
+      clearTimeout(timer);
+      if (cena.estado === "fabricando" || cena.estado === "sucesso") timer = setTimeout(carregar, cena.estado === "fabricando" ? 20000 : 60000);
+
+      if (primeira) {
+        Movimento.contar($("k-apps"), apps.length);
+      } else $("k-apps").textContent = apps.length;
       $("k-apps-sub").textContent = pubs.length + " publicada(s)" + (pend.length ? " · " + pend.length + " com versão nova" : "");
-      $("k-versoes").textContent = hist.length;
+      if (primeira) Movimento.contar($("k-versoes"), hist.length); else $("k-versoes").textContent = hist.length;
       $("k-versoes-sub").textContent = hist.length ? "desde " + data(hist[hist.length - 1].publicado_em) : "nenhuma ainda";
       var concl = est.filter(function (e) { return e.status === "completed"; });
       var sucesso = concl.filter(function (e) { return e.resultado === "success"; }).length;
-      $("k-taxa").textContent = concl.length ? Math.round(sucesso / concl.length * 100) + "%" : "—";
+      if (!concl.length) $("k-taxa").textContent = "—";
+      else if (primeira) Movimento.contar($("k-taxa"), Math.round(sucesso / concl.length * 100), "%");
+      else $("k-taxa").textContent = Math.round(sucesso / concl.length * 100) + "%";
       $("k-taxa-sub").textContent = concl.length ? sucesso + " de " + concl.length + " com sucesso" : "sem execuções";
-      if (est[0]) { $("k-ultima").innerHTML = chipExec(est[0]); $("k-ultima-sub").textContent = dataHora(est[0].inicio) + " · build " + est[0].numero; }
+      if (cena.estado === "fabricando") {
+        $("k-ultima").innerHTML = '<span class="chip andamento">Em andamento</span>';
+        $("k-ultima-sub").textContent = "build " + (cena.ref.build || "—") + " · começou " + ha(cena.ref.inicio);
+      } else if (est[0]) { $("k-ultima").innerHTML = chipExec(est[0]); $("k-ultima-sub").textContent = dataHora(est[0].inicio) + " · build " + est[0].numero; }
 
       $("apps").innerHTML = apps.length ? apps.map(function (a) {
         var st = a.status === "publicado" ? '<span class="chip ok">Publicado</span>' : '<span class="chip neutro">Em preparo</span>';
@@ -227,7 +296,7 @@
         if (d.windows) links.push('<a href="' + esc(d.windows.url) + '" rel="noopener">Windows</a>');
         if (a.release) links.push('<a href="' + esc(a.release) + '" rel="noopener">Release</a>');
         return '<tr>' +
-          '<td class="c-app"><div class="app-nome"><img src="' + esc(a.icone) + '" alt="" width="36" height="36"><div><b>' + esc(a.nome) + '</b><small>' + esc(a.pasta) + '</small></div></div></td>' +
+          '<td class="c-app"><div class="app-nome"><img class="nascer" src="' + esc(a.icone) + '" alt="" width="36" height="36"><div><b>' + esc(a.nome) + '</b><small>' + esc(a.pasta) + '</small></div></div></td>' +
           '<td>' + st + '</td>' +
           '<td class="num">v' + esc(a.versao_publicada || a.versao) + (difere ? '<span class="pend">repositório em v' + esc(a.versao) + ', falta fabricar</span>' : '') + '</td>' +
           '<td class="num">' + data(a.publicado_em) + '</td>' +
@@ -248,13 +317,11 @@
           '<div><a href="' + esc(e.url) + '" rel="noopener">Build ' + esc(e.numero) + '</a><div class="sub">' + (e.status === "completed" ? "durou " + duracao(e.inicio, e.fim) : "rodando") + '</div></div>' +
           '<span class="quando">' + dataHora(e.inicio) + '</span></div>';
       }).join("") : '<p class="vazio">Sem execuções registradas.</p>';
-    })
-    .catch(function () {
-      $("atualizado").textContent = "Não foi possível carregar os dados agora.";
-      ["apps", "historico", "esteira"].forEach(function (id) {
-        var el = $(id); el.innerHTML = id === "apps" ? '<tr><td colspan="5" class="vazio">Sem dados.</td></tr>' : '<p class="vazio">Sem dados.</p>';
-      });
-    });
+      primeira = false;
+  }
+
+  carregar();
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) carregar(); });
 })();
 </script>
 </body>

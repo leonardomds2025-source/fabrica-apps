@@ -2,6 +2,14 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.4.0] - 2026-12-13
+### Adicionado
+- Fábrica animada na central: robôs originais com 4 estados (parada, fabricando, sucesso, falha).
+- Status ao vivo: a esteira publica `site/status.json` no início e no fim; a central se atualiza sozinha durante o build.
+- Transições: entrada em sequência, contagem dos números, ícones que nascem, resposta ao toque; respeita "reduzir movimento".
+### Corrigido
+- Catálogo registra a própria execução como concluída (antes aparecia "em andamento").
+
 ## [0.3.0] - 2026-12-13
 ### Adicionado
 - Central do Laboratório (`/central`): indicadores, ferramentas, histórico de versões, execuções da esteira, atalhos e comando para nascer um novo app.
