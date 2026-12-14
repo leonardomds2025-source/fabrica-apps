@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "echo sem dependencias",
-  "buildCommand": "R=\"$(pwd)\"; while [ ! -f \"$R/site/index.html\" ] && [ \"$R\" != \"/\" ]; do R=\"$(dirname \"$R\")\"; done; [ -f \"$R/site/index.html\" ] || { echo \"site/ nao encontrado\"; exit 1; }; rm -rf dist && mkdir dist && cp -R \"$R/site/.\" dist/ && rm -f dist/vercel.json && echo \"vitrine copiada de $R/site\" && ls dist",
+  "buildCommand": "R=$PWD; until [ -f \"$R/vercel-build.sh\" ] || [ \"$R\" = / ]; do R=$(dirname \"$R\"); done; sh \"$R/vercel-build.sh\"",
   "outputDirectory": "dist",
   "cleanUrls": true,
   "headers": [
