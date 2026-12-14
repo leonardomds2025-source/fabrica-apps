@@ -1,9 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "",
-  "buildCommand": "",
-  "outputDirectory": "site",
+  "installCommand": "echo sem dependencias",
+  "buildCommand": "rm -rf dist && mkdir -p dist && cp -R site/. dist/ && rm -f dist/vercel.json && ls -R dist | head -20",
+  "outputDirectory": "dist",
   "cleanUrls": true,
   "headers": [
     {
