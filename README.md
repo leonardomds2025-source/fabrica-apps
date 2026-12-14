@@ -1,6 +1,8 @@
-# Fábrica de Apps
+<p><img src="marca/logo-horizontal-cor.svg" alt="Leonardo Miguel — Direção que gera evolução" height="56"></p>
 
-Transforma painéis HTML autocontidos em **app Android (.apk)** e **instalador Windows (.exe / .msi)**, a partir do mesmo arquivo.
+# Laboratório Leonardo Miguel · Fábrica de Apps
+
+A maternidade das ferramentas Leonardo Miguel. Transforma painéis HTML autocontidos em **app Android (.apk)** e **instalador Windows (.exe / .msi)**, a partir do mesmo arquivo, e publica tudo na **vitrine do Laboratório**.
 
 ```
 apps/<nome>/index.html + app.json + icon.png
@@ -66,6 +68,19 @@ Para APKs definitivos: `bash fabrica/gerar-chave.sh usuario/fabrica-apps`
 - **Android:** abrir o `.apk` no celular → permitir "instalar apps desconhecidos" → Instalar.
 - **Windows:** rodar o `-setup.exe` (instala só para o usuário, sem admin). Sem certificado, o SmartScreen avisa: *Mais informações → Executar assim mesmo*.
 
+## Marca
+
+Todos os apps nascem com a identidade Leonardo Miguel (modo pessoal do manual):
+
+- Cores: índigo `#1F2550`, tinta `#14172E`, creme `#F7F5F0`, ardósia `#5D6690`, linha `#E6E1D6`.
+- App sem `icon.png` próprio recebe o **ícone oficial** (`marca/icone-app-1024.png`).
+- Assinatura colorida no rodapé (`marca/assinatura-rodape-cor.svg`).
+- Regras do manual: nada de dourado na logo, não recriar o selo, não distorcer, não aplicar sobre fundo com pouco contraste.
+
+## Vitrine
+
+`site/` é a página do Laboratório, publicada na Vercel. A cada Release, a esteira roda `fabrica/catalogo.mjs`, atualiza `site/catalogo.json` e a Vercel republica sozinha.
+
 ## Estrutura
 
 ```
@@ -75,6 +90,9 @@ fabrica/ponte-download.js
 fabrica/capacitor/       modelo Android
 fabrica/tauri/src-tauri/ modelo Windows
 fabrica/gerar-chave.sh   cria a chave Android e grava nos Secrets
+fabrica/catalogo.mjs     gera o catálogo da vitrine a partir de apps/ e Releases
+marca/                   kit oficial Leonardo Miguel (logos, selo, ícone)
+site/                    vitrine do Laboratório (Vercel)
 .github/workflows/fabricar.yml
 ```
 

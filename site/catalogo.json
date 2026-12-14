@@ -1,0 +1,20 @@
+{
+  "laboratorio": "Laboratório Leonardo Miguel",
+  "repositorio": "leonardomds2025-source/fabrica-apps",
+  "gerado_em": "2026-12-14T00:00:25.945Z",
+  "apps": [
+    {
+      "pasta": "exemplo-painel",
+      "nome": "Painel Exemplo",
+      "descricao": "App de teste do Laboratório Leonardo Miguel",
+      "versao": "1.1.0",
+      "cor": "#1F2550",
+      "icone": "icones/exemplo-painel.png",
+      "status": "em preparo",
+      "publicado_em": null,
+      "versao_publicada": null,
+      "release": null,
+      "downloads": {}
+    }
+  ]
+}

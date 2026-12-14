@@ -19,11 +19,14 @@ const obrig = ["nome", "id", "versao"];
 for (const k of obrig) if (!cfg[k]) falhar(`app.json sem o campo "${k}"`);
 if (!/^[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*){2,}$/.test(cfg.id)) falhar(`id inválido: ${cfg.id} (ex.: br.com.marca.painel)`);
 if (!/^\d+\.\d+\.\d+$/.test(cfg.versao)) falhar(`versao deve ser X.Y.Z (recebido ${cfg.versao})`);
-const cor = cfg.cor || "#0F1F3D";
+const cor = cfg.cor || "#1F2550"; // índigo da marca Leonardo Miguel
 const entrada = cfg.entrada || "index.html";
-const icone = path.join(ORIGEM, cfg.icone || "icon.png");
+// Sem ícone próprio, o app usa o ícone oficial da marca (marca/icone-app-1024.png)
+const iconeApp = path.join(ORIGEM, cfg.icone || "icon.png");
+const icone = fs.existsSync(iconeApp) ? iconeApp : path.join(RAIZ, "marca", "icone-app-1024.png");
 if (!fs.existsSync(path.join(ORIGEM, entrada))) falhar(`Arquivo de entrada ${entrada} não encontrado`);
-if (!fs.existsSync(icone)) falhar(`Ícone ${cfg.icone || "icon.png"} não encontrado (PNG quadrado, ideal 1024px)`);
+if (!fs.existsSync(icone)) falhar("Ícone não encontrado e marca/icone-app-1024.png ausente");
+if (icone !== iconeApp) console.log("ℹ Usando o ícone oficial da marca");
 
 fs.rmSync(DESTINO, { recursive: true, force: true });
 fs.mkdirSync(DESTINO, { recursive: true });

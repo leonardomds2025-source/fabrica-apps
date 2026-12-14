@@ -29,4 +29,8 @@ jobs:
         run: shellcheck fabrica/*.sh
 
       - name: Verificar JavaScript
-        run: node --check fabrica/preparar.mjs && node --check fabrica/ponte-download.js
+        run: |
+          node --check fabrica/preparar.mjs
+          node --check fabrica/ponte-download.js
+          node --check fabrica/catalogo.mjs
+          node fabrica/catalogo.mjs

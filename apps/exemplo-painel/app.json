@@ -1,11 +1,14 @@
 {
   "nome": "Painel Exemplo",
   "id": "br.com.leonardomiguel.painelexemplo",
-  "versao": "1.0.0",
-  "cor": "#0F1F3D",
+  "versao": "1.1.0",
+  "cor": "#1F2550",
   "icone": "icon.png",
   "entrada": "index.html",
-  "descricao": "App de teste da Fábrica de Apps",
+  "descricao": "App de teste do Laboratório Leonardo Miguel",
   "autor": "Leonardo Miguel",
-  "janela": { "largura": 1280, "altura": 800 }
+  "janela": {
+    "largura": 1280,
+    "altura": 800
+  }
 }

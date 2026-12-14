@@ -139,6 +139,9 @@ jobs:
     if: always() && !cancelled() && (needs.android.result == 'success' || needs.windows.result == 'success')
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
       - uses: actions/download-artifact@v4
         with: { path: saida, merge-multiple: true }
 
@@ -166,3 +169,16 @@ jobs:
           gh release create "$TAG" saida/* --repo "$GITHUB_REPOSITORY" \
             --title "${NOME} v${VERSAO} (build ${GITHUB_RUN_NUMBER})" --notes-file notas.md
           echo "📦 https://github.com/${GITHUB_REPOSITORY}/releases/tag/${TAG}" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Atualizar catálogo da vitrine
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          VERSAO: ${{ needs.android.outputs.versao || needs.windows.outputs.versao }}
+        run: |
+          node fabrica/catalogo.mjs
+          git config user.name "Laboratório Leonardo Miguel"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/
+          if git diff --cached --quiet; then echo "Catálogo sem mudanças"; exit 0; fi
+          git commit -m "catálogo: ${APP} v${VERSAO}"
+          for t in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
