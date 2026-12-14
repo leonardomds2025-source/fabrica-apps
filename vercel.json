@@ -1,0 +1,36 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo sem dependencias",
+  "buildCommand": "R=\"$(pwd)\"; while [ ! -f \"$R/site/index.html\" ] && [ \"$R\" != \"/\" ]; do R=\"$(dirname \"$R\")\"; done; [ -f \"$R/site/index.html\" ] || { echo \"site/ nao encontrado\"; exit 1; }; rm -rf dist && mkdir dist && cp -R \"$R/site/.\" dist/ && rm -f dist/vercel.json && echo \"vitrine copiada de $R/site\" && ls dist",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "headers": [
+    {
+      "source": "/catalogo.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    }
+  ]
+}
