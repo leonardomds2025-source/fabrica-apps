@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Central · Laboratório Leonardo Miguel</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1F2550">
+<link rel="icon" type="image/svg+xml" href="marca/favicon-32.svg">
+<style>
+  :root {
+    --indigo:#1F2550; --tinta:#14172E; --creme:#F7F5F0; --ardosia:#5D6690;
+    --nevoa:#A9AEC0; --linha:#E6E1D6; --branco:#FFFFFF;
+    --ok:#2E7D5B; --falha:#B4443B; --andamento:#8A6D1F;
+    --raio:16px;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { -webkit-text-size-adjust:100%; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; background:var(--creme); color:var(--tinta); line-height:1.5; }
+  a { color:inherit; }
+  .wrap { width:min(1120px, 100% - 32px); margin:0 auto; }
+
+  header.topo { background:var(--indigo); color:var(--creme); padding: calc(18px + env(safe-area-inset-top)) 0 22px; }
+  .topo .linha1 { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .topo img { height:36px; width:auto; display:block; }
+  .topo nav { display:flex; gap:6px; flex-wrap:wrap; }
+  .topo nav a { text-decoration:none; font-size:13px; padding:7px 12px; border-radius:999px; border:1px solid rgba(247,245,240,.22); color:var(--creme); }
+  .topo nav a[aria-current="page"] { background:var(--creme); color:var(--indigo); border-color:var(--creme); }
+  .topo h1 { font-size: clamp(24px, 4.5vw, 32px); font-weight:650; letter-spacing:-.015em; margin-top:22px; }
+  .topo p { color:var(--nevoa); font-size:14px; margin-top:4px; }
+
+  main { padding:22px 0 40px; display:grid; gap:18px; }
+  section { background:var(--branco); border:1px solid var(--linha); border-radius:var(--raio); padding:18px; }
+  section > h2 { font-size:15px; font-weight:650; color:var(--indigo); margin-bottom:14px; display:flex; justify-content:space-between; align-items:baseline; gap:8px; flex-wrap:wrap; }
+  section > h2 small { font-weight:400; font-size:12px; color:var(--ardosia); }
+
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:12px; background:none; border:0; padding:0; }
+  .kpi { background:var(--branco); border:1px solid var(--linha); border-radius:var(--raio); padding:14px 16px; }
+  .kpi span { font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--ardosia); }
+  .kpi b { display:block; font-size:26px; font-weight:650; color:var(--indigo); font-variant-numeric:tabular-nums; margin-top:2px; }
+  .kpi small { display:block; font-size:12px; color:var(--ardosia); }
+  .kpi .chip { text-transform:none; letter-spacing:0; font-size:13px; }
+
+  .chip { display:inline-flex; align-items:center; gap:6px; font-size:12px; padding:2px 10px; border-radius:999px; border:1px solid var(--linha); background:var(--creme); color:var(--indigo); white-space:nowrap; }
+  .chip::before { content:""; width:7px; height:7px; border-radius:50%; background:currentColor; }
+  .chip.ok { color:var(--ok); } .chip.falha { color:var(--falha); } .chip.andamento { color:var(--andamento); } .chip.neutro { color:var(--ardosia); }
+
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th { text-align:left; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--ardosia); font-weight:600; padding:0 10px 8px 0; border-bottom:1px solid var(--linha); }
+  td { padding:12px 10px 12px 0; border-bottom:1px solid var(--linha); vertical-align:middle; }
+  tr:last-child td { border-bottom:0; }
+  .app-nome { display:flex; gap:10px; align-items:center; }
+  .app-nome img { width:36px; height:36px; border-radius:10px; flex:none; }
+  .app-nome b { font-weight:600; display:block; line-height:1.2; }
+  .app-nome small { color:var(--ardosia); font-size:12px; }
+  .num { font-variant-numeric:tabular-nums; }
+  .links a { font-size:13px; margin-right:10px; text-underline-offset:3px; }
+  .pend { color:var(--andamento); font-size:12px; display:block; }
+
+  .lista { display:grid; gap:0; }
+  .item { display:grid; grid-template-columns:auto 1fr auto; gap:12px; align-items:center; padding:10px 0; border-bottom:1px solid var(--linha); font-size:14px; }
+  .item:last-child { border-bottom:0; }
+  .item .quando { color:var(--ardosia); font-size:12px; font-variant-numeric:tabular-nums; }
+  .item .sub { color:var(--ardosia); font-size:12px; }
+
+  .grade2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:18px; }
+  .atalhos { display:grid; grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:10px; }
+  .atalho { text-decoration:none; border:1px solid var(--linha); border-radius:12px; padding:12px; display:flex; flex-direction:column; gap:2px; min-height:64px; }
+  .atalho b { font-size:14px; color:var(--indigo); }
+  .atalho small { font-size:12px; color:var(--ardosia); }
+  .atalho:hover, .atalho:focus-visible { border-color:var(--indigo); outline:none; }
+
+  .comando { background:var(--creme); border:1px dashed var(--nevoa); border-radius:12px; padding:12px 14px; font-size:14px; display:flex; justify-content:space-between; gap:10px; align-items:center; flex-wrap:wrap; }
+  .comando code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:13px; color:var(--tinta); }
+  button { font: inherit; font-size:13px; font-weight:600; background:var(--indigo); color:var(--creme); border:0; border-radius:10px; padding:8px 14px; cursor:pointer; min-height:36px; }
+  button:focus-visible { outline:3px solid var(--ardosia); outline-offset:2px; }
+  .check { list-style:none; display:grid; gap:6px; margin-top:12px; font-size:13px; color:var(--ardosia); }
+  .check li::before { content:"○ "; color:var(--indigo); }
+
+  .vazio { color:var(--ardosia); font-size:14px; padding:6px 0; }
+  footer { padding:6px 0 calc(28px + env(safe-area-inset-bottom)); }
+  footer .wrap { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; border-top:1px solid var(--linha); padding-top:18px; }
+  footer img { height:28px; width:auto; display:block; }
+  footer small { color:var(--ardosia); font-size:12px; }
+
+  @media (max-width: 640px) {
+    .tabela-apps thead { display:none; }
+    .tabela-apps tr { display:grid; grid-template-columns:1fr auto; gap:6px 10px; padding:12px 0; border-bottom:1px solid var(--linha); }
+    .tabela-apps td { border:0; padding:0; }
+    .tabela-apps td.c-app { grid-column:1 / -1; }
+    .tabela-apps td.c-links { grid-column:1 / -1; }
+    .tabela-apps tr:last-child { border-bottom:0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <div class="linha1">
+      <img src="marca/logo-horizontal-negativo.svg" alt="Leonardo Miguel — Direção que gera evolução">
+      <nav aria-label="Seções">
+        <a href="./">Vitrine</a>
+        <a href="central" aria-current="page">Central</a>
+      </nav>
+    </div>
+    <h1>Central do Laboratório</h1>
+    <p id="atualizado">Carregando…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="kpis" aria-label="Indicadores">
+    <div class="kpi"><span>Ferramentas</span><b id="k-apps">—</b><small id="k-apps-sub">&nbsp;</small></div>
+    <div class="kpi"><span>Versões entregues</span><b id="k-versoes">—</b><small id="k-versoes-sub">&nbsp;</small></div>
+    <div class="kpi"><span>Esteira</span><b id="k-taxa">—</b><small id="k-taxa-sub">&nbsp;</small></div>
+    <div class="kpi"><span>Última fabricação</span><b id="k-ultima" style="font-size:18px;line-height:1.5">—</b><small id="k-ultima-sub">&nbsp;</small></div>
+  </section>
+
+  <section aria-labelledby="t-apps">
+    <h2 id="t-apps">Ferramentas <small>versão no repositório × versão publicada</small></h2>
+    <table class="tabela-apps">
+      <thead><tr><th>App</th><th>Status</th><th>Versão</th><th>Entrega</th><th>Links</th></tr></thead>
+      <tbody id="apps"><tr><td colspan="5" class="vazio">Carregando…</td></tr></tbody>
+    </table>
+  </section>
+
+  <div class="grade2">
+    <section aria-labelledby="t-hist">
+      <h2 id="t-hist">Histórico de versões</h2>
+      <div class="lista" id="historico"><p class="vazio">Carregando…</p></div>
+    </section>
+    <section aria-labelledby="t-esteira">
+      <h2 id="t-esteira">Esteira de fabricação <small>últimas execuções</small></h2>
+      <div class="lista" id="esteira"><p class="vazio">Carregando…</p></div>
+    </section>
+  </div>
+
+  <div class="grade2">
+    <section aria-labelledby="t-novo">
+      <h2 id="t-novo">Nascer um novo app</h2>
+      <div class="comando">
+        <code id="cmd">empacota o painel [nome] para Android e Windows</code>
+        <button type="button" id="copiar">Copiar</button>
+      </div>
+      <ul class="check">
+        <li>Envie o HTML do painel junto com o pedido (anexo, artefato ou Drive)</li>
+        <li>Diga se é uso pessoal, de cliente ou da família</li>
+        <li>Ícone próprio é opcional: sem ele, nasce com o selo oficial</li>
+        <li>Bibliotecas de CDN são embutidas para funcionar offline</li>
+      </ul>
+    </section>
+    <section aria-labelledby="t-atalhos">
+      <h2 id="t-atalhos">Atalhos</h2>
+      <div class="atalhos">
+        <a class="atalho" href="https://app.notion.com/p/436190999ae681a38100e1e17f1efb30" rel="noopener"><b>Catálogo no Notion</b><small>Status, clientes, observações</small></a>
+        <a class="atalho" id="l-actions" href="#" rel="noopener"><b>Esteira</b><small>Execuções no GitHub Actions</small></a>
+        <a class="atalho" id="l-releases" href="#" rel="noopener"><b>Releases</b><small>Todos os arquivos gerados</small></a>
+        <a class="atalho" id="l-repo" href="#" rel="noopener"><b>Repositório</b><small>Código da fábrica</small></a>
+        <a class="atalho" id="l-novo" href="#" rel="noopener"><b>Pedido de app</b><small>Formulário no GitHub</small></a>
+        <a class="atalho" href="./"><b>Vitrine</b><small>Página de downloads</small></a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="marca/assinatura-rodape-cor.svg" alt="Leo Miguel — Direção que gera evolução">
+    <small>Central · Laboratório pessoal</small>
+  </div>
+</footer>
+
+<script>
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function esc(t) { return String(t == null ? "" : t).replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
+  function data(iso) { return iso ? new Date(iso).toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" }) : "—"; }
+  function dataHora(iso) { return iso ? new Date(iso).toLocaleString("pt-BR", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }) : "—"; }
+  function duracao(a, b) {
+    if (!a || !b) return "";
+    var s = Math.max(0, Math.round((new Date(b) - new Date(a)) / 1000));
+    return s < 60 ? s + " s" : Math.floor(s / 60) + " min " + (s % 60 ? (s % 60) + " s" : "");
+  }
+  function chipExec(e) {
+    if (e.status !== "completed") return '<span class="chip andamento">Em andamento</span>';
+    if (e.resultado === "success") return '<span class="chip ok">Sucesso</span>';
+    if (e.resultado === "cancelled") return '<span class="chip neutro">Cancelada</span>';
+    return '<span class="chip falha">Falhou</span>';
+  }
+
+  $("copiar").addEventListener("click", function () {
+    var t = $("cmd").textContent, b = this;
+    function ok() { b.textContent = "Copiado"; setTimeout(function () { b.textContent = "Copiar"; }, 1500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, ok); else ok();
+  });
+
+  fetch("catalogo.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (c) {
+      var repo = "https://github.com/" + c.repositorio;
+      $("l-repo").href = repo;
+      $("l-actions").href = repo + "/actions/workflows/fabricar.yml";
+      $("l-releases").href = repo + "/releases";
+      $("l-novo").href = repo + "/issues/new?template=novo-app.yml";
+      $("atualizado").textContent = "Dados de " + dataHora(c.gerado_em) + " · atualiza a cada fabricação";
+
+      var apps = c.apps || [], hist = c.historico || [], est = c.esteira || [];
+      var pubs = apps.filter(function (a) { return a.status === "publicado"; });
+      var pend = apps.filter(function (a) { return a.versao_publicada && a.versao !== a.versao_publicada; });
+      $("k-apps").textContent = apps.length;
+      $("k-apps-sub").textContent = pubs.length + " publicada(s)" + (pend.length ? " · " + pend.length + " com versão nova" : "");
+      $("k-versoes").textContent = hist.length;
+      $("k-versoes-sub").textContent = hist.length ? "desde " + data(hist[hist.length - 1].publicado_em) : "nenhuma ainda";
+      var concl = est.filter(function (e) { return e.status === "completed"; });
+      var sucesso = concl.filter(function (e) { return e.resultado === "success"; }).length;
+      $("k-taxa").textContent = concl.length ? Math.round(sucesso / concl.length * 100) + "%" : "—";
+      $("k-taxa-sub").textContent = concl.length ? sucesso + " de " + concl.length + " com sucesso" : "sem execuções";
+      if (est[0]) { $("k-ultima").innerHTML = chipExec(est[0]); $("k-ultima-sub").textContent = dataHora(est[0].inicio) + " · build " + est[0].numero; }
+
+      $("apps").innerHTML = apps.length ? apps.map(function (a) {
+        var st = a.status === "publicado" ? '<span class="chip ok">Publicado</span>' : '<span class="chip neutro">Em preparo</span>';
+        var difere = a.versao_publicada && a.versao !== a.versao_publicada;
+        var d = a.downloads || {};
+        var links = [];
+        if (d.android) links.push('<a href="' + esc(d.android.url) + '" rel="noopener">APK</a>');
+        if (d.windows) links.push('<a href="' + esc(d.windows.url) + '" rel="noopener">Windows</a>');
+        if (a.release) links.push('<a href="' + esc(a.release) + '" rel="noopener">Release</a>');
+        return '<tr>' +
+          '<td class="c-app"><div class="app-nome"><img src="' + esc(a.icone) + '" alt="" width="36" height="36"><div><b>' + esc(a.nome) + '</b><small>' + esc(a.pasta) + '</small></div></div></td>' +
+          '<td>' + st + '</td>' +
+          '<td class="num">v' + esc(a.versao_publicada || a.versao) + (difere ? '<span class="pend">repositório em v' + esc(a.versao) + ', falta fabricar</span>' : '') + '</td>' +
+          '<td class="num">' + data(a.publicado_em) + '</td>' +
+          '<td class="c-links links">' + (links.join("") || '<span class="vazio">—</span>') + '</td>' +
+        '</tr>';
+      }).join("") : '<tr><td colspan="5" class="vazio">Nenhuma ferramenta ainda.</td></tr>';
+
+      var nomes = {}; apps.forEach(function (a) { nomes[a.pasta] = a.nome; });
+      $("historico").innerHTML = hist.length ? hist.slice(0, 12).map(function (h) {
+        var tam = (h.arquivos || []).reduce(function (s, f) { return s + f.mb; }, 0);
+        return '<div class="item"><span class="chip">v' + esc(h.versao) + '</span>' +
+          '<div><a href="' + esc(h.release) + '" rel="noopener">' + esc(nomes[h.app] || h.app) + '</a><div class="sub">build ' + esc(h.build) + ' · ' + (h.arquivos || []).length + ' arquivos · ' + tam.toFixed(1) + ' MB</div></div>' +
+          '<span class="quando">' + dataHora(h.publicado_em) + '</span></div>';
+      }).join("") : '<p class="vazio">Nenhuma versão publicada ainda.</p>';
+
+      $("esteira").innerHTML = est.length ? est.slice(0, 8).map(function (e) {
+        return '<div class="item">' + chipExec(e) +
+          '<div><a href="' + esc(e.url) + '" rel="noopener">Build ' + esc(e.numero) + '</a><div class="sub">' + (e.status === "completed" ? "durou " + duracao(e.inicio, e.fim) : "rodando") + '</div></div>' +
+          '<span class="quando">' + dataHora(e.inicio) + '</span></div>';
+      }).join("") : '<p class="vazio">Sem execuções registradas.</p>';
+    })
+    .catch(function () {
+      $("atualizado").textContent = "Não foi possível carregar os dados agora.";
+      ["apps", "historico", "esteira"].forEach(function (id) {
+        var el = $(id); el.innerHTML = id === "apps" ? '<tr><td colspan="5" class="vazio">Sem dados.</td></tr>' : '<p class="vazio">Sem dados.</p>';
+      });
+    });
+})();
+</script>
+</body>
+</html>

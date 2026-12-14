@@ -2,6 +2,12 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.3.0] - 2026-12-13
+### Adicionado
+- Central do Laboratório (`/central`): indicadores, ferramentas, histórico de versões, execuções da esteira, atalhos e comando para nascer um novo app.
+- Catálogo com histórico de Releases e últimas execuções da esteira.
+- Vitrine na Vercel com build independente do Root Directory (`vercel.json` + `vercel-build.sh`).
+
 ## [0.2.0] - 2026-12-13
 ### Adicionado
 - Marca Leonardo Miguel: kit oficial em `marca/`, ícone padrão para apps sem ícone, cor índigo padrão.
