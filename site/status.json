@@ -1,11 +1,11 @@
 {
-  "estado": "fabricando",
+  "estado": "sucesso",
   "app": "exemplo-painel",
   "nome": "Painel Exemplo",
   "versao": "1.1.0",
   "build": 4,
   "inicio": "2026-12-14T02:23:30.900Z",
-  "fim": null,
+  "fim": "2026-12-14T02:26:40.989Z",
   "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49198072005",
-  "atualizado_em": "2026-12-14T02:23:30.900Z"
+  "atualizado_em": "2026-12-14T02:26:40.989Z"
 }
