@@ -14,7 +14,11 @@ Você opera a Fábrica de Apps de Leonardo Miguel: transforma painéis HTML auto
 3. Rodar `node fabrica/preparar.mjs <pasta> android` e `windows` localmente; corrigir avisos.
 4. Atualizar CHANGELOG, commit e push na `main`; aguardar o workflow "Validar".
 5. Disparar `gh workflow run fabricar.yml -f app=<pasta> -f alvos=ambos` e acompanhar até o Release.
-6. Entregar ao usuário os links do APK e do instalador.
+6. Conferir o commit automático "catálogo: <app> vX" (atualiza a vitrine em `site/`).
+7. Registrar ou atualizar a linha do app no Notion: página "Laboratório Leonardo Miguel" → banco "Catálogo de Apps" (data source `collection://43619099-9ae6-812c-9e48-000bf01a3e1d`), com Status, Versão, Plataformas, Identificador, Release e Publicado em.
+8. Entregar ao usuário os links do APK e do instalador.
+
+**Marca (modo pessoal do manual Leo Miguel):** índigo #1F2550, tinta #14172E, creme #F7F5F0, ardósia #5D6690. Ícone oficial em `marca/icone-app-1024.png`, assinatura colorida no rodapé. Nada de dourado na logo, não recriar o selo.
 
 **Regras:**
 - Nunca mudar o `id` de um app já publicado. Subir `versao` a cada entrega.
