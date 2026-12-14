@@ -81,6 +81,8 @@ Todos os apps nascem com a identidade Leonardo Miguel (modo pessoal do manual):
 
 `site/` é a página do Laboratório, publicada na Vercel. A cada Release, a esteira roda `fabrica/catalogo.mjs`, atualiza `site/catalogo.json` e a Vercel republica sozinha.
 
+Endereço: https://fabrica-apps-leonardomds2025-sources-projects.vercel.app (protegido por login na Vercel). O `vercel.json` da raiz chama `vercel-build.sh`, que copia `site/` para `dist/` com qualquer Root Directory configurado no painel.
+
 ## Estrutura
 
 ```
@@ -93,6 +95,7 @@ fabrica/gerar-chave.sh   cria a chave Android e grava nos Secrets
 fabrica/catalogo.mjs     gera o catálogo da vitrine a partir de apps/ e Releases
 marca/                   kit oficial Leonardo Miguel (logos, selo, ícone)
 site/                    vitrine do Laboratório (Vercel)
+vercel.json, vercel-build.sh  build da vitrine na Vercel
 .github/workflows/fabricar.yml
 ```
 
