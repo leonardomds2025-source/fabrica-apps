@@ -2,6 +2,10 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.5.0] - 2026-12-15
+### Adicionado
+- App `estudio-3d` (Estúdio de Logo 3D) v1.0.0: vinhetas 3D offline com three.js, fontes e modelos da marca embutidos; modo sem marca para clientes.
+
 ## [0.4.0] - 2026-12-13
 ### Adicionado
 - Fábrica animada na central: robôs originais com 4 estados (parada, fabricando, sucesso, falha).
