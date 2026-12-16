@@ -1,0 +1,10 @@
+{
+  "nome": "Estúdio de Logo 3D",
+  "id": "br.com.leonardomiguel.estudiologo3d",
+  "versao": "1.0.0",
+  "cor": "#1F2550",
+  "entrada": "index.html",
+  "descricao": "Vinhetas 3D de intro e fechamento com logos e nomes, com modo sem marca para clientes",
+  "autor": "Leonardo Miguel",
+  "janela": { "largura": 1366, "altura": 860 }
+}
