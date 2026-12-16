@@ -1,8 +1,37 @@
 {
   "laboratorio": "Laboratório Leonardo Miguel",
   "repositorio": "leonardomds2025-source/fabrica-apps",
-  "gerado_em": "2026-12-14T02:26:29.185Z",
+  "gerado_em": "2026-12-16T01:50:17.879Z",
   "apps": [
+    {
+      "pasta": "estudio-3d",
+      "nome": "Estúdio de Logo 3D",
+      "descricao": "Vinhetas 3D de intro e fechamento com logos e nomes, com modo sem marca para clientes",
+      "versao": "1.0.0",
+      "cor": "#1F2550",
+      "icone": "icones/estudio-3d.png",
+      "status": "publicado",
+      "publicado_em": "2026-12-16T01:50:16Z",
+      "versao_publicada": "1.0.0",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/estudio-3d-v1.0.0-b5",
+      "downloads": {
+        "android": {
+          "arquivo": "estudio-3d-1.0.0-android.apk",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/estudio-3d-v1.0.0-b5/estudio-3d-1.0.0-android.apk",
+          "mb": 8.2
+        },
+        "windows": {
+          "arquivo": "estudio-3d-1.0.0-windows-setup.exe",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/estudio-3d-v1.0.0-b5/estudio-3d-1.0.0-windows-setup.exe",
+          "mb": 2.7
+        },
+        "windows-msi": {
+          "arquivo": "estudio-3d-1.0.0-windows.msi",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/estudio-3d-v1.0.0-b5/estudio-3d-1.0.0-windows.msi",
+          "mb": 3.3
+        }
+      }
+    },
     {
       "pasta": "exemplo-painel",
       "nome": "Painel Exemplo",
@@ -34,6 +63,30 @@
     }
   ],
   "historico": [
+    {
+      "app": "estudio-3d",
+      "versao": "1.0.0",
+      "build": 5,
+      "publicado_em": "2026-12-16T01:50:16Z",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/estudio-3d-v1.0.0-b5",
+      "arquivos": [
+        {
+          "nome": "estudio-3d-1.0.0-android.apk",
+          "mb": 8.2,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/estudio-3d-v1.0.0-b5/estudio-3d-1.0.0-android.apk"
+        },
+        {
+          "nome": "estudio-3d-1.0.0-windows-setup.exe",
+          "mb": 2.7,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/estudio-3d-v1.0.0-b5/estudio-3d-1.0.0-windows-setup.exe"
+        },
+        {
+          "nome": "estudio-3d-1.0.0-windows.msi",
+          "mb": 3.3,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/estudio-3d-v1.0.0-b5/estudio-3d-1.0.0-windows.msi"
+        }
+      ]
+    },
     {
       "app": "exemplo-painel",
       "versao": "1.1.0",
@@ -109,11 +162,19 @@
   ],
   "esteira": [
     {
+      "numero": 5,
+      "status": "completed",
+      "resultado": "success",
+      "inicio": "2026-12-16T01:44:41Z",
+      "fim": "2026-12-16T01:50:18.133Z",
+      "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49695413813"
+    },
+    {
       "numero": 4,
       "status": "completed",
       "resultado": "success",
       "inicio": "2026-12-14T02:23:24Z",
-      "fim": "2026-12-14T02:26:29.433Z",
+      "fim": "2026-12-14T02:26:45Z",
       "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49198072005"
     },
     {
