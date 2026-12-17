@@ -1,0 +1,53 @@
+{
+  "_sobre": "Planta do dashboard gerada a partir da leitura de um print de referência. Descreve QUAIS indicadores existem e COMO se calculam; o visual é sempre o do Laboratório (ou da marca do cliente).",
+  "app": {
+    "pasta": "painel-logistica",
+    "nome": "Painel Logística",
+    "subtitulo": "Entregas, fretes e transportadoras em uma tela",
+    "id": "br.com.leonardomiguel.painellogistica",
+    "versao": "1.0.0",
+    "descricao": "Piloto print → dashboard: logística e transportes",
+    "marca": "leonardo-miguel"
+  },
+  "dados": {
+    "arquivo": "dados-demo.csv",
+    "demonstracao": true,
+    "colunas": {
+      "data": "data de entrega (AAAA-MM-DD)",
+      "cliente": "cliente atendido",
+      "transportadora": "empresa que fez a entrega",
+      "linha": "linha de produto",
+      "faturamento": "valor faturado da entrega (R$)",
+      "frete": "custo do frete (R$)",
+      "no_prazo": "1 se entregue dentro do prazo",
+      "completa": "1 se entregue completa e sem avaria",
+      "devolvida": "1 se houve devolução"
+    }
+  },
+  "periodo": { "campo": "data", "granularidade": "mes", "padrao": "ultimo", "comparar": "mes_anterior" },
+  "blocos": [
+    { "id": "k-fat", "tipo": "kpi", "titulo": "Faturamento", "metrica": "soma:faturamento", "formato": "moeda_curta", "variacao": "percentual", "icone": "receita" },
+    { "id": "k-frete", "tipo": "kpi", "titulo": "Custo de frete", "metrica": "soma:frete", "formato": "moeda_curta", "variacao": "percentual", "inverso": true, "icone": "caminhao" },
+    { "id": "k-res", "tipo": "kpi", "titulo": "Resultado após frete", "metrica": "soma:faturamento - soma:frete", "formato": "moeda_curta", "variacao": "percentual", "icone": "saldo" },
+    { "id": "k-otif", "tipo": "kpi", "titulo": "Entregas perfeitas (OTIF)", "metrica": "taxa:no_prazo&completa", "formato": "percentual", "variacao": "pontos", "icone": "alvo", "destaque": true },
+
+    { "id": "evolucao", "tipo": "barras_mensais", "titulo": "Evolução mensal", "series": [
+      { "nome": "Faturamento", "metrica": "soma:faturamento" },
+      { "nome": "Frete", "metrica": "soma:frete" }
+    ], "largura": 2 },
+    { "id": "transp", "tipo": "rosca", "titulo": "Volume por transportadora", "dimensao": "transportadora", "metrica": "contagem", "top": 3, "agrupar_resto": "Outras" },
+
+    { "id": "status", "tipo": "status", "titulo": "Pontualidade", "metrica": "taxa:no_prazo", "rotulos": ["No prazo", "Com atraso"] },
+    { "id": "linhas", "tipo": "barras_horizontais", "titulo": "Faturamento por linha", "dimensao": "linha", "metrica": "soma:faturamento", "mostrar": "participacao" },
+    { "id": "devol", "tipo": "tendencia", "titulo": "Devoluções", "metrica": "taxa:devolvida", "formato": "percentual", "variacao": "pontos", "inverso": true },
+
+    { "id": "ranking", "tipo": "ranking", "titulo": "Ranking de transportadoras", "dimensao": "transportadora", "colunas": [
+      { "nome": "Resultado", "metrica": "soma:faturamento - soma:frete", "formato": "moeda" },
+      { "nome": "OTIF", "metrica": "taxa:no_prazo&completa", "formato": "percentual" },
+      { "nome": "Entregas", "metrica": "contagem", "formato": "inteiro" }
+    ], "ordenar": "Resultado", "top": 5, "largura": 2 },
+    { "id": "ganho", "tipo": "ganho", "titulo": "Oportunidade de melhoria", "regra": "frete das entregas não perfeitas × 0,6 + faturamento devolvido × 0,1", "itens": ["Elevar o OTIF", "Reduzir reentregas", "Cortar devoluções"] },
+
+    { "id": "insights", "tipo": "insights", "titulo": "Leitura do período", "largura": 3 }
+  ]
+}

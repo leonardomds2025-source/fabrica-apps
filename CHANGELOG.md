@@ -6,6 +6,12 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 ### Adicionado
 - App `estudio-3d` (Estúdio de Logo 3D) v1.0.0: vinhetas 3D offline com three.js, fontes e modelos da marca embutidos; modo sem marca para clientes.
 
+## [0.5.0] - 2026-12-16
+### Adicionado
+- Motor print → dashboard: `dashboards/<nome>/planta.json` + CSV → `fabrica/dashboard/gerar.mjs` → app pronto em `apps/`.
+- Componentes SVG próprios (KPI, barras mensais, rosca, pontualidade, barras horizontais, tendência, ranking, oportunidade, leitura automática), filtro por mês e importação de CSV.
+- Piloto `painel-logistica` 1.0.0 com dados de demonstração.
+
 ## [0.4.0] - 2026-12-13
 ### Adicionado
 - Fábrica animada na central: robôs originais com 4 estados (parada, fabricando, sucesso, falha).
