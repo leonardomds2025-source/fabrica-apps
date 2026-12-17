@@ -1,7 +1,7 @@
 {
   "laboratorio": "Laboratório Leonardo Miguel",
   "repositorio": "leonardomds2025-source/fabrica-apps",
-  "gerado_em": "2026-12-17T00:48:46.180Z",
+  "gerado_em": "2026-12-17T02:11:25.320Z",
   "apps": [
     {
       "pasta": "estudio-3d",
@@ -89,9 +89,62 @@
           "mb": 1.6
         }
       }
+    },
+    {
+      "pasta": "retencao-em-foco",
+      "nome": "Retenção em foco",
+      "descricao": "Motivos de churn e desempenho da retenção (dados anonimizados)",
+      "versao": "1.0.0",
+      "cor": "#12141C",
+      "icone": "icones/retencao-em-foco.png",
+      "status": "publicado",
+      "publicado_em": "2026-12-17T02:11:24Z",
+      "versao_publicada": "1.0.0",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/retencao-em-foco-v1.0.0-b8",
+      "downloads": {
+        "android": {
+          "arquivo": "retencao-em-foco-1.0.0-android.apk",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/retencao-em-foco-v1.0.0-b8/retencao-em-foco-1.0.0-android.apk",
+          "mb": 5.5
+        },
+        "windows": {
+          "arquivo": "retencao-em-foco-1.0.0-windows-setup.exe",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/retencao-em-foco-v1.0.0-b8/retencao-em-foco-1.0.0-windows-setup.exe",
+          "mb": 1.2
+        },
+        "windows-msi": {
+          "arquivo": "retencao-em-foco-1.0.0-windows.msi",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/retencao-em-foco-v1.0.0-b8/retencao-em-foco-1.0.0-windows.msi",
+          "mb": 1.7
+        }
+      }
     }
   ],
   "historico": [
+    {
+      "app": "retencao-em-foco",
+      "versao": "1.0.0",
+      "build": 8,
+      "publicado_em": "2026-12-17T02:11:24Z",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/retencao-em-foco-v1.0.0-b8",
+      "arquivos": [
+        {
+          "nome": "retencao-em-foco-1.0.0-android.apk",
+          "mb": 5.5,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/retencao-em-foco-v1.0.0-b8/retencao-em-foco-1.0.0-android.apk"
+        },
+        {
+          "nome": "retencao-em-foco-1.0.0-windows-setup.exe",
+          "mb": 1.2,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/retencao-em-foco-v1.0.0-b8/retencao-em-foco-1.0.0-windows-setup.exe"
+        },
+        {
+          "nome": "retencao-em-foco-1.0.0-windows.msi",
+          "mb": 1.7,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/retencao-em-foco-v1.0.0-b8/retencao-em-foco-1.0.0-windows.msi"
+        }
+      ]
+    },
     {
       "app": "painel-logistica",
       "versao": "1.0.0",
@@ -215,11 +268,27 @@
   ],
   "esteira": [
     {
+      "numero": 8,
+      "status": "completed",
+      "resultado": "success",
+      "inicio": "2026-12-17T02:05:08Z",
+      "fim": "2026-12-17T02:11:25.641Z",
+      "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49956225340"
+    },
+    {
+      "numero": 7,
+      "status": "completed",
+      "resultado": "cancelled",
+      "inicio": "2026-12-17T02:02:48Z",
+      "fim": "2026-12-17T02:04:57Z",
+      "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49955879317"
+    },
+    {
       "numero": 6,
       "status": "completed",
       "resultado": "success",
       "inicio": "2026-12-17T00:44:35Z",
-      "fim": "2026-12-17T00:48:46.412Z",
+      "fim": "2026-12-17T00:49:23Z",
       "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49944179226"
     },
     {
