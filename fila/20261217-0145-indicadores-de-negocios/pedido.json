@@ -1,6 +1,6 @@
 {
   "nome": "Indicadores de negócios",
-  "status": "pendente",
+  "status": "recusado",
   "marca": "leonardo-miguel",
   "cliente": null,
   "cor": "#1F2550",
@@ -8,5 +8,6 @@
   "print": "print.jpg",
   "planilha": "dados.xlsx",
   "enviado_em": "2026-12-17T01:45:18.065Z",
-  "origem": "estudio-central"
+  "origem": "estudio-central",
+  "observacao_claude": "planilha corrompida pelo envio antigo (falha já corrigida); recarregue a Central e reenvie print e planilha"
 }

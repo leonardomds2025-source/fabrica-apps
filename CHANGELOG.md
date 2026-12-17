@@ -2,6 +2,10 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.6.1] - 2026-12-16
+### Corrigido
+- Estúdio: planilhas Excel (.xlsx) chegavam corrompidas porque eram lidas como texto; agora o envio preserva os bytes originais (CSV e Excel).
+
 ## [0.6.0] - 2026-12-16
 ### Adicionado
 - Estúdio de dashboards na Central: enviar print (escolher, arrastar ou colar), planilha opcional, marca própria ou do cliente e objetivo; o pedido entra em `fila/`.
