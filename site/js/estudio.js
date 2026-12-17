@@ -115,9 +115,13 @@
     }).then(function (img) {
       if (!csvSel) return { img: img, planilha: null };
       msg("Enviando a planilha…");
-      return lerArquivo(csvSel, false).then(function (txt) {
-        var nomeArq = /\.csv$/i.test(csvSel.name) ? "dados.csv" : "dados" + (csvSel.name.match(/\.[a-z0-9]+$/i) || [".txt"])[0];
-        return gh("/contents/fila/" + pasta + "/" + nomeArq, { method: "PUT", body: { message: "fila: planilha de " + nome, content: b64Texto(txt), branch: "main" } })
+      // Lê os bytes originais (dataURL → base64): preserva Excel (.xlsx) e CSV em qualquer codificação.
+      return lerArquivo(csvSel, true).then(function (url) {
+        var nomeArq = "dados" + ((csvSel.name.match(/\.[a-z0-9]+$/i) || [".csv"])[0]).toLowerCase();
+        var conteudo = String(url).split(",")[1] || "";
+        if (!conteudo) throw new Error("A planilha está vazia.");
+        if (conteudo.length > 34 * 1024 * 1024) throw new Error("Planilha grande demais para enviar pelo navegador (máx. ~25 MB).");
+        return gh("/contents/fila/" + pasta + "/" + nomeArq, { method: "PUT", body: { message: "fila: planilha de " + nome, content: conteudo, branch: "main" } })
           .then(function () { return { img: img, planilha: nomeArq }; });
       });
     }).then(function (r) {
