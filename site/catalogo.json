@@ -1,7 +1,7 @@
 {
   "laboratorio": "Laboratório Leonardo Miguel",
   "repositorio": "leonardomds2025-source/fabrica-apps",
-  "gerado_em": "2026-12-16T01:50:17.879Z",
+  "gerado_em": "2026-12-17T00:48:46.180Z",
   "apps": [
     {
       "pasta": "estudio-3d",
@@ -60,9 +60,62 @@
           "mb": 1.6
         }
       }
+    },
+    {
+      "pasta": "painel-logistica",
+      "nome": "Painel Logística",
+      "descricao": "Piloto print → dashboard: logística e transportes",
+      "versao": "1.0.0",
+      "cor": "#1F2550",
+      "icone": "icones/painel-logistica.png",
+      "status": "publicado",
+      "publicado_em": "2026-12-17T00:48:45Z",
+      "versao_publicada": "1.0.0",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/painel-logistica-v1.0.0-b6",
+      "downloads": {
+        "android": {
+          "arquivo": "painel-logistica-1.0.0-android.apk",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/painel-logistica-v1.0.0-b6/painel-logistica-1.0.0-android.apk",
+          "mb": 5.7
+        },
+        "windows": {
+          "arquivo": "painel-logistica-1.0.0-windows-setup.exe",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/painel-logistica-v1.0.0-b6/painel-logistica-1.0.0-windows-setup.exe",
+          "mb": 1.2
+        },
+        "windows-msi": {
+          "arquivo": "painel-logistica-1.0.0-windows.msi",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/painel-logistica-v1.0.0-b6/painel-logistica-1.0.0-windows.msi",
+          "mb": 1.6
+        }
+      }
     }
   ],
   "historico": [
+    {
+      "app": "painel-logistica",
+      "versao": "1.0.0",
+      "build": 6,
+      "publicado_em": "2026-12-17T00:48:45Z",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/painel-logistica-v1.0.0-b6",
+      "arquivos": [
+        {
+          "nome": "painel-logistica-1.0.0-android.apk",
+          "mb": 5.7,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/painel-logistica-v1.0.0-b6/painel-logistica-1.0.0-android.apk"
+        },
+        {
+          "nome": "painel-logistica-1.0.0-windows-setup.exe",
+          "mb": 1.2,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/painel-logistica-v1.0.0-b6/painel-logistica-1.0.0-windows-setup.exe"
+        },
+        {
+          "nome": "painel-logistica-1.0.0-windows.msi",
+          "mb": 1.6,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/painel-logistica-v1.0.0-b6/painel-logistica-1.0.0-windows.msi"
+        }
+      ]
+    },
     {
       "app": "estudio-3d",
       "versao": "1.0.0",
@@ -162,11 +215,19 @@
   ],
   "esteira": [
     {
+      "numero": 6,
+      "status": "completed",
+      "resultado": "success",
+      "inicio": "2026-12-17T00:44:35Z",
+      "fim": "2026-12-17T00:48:46.412Z",
+      "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49944179226"
+    },
+    {
       "numero": 5,
       "status": "completed",
       "resultado": "success",
       "inicio": "2026-12-16T01:44:41Z",
-      "fim": "2026-12-16T01:50:18.133Z",
+      "fim": "2026-12-16T01:50:31Z",
       "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49695413813"
     },
     {
