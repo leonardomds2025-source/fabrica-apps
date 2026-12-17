@@ -2,6 +2,10 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.6.2] - 2026-12-16
+### Corrigido
+- Scripts da Central e da vitrine com versão no endereço, para o navegador sempre buscar a versão mais nova após cada atualização.
+
 ## [0.6.1] - 2026-12-16
 ### Corrigido
 - Estúdio: planilhas Excel (.xlsx) chegavam corrompidas porque eram lidas como texto; agora o envio preserva os bytes originais (CSV e Excel).

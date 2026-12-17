@@ -1,6 +1,6 @@
 {
   "nome": "Retenção em foco",
-  "status": "producao",
+  "status": "recusado",
   "marca": "leonardo-miguel",
   "cliente": null,
   "cor": "#1F2550",
@@ -8,5 +8,6 @@
   "print": "print.jpg",
   "planilha": "dados.xlsx",
   "enviado_em": "2026-12-17T01:52:55.740Z",
-  "origem": "estudio-central"
+  "origem": "estudio-central",
+  "observacao_claude": "a página estava com a versão antiga do Estúdio e a planilha chegou corrompida; recarregue a Central e reenvie"
 }
