@@ -1,11 +1,11 @@
 {
-  "estado": "falha",
+  "estado": "fabricando",
   "app": "retencao-em-foco",
   "nome": "Retenção em foco",
   "versao": "1.0.0",
-  "build": 7,
-  "inicio": "2026-12-17T02:03:21.867Z",
-  "fim": "2026-12-17T02:04:53.020Z",
-  "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49955879317",
-  "atualizado_em": "2026-12-17T02:04:53.020Z"
+  "build": 8,
+  "inicio": "2026-12-17T02:05:14.224Z",
+  "fim": null,
+  "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49956225340",
+  "atualizado_em": "2026-12-17T02:05:14.224Z"
 }
