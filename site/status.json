@@ -1,11 +1,11 @@
 {
-  "estado": "fabricando",
+  "estado": "sucesso",
   "app": "painel-logistica",
   "nome": "Painel Logística",
   "versao": "1.0.0",
   "build": 6,
   "inicio": "2026-12-17T00:44:44.764Z",
-  "fim": null,
+  "fim": "2026-12-17T00:49:19.229Z",
   "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49944179226",
-  "atualizado_em": "2026-12-17T00:44:44.764Z"
+  "atualizado_em": "2026-12-17T00:49:19.229Z"
 }
