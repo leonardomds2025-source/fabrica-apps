@@ -1,0 +1,13 @@
+{
+  "nome": "Painel de Retenção",
+  "id": "br.com.leonardomiguel.retencaopremium.vitrine",
+  "versao": "1.0.0",
+  "cor": "#1F2550",
+  "entrada": "index.html",
+  "descricao": "Modelo de vitrine do Estúdio de Dashboards",
+  "autor": "Leonardo Miguel",
+  "janela": {
+    "largura": 1320,
+    "altura": 880
+  }
+}

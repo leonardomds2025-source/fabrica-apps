@@ -2,6 +2,17 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.8.0] - 2026-12-16
+### Adicionado
+- Estúdio de Dashboards v2: motor único `fabrica/dashboard/biblioteca/painel.html` com três temas (Leonardo Miguel, CLT, marca do cliente), linhas Demo e Premium, métricas declarativas (contagem, soma, média, únicos, taxa, subtração, divisão), blocos kpi, medidores, série, rosca, barras, espelho, tabela e leitura automática.
+- Premium: importação de Excel/CSV offline (SheetJS 0.18.5, Apache-2.0, em `biblioteca/vendor/`), ligação de colunas com sugestão automática e bloqueio de colunas pessoais, exportação CSV filtrada e PDF.
+- Demo: selo e marca-d'água "Demonstração", sem importação nem exportação.
+- `fabrica/dashboard/gerar2.mjs`: lê planta v2 + CSV/XLSX/JSON, codifica campos (ex.: operador → OP-xx, mapa salvo fora do repositório) e gera em paralelo a versão vitrine (marca LM, rótulos genéricos, amostra de 60–85% das linhas, números e flags alterados, termos da empresa trocados).
+- Página `site/modelos.html` e publicação automática dos modelos de vitrine em `/modelos/`.
+- Plantas `dashboards/logistica-v2` (demo) e `dashboards/retencao-v2` (premium, CLT); apps `logistica-demo`, `retencao-premium` e suas vitrines.
+### Segurança
+- Bases originais ficam em `dashboards/*/privado/` (ignorado pelo Git); a planta embutida no painel não leva caminhos, filtros de origem nem trocas da vitrine.
+
 ## [0.7.0] - 2026-12-16
 ### Adicionado
 - Biblioteca de modelos de dashboard (`fabrica/dashboard/modelos/`); o gerador aceita `planta.modelo`, dados em JSON e modo de marca CLT.

@@ -1,0 +1,33 @@
+{
+  "versao_motor": 2,
+  "tier": "demo",
+  "tema": "lm",
+  "app": { "pasta": "logistica-demo", "nome": "Painel Logística", "subtitulo": "Entregas, fretes e transportadoras", "id": "br.com.leonardomiguel.logisticademo", "versao": "1.0.0" },
+  "dados": { "arquivo": "dados-demo.csv", "separador": ";" },
+  "demo_dados": true,
+  "campos": {
+    "data": { "tipo": "data", "rotulo": "Data", "obrigatorio": true },
+    "cliente": { "tipo": "texto", "rotulo": "Cliente" },
+    "transportadora": { "tipo": "texto", "rotulo": "Transportadora", "obrigatorio": true, "publico": true },
+    "linha": { "tipo": "texto", "rotulo": "Linha", "publico": true },
+    "faturamento": { "tipo": "numero", "rotulo": "Faturamento", "obrigatorio": true },
+    "frete": { "tipo": "numero", "rotulo": "Frete", "obrigatorio": true },
+    "no_prazo": { "tipo": "flag", "rotulo": "No prazo" },
+    "completa": { "tipo": "flag", "rotulo": "Completa" },
+    "devolvida": { "tipo": "flag", "rotulo": "Devolvida" }
+  },
+  "periodo": { "campo": "data", "grao": "mes" },
+  "filtros": ["linha", "transportadora"],
+  "blocos": [
+    { "tipo": "kpi", "titulo": "Faturamento", "metrica": "soma:faturamento", "formato": "moeda_curta", "largura": 3 },
+    { "tipo": "kpi", "titulo": "Custo de frete", "metrica": "soma:frete", "formato": "moeda_curta", "inverso": true, "largura": 3 },
+    { "tipo": "kpi", "titulo": "Resultado após frete", "metrica": "soma:faturamento - soma:frete", "formato": "moeda_curta", "largura": 3 },
+    { "tipo": "kpi", "titulo": "Entregas perfeitas", "metrica": "taxa:no_prazo&completa", "formato": "percentual", "destaque": true, "largura": 3 },
+    { "tipo": "serie", "titulo": "Evolução mensal", "tipo_grafico": "barras", "series": [ { "nome": "Faturamento", "metrica": "soma:faturamento", "formato": "moeda_curta" }, { "nome": "Frete", "metrica": "soma:frete", "formato": "moeda_curta" } ], "largura": 8 },
+    { "tipo": "rosca", "titulo": "Volume por transportadora", "dimensao": "transportadora", "metrica": "contagem", "top": 3, "largura": 4 },
+    { "tipo": "espelho", "titulo": "Pontualidade por transportadora", "dimensao": "transportadora", "taxa": "taxa:no_prazo", "rotulos": ["No prazo", "Atraso"], "largura": 6 },
+    { "tipo": "barras_h", "titulo": "Faturamento por linha", "dimensao": "linha", "metrica": "soma:faturamento", "largura": 6 },
+    { "tipo": "tabela", "titulo": "Ranking de transportadoras", "dimensao": "transportadora", "colunas": [ { "nome": "Resultado", "metrica": "soma:faturamento - soma:frete", "formato": "moeda" }, { "nome": "OTIF", "metrica": "taxa:no_prazo&completa", "formato": "percentual" }, { "nome": "Devoluções", "metrica": "taxa:devolvida", "formato": "percentual" }, { "nome": "Entregas", "metrica": "contagem" } ], "largura": 8 },
+    { "tipo": "leitura", "titulo": "Leitura do período", "largura": 4 }
+  ]
+}

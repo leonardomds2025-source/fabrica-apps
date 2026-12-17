@@ -6,5 +6,15 @@ RAIZ="$(cd "$(dirname "$0")" && pwd)"
 rm -rf dist && mkdir dist
 cp -R "$RAIZ/site/." dist/
 rm -f dist/vercel.json
+# Modelos de vitrine do Estúdio de Dashboards (apps/*-vitrine) viram páginas em /modelos/.
+mkdir -p dist/modelos
+printf '[' > dist/modelos/lista.json; SEP=''
+for d in "$RAIZ"/apps/*-vitrine; do
+  [ -f "$d/index.html" ] || continue
+  n="$(basename "$d")"; mkdir -p "dist/modelos/$n"; cp "$d/index.html" "dist/modelos/$n/index.html"
+  nome="$(node -e "console.log(JSON.stringify(require('$d/app.json').nome))")"
+  printf '%s{"pasta":"%s","nome":%s}' "$SEP" "$n" "$nome" >> dist/modelos/lista.json; SEP=','
+done
+printf ']' >> dist/modelos/lista.json
 echo "vitrine copiada de $RAIZ/site para $(pwd)/dist"
 ls dist

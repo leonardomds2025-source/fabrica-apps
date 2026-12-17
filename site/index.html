@@ -34,6 +34,7 @@
   .logo { height:44px; width:auto; display:block; }
   .topo-linha { display:flex; align-items:center; justify-content:space-between; gap:12px; position:relative; z-index:1; }
   .ir-central { text-decoration:none; font-size:13px; padding:7px 14px; border-radius:999px; border:1px solid rgba(247,245,240,.25); color:var(--creme); }
+  @media (max-width: 430px) { .ir-central { padding:6px 10px; font-size:12px; } .topo-linha .logo { max-width:52vw; height:auto; } }
   .ir-central:hover, .ir-central:focus-visible { background:var(--creme); color:var(--indigo); outline:none; }
   .capa h1 { font-size: clamp(30px, 6vw, 46px); font-weight:650; letter-spacing:-.02em; margin-top:44px; line-height:1.1; }
   .capa p.sub { color:var(--nevoa); font-size: clamp(15px, 2.4vw, 18px); margin-top:10px; max-width:560px; }
@@ -91,7 +92,7 @@
   <div class="wrap">
     <div class="topo-linha">
       <img class="logo" src="marca/logo-horizontal-negativo.svg" alt="Leonardo Miguel — Direção que gera evolução">
-      <a class="ir-central" href="central">Central</a>
+      <span style="display:flex;gap:8px"><a class="ir-central" href="modelos">Modelos</a><a class="ir-central" href="central">Central</a></span>
     </div>
     <h1 data-revelar style="--i:0">Laboratório</h1>
     <p class="sub" data-revelar style="--i:1">A maternidade das ferramentas Leonardo Miguel. Cada painel nasce aqui e sai pronto para o celular e para o computador.</p>

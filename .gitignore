@@ -4,3 +4,4 @@ node_modules/
 *.keystore
 saida/
 dist/
+dashboards/*/privado/

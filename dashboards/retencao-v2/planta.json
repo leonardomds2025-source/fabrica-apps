@@ -1,0 +1,214 @@
+{
+  "versao_motor": 2,
+  "tier": "premium",
+  "tema": "clt",
+  "app": {
+    "pasta": "retencao-premium",
+    "nome": "Retenção em foco",
+    "subtitulo": "Motivos de cancelamento, alavancas e equipes",
+    "id": "br.com.leonardomiguel.retencaopremium",
+    "versao": "1.0.0"
+  },
+  "vitrine_nome": "Painel de Retenção",
+  "dados": {
+    "arquivo": "privado/exportacao.xlsx",
+    "filtrar": "r['Retido ?'] === 'SIM' || r['Retido ?'] === 'NAO'",
+    "codificar": {
+      "operador": "OP"
+    },
+    "mapa_codigos_fora": "/tmp/plan/mapa-operadores-v2.csv"
+  },
+  "nota_rodape": "dados anonimizados",
+  "campos": {
+    "data": {
+      "tipo": "data",
+      "rotulo": "Data de fechamento",
+      "origem": "Data Fechamento",
+      "obrigatorio": true
+    },
+    "retido": {
+      "tipo": "flag",
+      "rotulo": "Retido",
+      "origem": "Retido ?",
+      "obrigatorio": true
+    },
+    "linha": {
+      "tipo": "texto",
+      "rotulo": "Linha de negócio",
+      "origem": "Linha de Negócio",
+      "rotulo_vitrine": "Linha"
+    },
+    "regional": {
+      "tipo": "texto",
+      "rotulo": "Regional",
+      "origem": "Regional"
+    },
+    "motivo": {
+      "tipo": "texto",
+      "rotulo": "Motivo de cancelamento",
+      "origem": "Motivo Cancelamento",
+      "publico": true
+    },
+    "como": {
+      "tipo": "texto",
+      "rotulo": "Alavanca de retenção",
+      "origem": "Motivo Retenção",
+      "publico": true
+    },
+    "supervisor": {
+      "tipo": "texto",
+      "rotulo": "Supervisor",
+      "origem": "Supervisor",
+      "rotulo_vitrine": "Equipe"
+    },
+    "operador": {
+      "tipo": "texto",
+      "rotulo": "Operador",
+      "origem": "Usuario"
+    },
+    "subsegmento": {
+      "tipo": "texto",
+      "rotulo": "Subsegmento",
+      "origem": "SubSegmento",
+      "publico": true
+    }
+  },
+  "periodo": {
+    "campo": "data",
+    "grao": "dia"
+  },
+  "filtros": [
+    "linha",
+    "supervisor"
+  ],
+  "blocos": [
+    {
+      "tipo": "kpi",
+      "titulo": "Pedidos",
+      "metrica": "contagem",
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Retidos",
+      "metrica": "soma:retido",
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Cancelados",
+      "metrica": "contagem - soma:retido",
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Taxa de retenção",
+      "metrica": "taxa:retido",
+      "formato": "percentual",
+      "destaque": true,
+      "largura": 3
+    },
+    {
+      "tipo": "espelho",
+      "titulo": "Motivos de cancelamento",
+      "nota_titulo": "% retido × % cancelado",
+      "dimensao": "motivo",
+      "taxa": "taxa:retido",
+      "rotulos": [
+        "Retidos",
+        "Cancelados"
+      ],
+      "minimo": 100,
+      "largura": 8
+    },
+    {
+      "tipo": "barras_h",
+      "titulo": "Como retivemos",
+      "dimensao": "como",
+      "metrica": "contagem",
+      "onde": "retido=1",
+      "top": 3,
+      "largura": 4
+    },
+    {
+      "tipo": "serie",
+      "titulo": "Ritmo diário",
+      "series": [
+        {
+          "nome": "Retidos",
+          "metrica": "soma:retido"
+        },
+        {
+          "nome": "Cancelados",
+          "metrica": "contagem - soma:retido"
+        }
+      ],
+      "largura": 8
+    },
+    {
+      "tipo": "rosca",
+      "titulo": "Pedidos por linha",
+      "dimensao": "linha",
+      "metrica": "contagem",
+      "largura": 4
+    },
+    {
+      "tipo": "tabela",
+      "titulo": "Supervisores",
+      "dimensao": "supervisor",
+      "colunas": [
+        {
+          "nome": "Pedidos",
+          "metrica": "contagem"
+        },
+        {
+          "nome": "Retenção",
+          "metrica": "taxa:retido",
+          "formato": "percentual"
+        },
+        {
+          "nome": "Cancelados",
+          "metrica": "contagem - soma:retido"
+        }
+      ],
+      "largura": 6
+    },
+    {
+      "tipo": "tabela",
+      "titulo": "Operadores com maior retenção",
+      "dimensao": "operador",
+      "minimo": 80,
+      "top": 5,
+      "colunas": [
+        {
+          "nome": "Retenção",
+          "metrica": "taxa:retido",
+          "formato": "percentual"
+        },
+        {
+          "nome": "Pedidos",
+          "metrica": "contagem"
+        }
+      ],
+      "largura": 6
+    },
+    {
+      "tipo": "barras_h",
+      "titulo": "Retenção por regional",
+      "dimensao": "regional",
+      "metrica": "soma:retido",
+      "mostrar": "valor",
+      "top": 8,
+      "largura": 6
+    },
+    {
+      "tipo": "leitura",
+      "titulo": "Leitura do período",
+      "largura": 6
+    }
+  ],
+  "vitrine_trocar": {
+    "ALGAR": "OPERADORA",
+    "CALLINK": "EMPRESA"
+  }
+}
