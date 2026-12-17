@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esteira do Laboratório</title>
+<meta name="claude:search" content="Painel de operação de um estúdio de dashboards sob medida: quadro de pedidos por etapa, do briefing à entrega, com prazo de 48 horas para demonstrações e alerta de atraso. Também controla clientes, cobrança e a biblioteca de modelos reutilizáveis. Visual azul-índigo e creme, como um quadro kanban de produção.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#10132A);--card:light-dark(#FFFFFF,#191D3A);--card2:light-dark(#EFEBE2,#22274A);--ink:light-dark(#14172E,#F2F0EA);--soft:light-dark(#5D6690,#A9AEC0);--line:light-dark(#E6E1D6,#2C3260);--ind:#1F2550;--ok:light-dark(#2E7D5B,#5BC49A);--warn:light-dark(#A86A00,#F0B85A);--bad:light-dark(#B4443B,#F08A80);--acc:light-dark(#1F2550,#C9CEEA)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--soft);outline-offset:2px}
+.wrap{width:min(1240px,100% - 32px);margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--ind);color:#F7F5F0;padding:18px 0 0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.top img{height:34px;width:auto;display:block}
+.novo{background:#F7F5F0;color:#1F2550;border:0;border-radius:12px;padding:10px 18px;font-weight:700;min-height:44px}
+header h1{font-size:clamp(30px,5vw,46px);line-height:1.05;letter-spacing:-.02em;margin:18px 0 4px}
+header p{margin:0;color:#A9AEC0}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:rgba(247,245,240,.14);border-radius:16px;overflow:hidden;margin:20px 0 0}
+.kpi{background:#1F2550;padding:14px 16px}
+.kpi b{display:block;font-size:clamp(22px,3vw,30px);font-weight:800;font-variant-numeric:tabular-nums}
+.kpi span{font-size:13px;color:#A9AEC0}
+.kpi.alerta b{color:#F6A39B}
+nav{display:flex;gap:4px;margin-top:18px;overflow-x:auto}
+nav a{color:#A9AEC0;text-decoration:none;padding:12px 16px;border-radius:12px 12px 0 0;font-weight:600;white-space:nowrap}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:last-child{grid-column:1/-1}}
+</style>
+<header>
+  <div class="wrap">
+    <div class="top"><img src="logo-horizontal-negativo.svg" alt="Leonardo Miguel — Direção que gera evolução"><button class="novo" id="btn-novo" type="button">+ Novo pedido</button></div>
+    <h1>Esteira do Laboratório</h1>
+    <p id="resumo">Pedidos do briefing à entrega, com o prazo de cada um.</p>
+    <div class="kpis">
+      <div class="kpi"><b id="k-and">0</b><span>em andamento</span></div>
+      <div class="kpi" id="k-risco-box"><b id="k-risco">0</b><span>prazo em risco</span></div>
+      <div class="kpi"><b id="k-ent">0</b><span>entregues no mês</span></div>
+      <div class="kpi"><b id="k-rec">R$ 0</b><span>a receber</span></div>
+      <div class="kpi"><b id="k-pago">R$ 0</b><span>recebido no mês</span></div>
+    </div>
+    <nav aria-label="Seções">
+      <a href="#esteira">Esteira</a><a href="#cobranca">Cobrança</a><a href="#clientes">Clientes</a><a href="#biblioteca">Biblioteca</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+main{padding:18px 0 40px}
+.aviso{display:none;padding:12px 16px;border-radius:12px;background:var(--card2);color:var(--soft);font-size:14px;margin-bottom:14px}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--ind);color:#F7F5F0;border-color:var(--ind)}
+.busca{flex:1 1 200px;max-width:320px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;min-height:40px;font-size:16px}
+.quadro{display:grid;grid-template-columns:repeat(5,minmax(220px,1fr));gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.col{background:var(--card2);border-radius:16px;padding:12px;scroll-snap-align:start;min-height:320px}
+.col h2{font-size:14px;margin:2px 4px 10px;display:flex;justify-content:space-between;color:var(--soft)}
+.col h2 b{color:var(--ink)}
+.ped{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px;transition:transform .15s}
+.ped:hover{transform:translateY(-2px)}
+.ped strong{display:block;font-size:15px;line-height:1.3}
+.ped small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
+.lin{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:10px;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;background:var(--card2)}
+.tag.premium{background:var(--ind);color:#F7F5F0}
+.prazo{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+.prazo.ok{color:var(--ok)}.prazo.at{color:var(--warn)}.prazo.atr{color:var(--bad)}
+.barra{height:4px;background:var(--line);border-radius:4px;margin-top:8px;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--ok)}
+.ped.at .barra i{background:var(--warn)}.ped.atr .barra i{background:var(--bad)}
+.vazio{color:var(--soft);font-size:14px;padding:6px 4px}
+@media(max-width:900px){.quadro{grid-template-columns:repeat(5,minmax(78vw,1fr))}}
+</style>
+<main class="wrap">
+  <div class="aviso" id="aviso" role="status"></div>
+
+  <section id="v-esteira">
+    <div class="filtros">
+      <button class="chip" type="button" data-f="todos" aria-pressed="true">Todos</button>
+      <button class="chip" type="button" data-f="demo" aria-pressed="false">Demo</button>
+      <button class="chip" type="button" data-f="premium" aria-pressed="false">Premium</button>
+      <button class="chip" type="button" data-f="risco" aria-pressed="false">Prazo em risco</button>
+      <input class="busca" id="busca" type="search" placeholder="Buscar cliente ou modelo" aria-label="Buscar">
+    </div>
+    <div class="quadro" id="quadro"></div>
+  </section>
+
+<style>
+.tab{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.tab th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;padding:12px;border-bottom:1px solid var(--line)}
+.tab td{padding:12px;border-bottom:1px solid var(--line);font-size:15px}
+.tab tr:last-child td{border-bottom:0}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mini{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 12px;min-height:36px;font-size:14px;font-weight:600}
+.mini.forte{background:var(--ind);color:#F7F5F0;border-color:var(--ind)}
+.sec{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin:6px 0 14px}
+.sec h2{font-size:clamp(22px,3vw,30px);margin:0;line-height:1.1}
+.sec p{margin:2px 0 0;color:var(--soft)}
+.tot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.tot div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.tot b{display:block;font-size:26px;font-variant-numeric:tabular-nums}
+.tot span{color:var(--soft);font-size:14px}
+@media(max-width:600px){.tot{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--soft)}.stack td:empty{display:none}}
+</style>
+  <section id="v-cobranca" hidden>
+    <div class="sec"><div><h2>Cobrança</h2><p>O que já foi entregue e ainda não foi pago aparece primeiro.</p></div></div>
+    <div class="tot"><div><b id="c-aberto">R$ 0</b><span>entregue, a receber</span></div><div><b id="c-andamento">R$ 0</b><span>em produção (previsto)</span></div><div><b id="c-mes">R$ 0</b><span>recebido no mês</span></div></div>
+    <table class="tab stack"><thead><tr><th>Cliente</th><th>Pedido</th><th>Situação</th><th class="n">Valor</th><th></th></tr></thead><tbody id="t-cob"></tbody></table>
+  </section>
+
+  <section id="v-clientes" hidden>
+    <div class="sec"><div><h2>Clientes</h2><p>Quem já pediu, quanto rendeu e como falar com cada um.</p></div><button class="mini forte" type="button" id="btn-cli">+ Cliente</button></div>
+    <table class="tab stack"><thead><tr><th>Cliente</th><th>Segmento</th><th>Contato</th><th class="n">Pedidos</th><th class="n">Faturado</th><th></th></tr></thead><tbody id="t-cli"></tbody></table>
+  </section>
+
+<style>
+.bib{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.bib article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.bib h3{margin:0;font-size:17px}
+.bib small{color:var(--soft);font-size:13px}
+.bib p{margin:0;font-size:14px;color:var(--soft);flex:1}
+.bib a{color:var(--acc);font-weight:700;font-size:14px}
+.bib .acoes{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:6px}
+</style>
+  <section id="v-biblioteca" hidden>
+    <div class="sec"><div><h2>Biblioteca de modelos</h2><p>Modelos de pronta entrega. Demo em até 48h; Premium com reunião de briefing.</p></div></div>
+    <div class="bib" id="bib"></div>
+  </section>
+</main>
+
+<style>
+dialog{border:0;border-radius:20px;padding:0;width:min(560px,100% - 24px);max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(10,12,30,.4)}
+dialog::backdrop{background:rgba(10,12,30,.55)}
+dialog form{padding:20px;display:grid;gap:12px}
+dialog h3{margin:0;font-size:21px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--soft)}
+input,select,textarea{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;font-size:16px;min-height:44px;width:100%}
+textarea{min-height:76px;resize:vertical}
+.rod{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.rod div{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:0;border-radius:12px;padding:10px 16px;min-height:44px;font-weight:700;background:var(--ind);color:#F7F5F0}
+.btn.sec2{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.perigo{background:transparent;color:var(--bad);box-shadow:inset 0 0 0 1.5px var(--bad)}
+.etapas{display:flex;gap:4px}
+.etapas span{flex:1;height:6px;border-radius:6px;background:var(--line)}
+.etapas span.on{background:var(--ind)}
+:root[data-theme=dark] .etapas span.on{background:#A9AEC0}
+.caixa{background:var(--card2);border-radius:12px;padding:12px;display:grid;gap:8px;font-size:14px}
+.msg{font-size:14px;color:var(--soft);min-height:1em}
+@media(max-width:520px){.grid2{grid-template-columns:1fr}}
+</style>
+<dialog id="dlg-ped" aria-labelledby="dp-t">
+  <form id="f-ped" method="dialog">
+    <h3 id="dp-t">Novo pedido</h3>
+    <div class="etapas" id="dp-etapas" hidden></div>
+    <label>Cliente<input id="p-cliente" list="lista-cli" required autocomplete="off"></label>
+    <datalist id="lista-cli"></datalist>
+    <div class="grid2">
+      <label>Linha<select id="p-tipo"><option value="demo">Demo (48h)</option><option value="premium">Premium</option></select></label>
+      <label>Valor (R$)<input id="p-valor" type="number" min="0" step="10" inputmode="decimal"></label>
+    </div>
+    <label>Modelo<select id="p-modelo"></select></label>
+    <div class="grid2">
+      <label>Tema<select id="p-tema"><option value="lm">Leonardo Miguel</option><option value="cliente">Marca do cliente</option><option value="clt">Neutro</option></select></label>
+      <label>Prazo<input id="p-prazo" type="datetime-local"></label>
+    </div>
+    <label>KPIs obrigatórios e regras<textarea id="p-notas" placeholder="Ex.: faturamento, margem por loja; meta mensal de 92%"></textarea></label>
+    <label id="lb-link" hidden>Link da entrega<input id="p-link" type="url" placeholder="https://"></label>
+    <div class="caixa" id="cx-brief" hidden>
+      <b>Reunião de briefing</b>
+      <div class="grid2"><label>Data e hora<input id="p-brief" type="datetime-local"></label><label>E-mail do cliente (convite)<input id="p-email" type="email" autocomplete="off"></label></div>
+      <div><button class="btn sec2" type="button" id="btn-agendar">Agendar no Google Agenda</button></div>
+      <div class="msg" id="msg-brief"></div>
+    </div>
+    <div class="msg" id="msg-ped"></div>
+    <div class="rod">
+      <div><button class="btn perigo" type="button" id="btn-excluir" hidden>Excluir</button></div>
+      <div>
+        <button class="btn sec2" type="button" id="btn-voltar" hidden>← Etapa</button>
+        <button class="btn sec2" type="button" id="btn-avancar" hidden>Etapa →</button>
+        <button class="btn sec2" type="button" id="btn-pago" hidden>Marcar pago</button>
+        <button class="btn sec2" type="button" value="cancel" id="btn-fechar">Fechar</button>
+        <button class="btn" type="submit" id="btn-salvar">Salvar</button>
+      </div>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-cli" aria-labelledby="dc-t">
+  <form id="f-cli" method="dialog">
+    <h3 id="dc-t">Cliente</h3>
+    <label>Nome<input id="c-nome" required autocomplete="off"></label>
+    <div class="grid2"><label>Segmento<input id="c-seg" autocomplete="off"></label><label>Contato<input id="c-contato" placeholder="e-mail ou WhatsApp" autocomplete="off"></label></div>
+    <label>Notas<textarea id="c-notas"></textarea></label>
+    <div class="msg" id="msg-cli"></div>
+    <div class="rod"><div></div><div><button class="btn sec2" type="button" id="cli-fechar">Fechar</button><button class="btn" type="submit">Salvar</button></div></div>
+  </form>
+</dialog>
+
+<script>
+{
+const ETAPAS = ["Briefing", "Dados", "Produção", "Revisão", "Entregue"];
+const MODELOS = [
+  { id: "padrao-lm-vendas", nome: "Padrão Leonardo Miguel · Vendas", seg: "Comércio e serviços", desc: "Faturamento, margem, ticket médio, canais, produtos, regiões e ranking de vendedores.", pasta: "1Rm1NIId3x1GCsjQTDCxsfKeadVlIxrv4" },
+  { id: "painel-simples-atendimento", nome: "Painel simples · Atendimento", seg: "Atendimento ao cliente", desc: "Volume, resolução, tempo médio e nota, por canal e assunto.", pasta: "1jltGTLi4neB-Sg6mvl0gcYs56fIA-pc5" },
+  { id: "logistica", nome: "Logística · Entregas e fretes", seg: "Distribuição e transporte", desc: "Faturamento, frete, OTIF, pontualidade por transportadora e ranking.", pasta: "1X6fmfnfhdVhZuolb5DUp4Qqg63JUelTD" },
+  { id: "retencao", nome: "Retenção · Motivos e alavancas", seg: "Telecom, assinaturas e recorrência", desc: "Pedidos de cancelamento, retenção, motivos, alavancas, equipes e operadores.", pasta: "1Yh3QmlATLBV4CTjNr0rhTMtVSyZeIrR2" },
+  { id: "personalizado", nome: "Personalizado a partir de print", seg: "Sob medida", desc: "Estrutura inspirada no print do cliente, com visual e textos próprios.", pasta: "" }
+];
+const PASTA_RAIZ = "1MAVwR2U2ZAzsMP4Q-4oIUECmwFh0S4C4";
+const HORA = 36e5;
+const $ = (i) => document.getElementById(i);
+const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const brl = (v) => "R$ " + new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(+v || 0);
+const novoId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+const modeloNome = (id) => (MODELOS.find((m) => m.id === id) || { nome: id || "—" }).nome;
+const pad = (n) => String(n).padStart(2, "0");
+const paraInput = (ms) => { if (!ms) return ""; const d = new Date(ms); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+const deInput = (s) => (s ? new Date(s).getTime() : null);
+const fmtData = (ms) => ms ? new Date(ms).toLocaleString("pt-BR", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }) : "—";
+const mesAtual = (ms) => { if (!ms) return false; const a = new Date(ms), b = new Date(); return a.getMonth() === b.getMonth() && a.getFullYear() === b.getFullYear(); };
+
+let pedidos = [], clientes = [], db = null, filtro = "todos", aberto = null;
+
+function situacao(p) {
+  if (p.etapa >= 4) return { cls: "ok", txt: "entregue", frac: 1 };
+  if (!p.prazo) return { cls: "ok", txt: "sem prazo", frac: 0 };
+  const resta = p.prazo - Date.now(), total = Math.max(HORA, p.prazo - (p.criado || p.prazo - 48 * HORA));
+  const frac = Math.min(1, Math.max(0, 1 - resta / total));
+  if (resta < 0) { const h = Math.ceil(-resta / HORA); return { cls: "atr", txt: h >= 48 ? `atrasado ${Math.round(h / 24)} dias` : `atrasado ${h}h`, frac: 1 }; }
+  const h = Math.floor(resta / HORA);
+  const txt = h >= 48 ? `${Math.round(h / 24)} dias` : h >= 1 ? `${h}h restantes` : `${Math.max(1, Math.floor(resta / 6e4))} min`;
+  return { cls: resta < 12 * HORA ? "at" : "ok", txt, frac };
+}
+
+function render() {
+  const busca = $("busca").value.trim().toLowerCase();
+  const vis = pedidos.filter((p) => {
+    if (filtro === "demo" || filtro === "premium") { if (p.tipo !== filtro) return false; }
+    if (filtro === "risco") { const s = situacao(p); if (s.cls === "ok" || p.etapa >= 4) return false; }
+    return !busca || (p.cliente + " " + modeloNome(p.modelo)).toLowerCase().includes(busca);
+  });
+  $("quadro").innerHTML = ETAPAS.map((nome, e) => {
+    const lista = vis.filter((p) => (p.etapa || 0) === e).sort((a, b) => (a.prazo || 9e15) - (b.prazo || 9e15));
+    const cards = lista.map((p) => {
+      const s = situacao(p);
+      return `<button class="ped ${e < 4 ? s.cls : ""}" type="button" data-id="${esc(p.id)}"><strong>${esc(p.cliente)}</strong><small>${esc(modeloNome(p.modelo))}</small>
+        <div class="lin"><span class="tag ${p.tipo === "premium" ? "premium" : ""}">${p.tipo === "premium" ? "Premium" : "Demo"}</span>${e < 4 ? `<span class="prazo ${s.cls}">${esc(s.txt)}</span>` : `<span class="prazo ${p.pago ? "ok" : "at"}">${p.pago ? "pago" : "a receber"}</span>`}</div>
+        ${e < 4 ? `<div class="barra"><i style="width:${(s.frac * 100).toFixed(0)}%"></i></div>` : ""}</button>`;
+    }).join("");
+    return `<div class="col"><h2>${nome}<b>${lista.length}</b></h2>${cards || '<div class="vazio">Nada aqui.</div>'}</div>`;
+  }).join("");
+
+  const and = pedidos.filter((p) => (p.etapa || 0) < 4);
+  const risco = and.filter((p) => situacao(p).cls !== "ok").length;
+  $("k-and").textContent = and.length;
+  $("k-risco").textContent = risco;
+  $("k-risco-box").classList.toggle("alerta", risco > 0);
+  $("k-ent").textContent = pedidos.filter((p) => p.etapa >= 4 && mesAtual(p.entregue_em)).length;
+  const aReceber = pedidos.filter((p) => p.etapa >= 4 && !p.pago).reduce((s, p) => s + (+p.valor || 0), 0);
+  const recebido = pedidos.filter((p) => p.pago && mesAtual(p.pago_em)).reduce((s, p) => s + (+p.valor || 0), 0);
+  $("k-rec").textContent = brl(aReceber);
+  $("k-pago").textContent = brl(recebido);
+  const prox = and.filter((p) => p.prazo).sort((a, b) => a.prazo - b.prazo)[0];
+  $("resumo").textContent = prox ? `Próxima entrega: ${prox.cliente}, ${fmtData(prox.prazo)}.` : "Pedidos do briefing à entrega, com o prazo de cada um.";
+
+  $("c-aberto").textContent = brl(aReceber);
+  $("c-andamento").textContent = brl(and.reduce((s, p) => s + (+p.valor || 0), 0));
+  $("c-mes").textContent = brl(recebido);
+  const cob = pedidos.slice().sort((a, b) => (rank(a) - rank(b)) || ((b.entregue_em || b.criado || 0) - (a.entregue_em || a.criado || 0)));
+  function rank(p) { return p.etapa >= 4 && !p.pago ? 0 : p.etapa < 4 ? 1 : 2; }
+  $("t-cob").innerHTML = cob.length ? cob.map((p) => `<tr><td>${esc(p.cliente)}</td><td>${esc(modeloNome(p.modelo))} · ${p.tipo === "premium" ? "Premium" : "Demo"}</td><td>${p.pago ? "Pago em " + esc(fmtData(p.pago_em)) : p.etapa >= 4 ? "Entregue, a receber" : "Em " + ETAPAS[p.etapa || 0].toLowerCase()}</td><td class="n">${brl(p.valor)}</td><td class="n">${p.etapa >= 4 && !p.pago ? `<button class="mini forte" type="button" data-pagar="${esc(p.id)}">Recebido</button>` : `<button class="mini" type="button" data-id="${esc(p.id)}">Abrir</button>`}</td></tr>`).join("") : `<tr><td colspan="5" class="vazio">Nenhum pedido ainda.</td></tr>`;
+
+  const nomes = new Map();
+  clientes.forEach((c) => nomes.set(c.nome.toLowerCase(), { ...c, n: 0, fat: 0 }));
+  pedidos.forEach((p) => { const k = (p.cliente || "").toLowerCase(); if (!nomes.has(k)) nomes.set(k, { nome: p.cliente, n: 0, fat: 0 }); const c = nomes.get(k); c.n++; if (p.pago) c.fat += +p.valor || 0; });
+  const lc = [...nomes.values()].sort((a, b) => b.fat - a.fat || a.nome.localeCompare(b.nome));
+  $("t-cli").innerHTML = lc.length ? lc.map((c) => `<tr><td><b>${esc(c.nome)}</b></td><td>${esc(c.segmento || "")}</td><td>${esc(c.contato || "")}</td><td class="n">${c.n}</td><td class="n">${brl(c.fat)}</td><td class="n"><button class="mini" type="button" data-cli="${esc(c.id || "")}" data-nome="${esc(c.nome)}">Editar</button></td></tr>`).join("") : `<tr><td colspan="6" class="vazio">Nenhum cliente ainda.</td></tr>`;
+  $("lista-cli").innerHTML = lc.map((c) => `<option value="${esc(c.nome)}"></option>`).join("");
+}
+
+$("bib").innerHTML = MODELOS.map((m) => `<article><small>${esc(m.seg)}</small><h3>${esc(m.nome)}</h3><p>${esc(m.desc)}</p><div class="acoes">${m.pasta ? `<a href="https://drive.google.com/drive/folders/${m.pasta}">Pasta no Drive</a>` : ""}<button class="mini" type="button" data-usar="${m.id}">Novo pedido com este</button></div></article>`).join("") +
+  `<article><small>Repositório</small><h3>Biblioteca completa</h3><p>Plantas, bases fictícias, prévias e a planilha "Catálogo de modelos".</p><div class="acoes"><a href="https://drive.google.com/drive/folders/${PASTA_RAIZ}">Abrir no Drive</a></div></article>`;
+$("p-modelo").innerHTML = MODELOS.map((m) => `<option value="${m.id}">${esc(m.nome)}</option>`).join("");
+
+function mostrarVista() {
+  const v = (location.hash || "#esteira").slice(1);
+  const ok = ["esteira", "cobranca", "clientes", "biblioteca"].includes(v) ? v : "esteira";
+  ["esteira", "cobranca", "clientes", "biblioteca"].forEach((n) => { $("v-" + n).hidden = n !== ok; });
+  document.querySelectorAll("nav a").forEach((a) => a.setAttribute("aria-current", a.getAttribute("href") === "#" + ok ? "page" : "false"));
+}
+addEventListener("hashchange", mostrarVista);
+mostrarVista();
+
+function aviso(t) { $("aviso").textContent = t || ""; $("aviso").style.display = t ? "block" : "none"; }
+
+async function gravar(col, obj) {
+  const i = col === "pedidos" ? pedidos : clientes;
+  const k = i.findIndex((x) => x.id === obj.id);
+  if (k >= 0) i[k] = obj; else i.push(obj);
+  render();
+  if (!db) return;
+  const { id, ...dados } = obj;
+  await db.doc(col + "/" + id).set(dados);
+}
+async function apagar(col, id) {
+  if (col === "pedidos") pedidos = pedidos.filter((p) => p.id !== id); else clientes = clientes.filter((c) => c.id !== id);
+  render();
+  if (db) await db.doc(col + "/" + id).delete();
+}
+
+function abrirPedido(id, modelo) {
+  const p = id ? pedidos.find((x) => x.id === id) : null;
+  aberto = p ? { ...p } : null;
+  $("dp-t").textContent = p ? p.cliente : "Novo pedido";
+  $("p-cliente").value = p ? p.cliente : "";
+  $("p-tipo").value = p ? p.tipo : "demo";
+  $("p-valor").value = p ? (p.valor ?? "") : "";
+  $("p-modelo").value = p ? p.modelo : (modelo || "padrao-lm-vendas");
+  $("p-tema").value = p ? (p.tema || "lm") : "lm";
+  $("p-prazo").value = paraInput(p ? p.prazo : Date.now() + 48 * HORA);
+  $("p-notas").value = p ? (p.notas || "") : "";
+  $("p-link").value = p ? (p.link || "") : "";
+  $("p-brief").value = paraInput(p && p.briefing_em);
+  $("p-email").value = "";
+  $("msg-ped").textContent = ""; $("msg-brief").textContent = p && p.briefing_em ? `Briefing marcado para ${fmtData(p.briefing_em)}.` : "";
+  $("dp-etapas").hidden = !p;
+  if (p) $("dp-etapas").innerHTML = ETAPAS.map((e, i) => `<span class="${i <= (p.etapa || 0) ? "on" : ""}" title="${e}"></span>`).join("");
+  ["btn-excluir", "btn-voltar", "btn-avancar", "btn-pago"].forEach((b) => { $(b).hidden = !p; });
+  if (p) {
+    $("btn-voltar").hidden = (p.etapa || 0) === 0;
+    $("btn-avancar").hidden = (p.etapa || 0) >= 4;
+    $("btn-avancar").textContent = (p.etapa || 0) === 3 ? "Entregar ✓" : `${ETAPAS[(p.etapa || 0) + 1]} →`;
+    $("btn-pago").hidden = p.pago || (p.etapa || 0) < 4;
+    $("btn-excluir").textContent = "Excluir";
+  }
+  $("lb-link").hidden = !p;
+  atualizarBriefing();
+  $("dlg-ped").showModal();
+}
+function atualizarBriefing() { $("cx-brief").hidden = $("p-tipo").value !== "premium"; }
+$("p-tipo").addEventListener("change", () => {
+  atualizarBriefing();
+  if (!aberto) $("p-prazo").value = paraInput(Date.now() + ($("p-tipo").value === "premium" ? 10 * 24 : 48) * HORA);
+});
+
+function lerForm() {
+  const base = aberto || { id: novoId(), criado: Date.now(), etapa: 0, pago: false };
+  return { ...base, cliente: $("p-cliente").value.trim(), tipo: $("p-tipo").value, valor: $("p-valor").value === "" ? null : +$("p-valor").value, modelo: $("p-modelo").value, tema: $("p-tema").value, prazo: deInput($("p-prazo").value), notas: $("p-notas").value.trim(), link: $("p-link").value.trim(), briefing_em: deInput($("p-brief").value) || base.briefing_em || null };
+}
+async function salvarPedido(p, fechar) {
+  if (!p.cliente) { $("msg-ped").textContent = "Informe o cliente."; return false; }
+  try {
+    await gravar("pedidos", p);
+    if (!clientes.some((c) => c.nome.toLowerCase() === p.cliente.toLowerCase())) await gravar("clientes", { id: novoId(), nome: p.cliente, segmento: "", contato: "", notas: "" });
+    if (fechar) $("dlg-ped").close();
+    return true;
+  } catch (e) { $("msg-ped").textContent = "Não foi possível salvar agora. Tente de novo."; return false; }
+}
+$("f-ped").addEventListener("submit", (ev) => { ev.preventDefault(); salvarPedido(lerForm(), true); });
+$("btn-fechar").addEventListener("click", () => $("dlg-ped").close());
+$("btn-avancar").addEventListener("click", async () => {
+  const p = lerForm(); p.etapa = Math.min(4, (p.etapa || 0) + 1); if (p.etapa === 4) p.entregue_em = Date.now();
+  if (await salvarPedido(p, false)) abrirPedido(p.id);
+});
+$("btn-voltar").addEventListener("click", async () => {
+  const p = lerForm(); p.etapa = Math.max(0, (p.etapa || 0) - 1); if (p.etapa < 4) p.entregue_em = null;
+  if (await salvarPedido(p, false)) abrirPedido(p.id);
+});
+$("btn-pago").addEventListener("click", async () => { const p = lerForm(); p.pago = true; p.pago_em = Date.now(); if (await salvarPedido(p, false)) abrirPedido(p.id); });
+$("btn-excluir").addEventListener("click", async () => {
+  const b = $("btn-excluir");
+  if (b.textContent === "Excluir") { b.textContent = "Confirmar exclusão"; return; }
+  try { await apagar("pedidos", aberto.id); $("dlg-ped").close(); } catch (e) { $("msg-ped").textContent = "Não foi possível excluir agora."; }
+});
+
+$("btn-agendar").addEventListener("click", async () => {
+  const quando = deInput($("p-brief").value), msg = $("msg-brief");
+  if (!quando) { msg.textContent = "Escolha a data e a hora do briefing."; return; }
+  const p = lerForm();
+  if (!p.cliente) { msg.textContent = "Informe o cliente antes."; return; }
+  const mcp = await claude.use("mcp");
+  if (!mcp) { msg.textContent = "Agenda indisponível nesta visualização. Abra a esteira no Claude com o Google Agenda conectado."; return; }
+  msg.textContent = "Criando o evento…";
+  const iso = (ms) => paraInput(ms) + ":00";
+  const email = $("p-email").value.trim();
+  const entrada = { summary: `Briefing Premium · ${p.cliente}`, startTime: iso(quando), endTime: iso(quando + HORA), timeZone: "America/Sao_Paulo", addGoogleMeetUrl: true,
+    description: `Alinhamento de visões e KPIs obrigatórios.\nModelo: ${modeloNome(p.modelo)}\nNotas: ${p.notas || "-"}`, overrideReminders: [{ method: "popup", minutes: 60 }] };
+  if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) entrada.attendees = [{ email }];
+  try {
+    const r = await mcp.callTool("Google Calendar", "create_event", entrada);
+    const ev = r && r.payload ? (typeof r.payload === "string" ? JSON.parse(r.payload) : r.payload) : {};
+    p.briefing_em = quando; p.briefing_evento = ev.id || ev.eventId || "criado";
+    await salvarPedido(p, false); aberto = { ...p };
+    msg.textContent = `Briefing agendado para ${fmtData(quando)}` + (entrada.attendees ? ", convite enviado." : ".");
+  } catch (e) {
+    msg.textContent = e && e.code === "server_not_connected" ? "Conecte o Google Agenda no Claude para agendar daqui." : "Não foi possível criar o evento agora.";
+  }
+});
+
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest("[data-id],[data-pagar],[data-usar],[data-cli],.chip");
+  if (!b) return;
+  if (b.classList.contains("chip")) { filtro = b.dataset.f; document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", c === b)); render(); return; }
+  if (b.dataset.pagar) { const p = pedidos.find((x) => x.id === b.dataset.pagar); if (p) { b.disabled = true; try { await gravar("pedidos", { ...p, pago: true, pago_em: Date.now() }); } catch (e) { aviso("Não foi possível registrar o pagamento agora."); b.disabled = false; } } return; }
+  if (b.dataset.usar) { abrirPedido(null, b.dataset.usar); return; }
+  if (b.hasAttribute("data-cli")) { abrirCliente(b.dataset.cli, b.dataset.nome); return; }
+  if (b.dataset.id) abrirPedido(b.dataset.id);
+});
+$("btn-novo").addEventListener("click", () => abrirPedido(null));
+$("busca").addEventListener("input", render);
+
+let cliAberto = null;
+function abrirCliente(id, nome) {
+  const c = clientes.find((x) => x.id === id) || (nome ? clientes.find((x) => x.nome === nome) : null);
+  cliAberto = c ? { ...c } : null;
+  $("c-nome").value = c ? c.nome : (nome || ""); $("c-seg").value = c ? c.segmento || "" : ""; $("c-contato").value = c ? c.contato || "" : ""; $("c-notas").value = c ? c.notas || "" : "";
+  $("msg-cli").textContent = ""; $("dlg-cli").showModal();
+}
+$("btn-cli").addEventListener("click", () => abrirCliente());
+$("cli-fechar").addEventListener("click", () => $("dlg-cli").close());
+$("f-cli").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const c = { ...(cliAberto || { id: novoId() }), nome: $("c-nome").value.trim(), segmento: $("c-seg").value.trim(), contato: $("c-contato").value.trim(), notas: $("c-notas").value.trim() };
+  if (!c.nome) { $("msg-cli").textContent = "Informe o nome."; return; }
+  try { await gravar("clientes", c); $("dlg-cli").close(); } catch (e) { $("msg-cli").textContent = "Não foi possível salvar agora."; }
+});
+
+render();
+setInterval(render, 60000);
+
+(async () => {
+  const espera = setTimeout(() => aviso("Carregando seus pedidos… se demorar, verifique a conexão."), 10000);
+  db = window.claude ? await claude.use("db") : null;
+  if (!db) { clearTimeout(espera); aviso("Sem banco de dados nesta visualização: o que você lançar aqui não fica salvo. Abra a esteira pelo Claude, conectado à sua conta."); return; }
+  const lista = (snap) => snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+  db.collection("pedidos").onSnapshot((snap) => { clearTimeout(espera); aviso(""); pedidos = lista(snap); render(); }, () => { clearTimeout(espera); aviso("Não foi possível ler os pedidos agora."); });
+  db.collection("clientes").onSnapshot((snap) => { clientes = lista(snap); render(); }, () => {});
+})();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
