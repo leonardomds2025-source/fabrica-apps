@@ -1,6 +1,6 @@
 {
   "nome": "Retenção em foco",
-  "status": "recusado",
+  "status": "pronto",
   "marca": "leonardo-miguel",
   "cliente": null,
   "cor": "#1F2550",
@@ -9,5 +9,6 @@
   "planilha": "dados.xlsx",
   "enviado_em": "2026-12-17T01:52:55.740Z",
   "origem": "estudio-central",
-  "observacao_claude": "a página estava com a versão antiga do Estúdio e a planilha chegou corrompida; recarregue a Central e reenvie"
+  "observacao_claude": "processado com a planilha enviada no chat; dados anonimizados, modo CLT",
+  "resultado": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/retencao-em-foco-v1.0.0-b8"
 }
