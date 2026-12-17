@@ -30,18 +30,21 @@ function lerCSV(txt) {
   });
 }
 
-const dados = lerCSV(fs.readFileSync(path.join(DIR, planta.dados.arquivo), "utf8"));
+const arqDados = path.join(DIR, planta.dados.arquivo);
+const dados = arqDados.endsWith(".json") ? JSON.parse(fs.readFileSync(arqDados, "utf8")) : lerCSV(fs.readFileSync(arqDados, "utf8"));
 const limpaSvg = (f) => fs.readFileSync(path.join(RAIZ, "marca", f), "utf8").replace(/<\?xml[^>]*\?>/, "").trim();
 const json = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
 
-let html = fs.readFileSync(path.join(RAIZ, "fabrica", "dashboard", "modelo.html"), "utf8");
-const trocar = (marca, valor) => {
-  if (!html.includes(marca)) throw new Error(`Modelo sem o marcador ${marca}`);
+// Modelo: padrão (logística) ou um da biblioteca em fabrica/dashboard/modelos/<nome>.html
+const modelo = planta.modelo ? path.join(RAIZ, "fabrica", "dashboard", "modelos", `${planta.modelo}.html`) : path.join(RAIZ, "fabrica", "dashboard", "modelo.html");
+let html = fs.readFileSync(modelo, "utf8");
+const trocar = (marca, valor, opcional) => {
+  if (!html.includes(marca)) { if (opcional) return; throw new Error(`Modelo sem o marcador ${marca}`); }
   html = html.split(marca).join(valor);
 };
-trocar("__TITULO__", `${app.nome} · Laboratório Leonardo Miguel`);
-trocar("__LOGO__", limpaSvg("logo-horizontal-negativo.svg"));
-trocar("__ASSINATURA__", limpaSvg("assinatura-rodape-cor.svg"));
+trocar("__TITULO__", planta.modo_marca === "clt" ? app.nome : `${app.nome} · Laboratório Leonardo Miguel`);
+trocar("__LOGO__", limpaSvg("logo-horizontal-negativo.svg"), true);
+trocar("__ASSINATURA__", limpaSvg("assinatura-rodape-cor.svg"), true);
 trocar("/*__MOVIMENTO__*/", fs.readFileSync(path.join(RAIZ, "site", "js", "movimento.js"), "utf8"));
 trocar("/*__PLANTA__*/null", json(planta));
 trocar("/*__DADOS__*/null", json(dados));
@@ -50,9 +53,10 @@ const saida = path.join(RAIZ, "apps", app.pasta);
 fs.mkdirSync(saida, { recursive: true });
 fs.writeFileSync(path.join(saida, "index.html"), html);
 fs.writeFileSync(path.join(saida, "app.json"), JSON.stringify({
-  nome: app.nome, id: app.id, versao: app.versao, cor: "#1F2550", entrada: "index.html",
+  nome: app.nome, id: app.id, versao: app.versao, cor: app.cor || "#1F2550", entrada: "index.html",
   descricao: app.descricao, autor: "Leonardo Miguel", janela: { largura: 1320, altura: 860 },
 }, null, 2) + "\n");
 
 const kb = (fs.statSync(path.join(saida, "index.html")).size / 1024).toFixed(0);
-console.log(`✔ ${app.nome}: ${dados.length} linhas, ${planta.blocos.length} blocos → apps/${app.pasta}/index.html (${kb} KB)`);
+const nLinhas = Array.isArray(dados) ? dados.length : (dados.linhas || []).length;
+console.log(`✔ ${app.nome}: ${nLinhas} linhas, ${(planta.blocos || []).length} blocos → apps/${app.pasta}/index.html (${kb} KB)`);

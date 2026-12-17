@@ -2,6 +2,15 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.7.0] - 2026-12-16
+### Adicionado
+- Biblioteca de modelos de dashboard (`fabrica/dashboard/modelos/`); o gerador aceita `planta.modelo`, dados em JSON e modo de marca CLT.
+- Modelo `retencao`: medidores, motivos em espelho (% retido × % cancelado), alavancas, ritmo diário, linha de negócio, supervisores, regionais, operadores codificados, leitura automática; filtros por linha e supervisor.
+- `dashboards/retencao/preparar_dados.py`: anonimiza a exportação (remove cliente, CPF, telefone, protocolo; operadores viram OP-xx).
+- App `retencao-em-foco` 1.0.0 (pedido da fila).
+### Segurança
+- Planilhas com dados pessoais removidas do histórico do repositório.
+
 ## [0.6.2] - 2026-12-16
 ### Corrigido
 - Scripts da Central e da vitrine com versão no endereço, para o navegador sempre buscar a versão mais nova após cada atualização.
