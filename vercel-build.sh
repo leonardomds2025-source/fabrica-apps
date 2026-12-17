@@ -16,5 +16,13 @@ for d in "$RAIZ"/apps/*-vitrine; do
   printf '%s{"pasta":"%s","nome":%s}' "$SEP" "$n" "$nome" >> dist/modelos/lista.json; SEP=','
 done
 printf ']' >> dist/modelos/lista.json
+# Biblioteca de modelos pré-configurados: prévias + catálogo.
+if [ -f "$RAIZ/biblioteca/catalogo.json" ]; then
+  mkdir -p dist/modelos/biblioteca && cp "$RAIZ/biblioteca/catalogo.json" dist/modelos/biblioteca/
+  for d in "$RAIZ"/biblioteca/*/; do
+    n="$(basename "$d")"; [ -f "$d/previa.html" ] || continue
+    mkdir -p "dist/modelos/biblioteca/$n" && cp "$d/previa.html" "dist/modelos/biblioteca/$n/index.html"
+  done
+fi
 echo "vitrine copiada de $RAIZ/site para $(pwd)/dist"
 ls dist

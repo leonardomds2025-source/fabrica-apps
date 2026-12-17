@@ -2,6 +2,16 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.9.0] - 2026-12-17
+### Adicionado
+- Biblioteca de modelos (`biblioteca/`): Padrão Leonardo Miguel · Vendas, Painel simples · Atendimento, Logística e Retenção, cada um com planta, base fictícia e prévia.
+- `fabrica/dashboard/novo.mjs` (painel novo a partir de um modelo), `biblioteca.mjs` (catálogo + prévias) e `sintetico.mjs` (bases fictícias determinísticas).
+- `gerar2.mjs` aceita `biblioteca/<modelo>` e `--previa`.
+- Página Modelos com a seção Biblioteca; prévias publicadas em `/modelos/biblioteca/`.
+- Espelho no Google Drive com planilha "Catálogo de modelos" (`biblioteca/drive.json`).
+### Corrigido
+- Valores das barras horizontais não quebram mais em duas linhas.
+
 ## [0.8.0] - 2026-12-16
 ### Adicionado
 - Estúdio de Dashboards v2: motor único `fabrica/dashboard/biblioteca/painel.html` com três temas (Leonardo Miguel, CLT, marca do cliente), linhas Demo e Premium, métricas declarativas (contagem, soma, média, únicos, taxa, subtração, divisão), blocos kpi, medidores, série, rosca, barras, espelho, tabela e leitura automática.

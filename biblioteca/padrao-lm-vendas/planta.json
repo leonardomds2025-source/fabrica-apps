@@ -1,0 +1,195 @@
+{
+  "versao_motor": 2,
+  "modelo": {
+    "id": "padrao-lm-vendas",
+    "nome": "Padrão Leonardo Miguel · Vendas",
+    "modo": "padrao-lm",
+    "segmento": "Comércio e serviços",
+    "descricao": "Faturamento, margem, ticket médio, canais, produtos, regiões e ranking de vendedores, com leitura automática do mês."
+  },
+  "tier": "demo",
+  "tema": "lm",
+  "app": {
+    "pasta": "vendas-padrao",
+    "nome": "Painel de Vendas",
+    "subtitulo": "Faturamento, margem e desempenho comercial",
+    "id": "br.com.leonardomiguel.vendaspadrao",
+    "versao": "1.0.0"
+  },
+  "dados": {
+    "arquivo": "dados-demo.csv",
+    "separador": ";"
+  },
+  "demo_dados": true,
+  "campos": {
+    "data": {
+      "tipo": "data",
+      "rotulo": "Data",
+      "sinonimos": [
+        "data venda",
+        "emissao",
+        "dt"
+      ],
+      "obrigatorio": true
+    },
+    "vendedor": {
+      "tipo": "texto",
+      "rotulo": "Vendedor",
+      "sinonimos": [
+        "consultor",
+        "representante"
+      ]
+    },
+    "regiao": {
+      "tipo": "texto",
+      "rotulo": "Região",
+      "publico": true
+    },
+    "produto": {
+      "tipo": "texto",
+      "rotulo": "Produto",
+      "publico": true,
+      "sinonimos": [
+        "item",
+        "servico"
+      ]
+    },
+    "canal": {
+      "tipo": "texto",
+      "rotulo": "Canal",
+      "publico": true
+    },
+    "valor": {
+      "tipo": "numero",
+      "rotulo": "Valor",
+      "sinonimos": [
+        "faturamento",
+        "total",
+        "receita"
+      ],
+      "obrigatorio": true
+    },
+    "custo": {
+      "tipo": "numero",
+      "rotulo": "Custo",
+      "sinonimos": [
+        "cmv",
+        "custo total"
+      ]
+    },
+    "cliente_novo": {
+      "tipo": "flag",
+      "rotulo": "Cliente novo",
+      "sinonimos": [
+        "novo"
+      ]
+    }
+  },
+  "periodo": {
+    "campo": "data",
+    "grao": "mes"
+  },
+  "filtros": [
+    "canal",
+    "regiao"
+  ],
+  "blocos": [
+    {
+      "tipo": "kpi",
+      "titulo": "Faturamento",
+      "metrica": "soma:valor",
+      "formato": "moeda_curta",
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Margem bruta",
+      "metrica": "soma:valor - soma:custo",
+      "formato": "moeda_curta",
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Ticket médio",
+      "metrica": "soma:valor / contagem",
+      "formato": "moeda",
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Clientes novos",
+      "metrica": "taxa:cliente_novo",
+      "formato": "percentual",
+      "destaque": true,
+      "largura": 3
+    },
+    {
+      "tipo": "serie",
+      "titulo": "Faturamento e custo por mês",
+      "tipo_grafico": "barras",
+      "series": [
+        {
+          "nome": "Faturamento",
+          "metrica": "soma:valor",
+          "formato": "moeda_curta"
+        },
+        {
+          "nome": "Custo",
+          "metrica": "soma:custo",
+          "formato": "moeda_curta"
+        }
+      ],
+      "largura": 8
+    },
+    {
+      "tipo": "rosca",
+      "titulo": "Vendas por canal",
+      "dimensao": "canal",
+      "metrica": "soma:valor",
+      "largura": 4
+    },
+    {
+      "tipo": "barras_h",
+      "titulo": "Faturamento por produto",
+      "dimensao": "produto",
+      "metrica": "soma:valor",
+      "mostrar": "valor",
+      "formato": "moeda_curta",
+      "largura": 6
+    },
+    {
+      "tipo": "barras_h",
+      "titulo": "Faturamento por região",
+      "dimensao": "regiao",
+      "metrica": "soma:valor",
+      "largura": 6
+    },
+    {
+      "tipo": "tabela",
+      "titulo": "Ranking de vendedores",
+      "dimensao": "vendedor",
+      "colunas": [
+        {
+          "nome": "Faturamento",
+          "metrica": "soma:valor",
+          "formato": "moeda"
+        },
+        {
+          "nome": "Ticket",
+          "metrica": "soma:valor / contagem",
+          "formato": "moeda"
+        },
+        {
+          "nome": "Vendas",
+          "metrica": "contagem"
+        }
+      ],
+      "largura": 8
+    },
+    {
+      "tipo": "leitura",
+      "titulo": "Leitura do mês",
+      "largura": 4
+    }
+  ]
+}

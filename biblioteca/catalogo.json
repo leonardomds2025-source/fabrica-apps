@@ -1,0 +1,269 @@
+{
+  "atualizado_em": "2026-12-17T02:55:59.465Z",
+  "modelos": [
+    {
+      "id": "logistica",
+      "nome": "Logística · Entregas e fretes",
+      "modo": "padrao-lm",
+      "segmento": "Distribuição e transporte",
+      "descricao": "Faturamento, custo de frete, OTIF, pontualidade por transportadora e ranking, com comparação mensal.",
+      "titulo_painel": "Painel Logística",
+      "campos": [
+        {
+          "campo": "data",
+          "tipo": "data",
+          "rotulo": "Data",
+          "obrigatorio": true
+        },
+        {
+          "campo": "cliente",
+          "tipo": "texto",
+          "rotulo": "Cliente",
+          "obrigatorio": false
+        },
+        {
+          "campo": "transportadora",
+          "tipo": "texto",
+          "rotulo": "Transportadora",
+          "obrigatorio": true
+        },
+        {
+          "campo": "linha",
+          "tipo": "texto",
+          "rotulo": "Linha",
+          "obrigatorio": false
+        },
+        {
+          "campo": "faturamento",
+          "tipo": "numero",
+          "rotulo": "Faturamento",
+          "obrigatorio": true
+        },
+        {
+          "campo": "frete",
+          "tipo": "numero",
+          "rotulo": "Frete",
+          "obrigatorio": true
+        },
+        {
+          "campo": "no_prazo",
+          "tipo": "flag",
+          "rotulo": "No prazo",
+          "obrigatorio": false
+        },
+        {
+          "campo": "completa",
+          "tipo": "flag",
+          "rotulo": "Completa",
+          "obrigatorio": false
+        },
+        {
+          "campo": "devolvida",
+          "tipo": "flag",
+          "rotulo": "Devolvida",
+          "obrigatorio": false
+        }
+      ],
+      "kpis": [
+        "Faturamento",
+        "Custo de frete",
+        "Resultado após frete",
+        "Entregas perfeitas"
+      ],
+      "blocos": 10,
+      "previa": "modelos/biblioteca/logistica/"
+    },
+    {
+      "id": "padrao-lm-vendas",
+      "nome": "Padrão Leonardo Miguel · Vendas",
+      "modo": "padrao-lm",
+      "segmento": "Comércio e serviços",
+      "descricao": "Faturamento, margem, ticket médio, canais, produtos, regiões e ranking de vendedores, com leitura automática do mês.",
+      "titulo_painel": "Painel de Vendas",
+      "campos": [
+        {
+          "campo": "data",
+          "tipo": "data",
+          "rotulo": "Data",
+          "obrigatorio": true
+        },
+        {
+          "campo": "vendedor",
+          "tipo": "texto",
+          "rotulo": "Vendedor",
+          "obrigatorio": false
+        },
+        {
+          "campo": "regiao",
+          "tipo": "texto",
+          "rotulo": "Região",
+          "obrigatorio": false
+        },
+        {
+          "campo": "produto",
+          "tipo": "texto",
+          "rotulo": "Produto",
+          "obrigatorio": false
+        },
+        {
+          "campo": "canal",
+          "tipo": "texto",
+          "rotulo": "Canal",
+          "obrigatorio": false
+        },
+        {
+          "campo": "valor",
+          "tipo": "numero",
+          "rotulo": "Valor",
+          "obrigatorio": true
+        },
+        {
+          "campo": "custo",
+          "tipo": "numero",
+          "rotulo": "Custo",
+          "obrigatorio": false
+        },
+        {
+          "campo": "cliente_novo",
+          "tipo": "flag",
+          "rotulo": "Cliente novo",
+          "obrigatorio": false
+        }
+      ],
+      "kpis": [
+        "Faturamento",
+        "Margem bruta",
+        "Ticket médio",
+        "Clientes novos"
+      ],
+      "blocos": 10,
+      "previa": "modelos/biblioteca/padrao-lm-vendas/"
+    },
+    {
+      "id": "painel-simples-atendimento",
+      "nome": "Painel simples · Atendimento",
+      "modo": "simples",
+      "segmento": "Atendimento ao cliente",
+      "descricao": "Volume, resolução, tempo médio e nota, por canal e assunto. Pronto em poucas horas.",
+      "titulo_painel": "Painel de Atendimento",
+      "campos": [
+        {
+          "campo": "data",
+          "tipo": "data",
+          "rotulo": "Data",
+          "obrigatorio": true
+        },
+        {
+          "campo": "canal",
+          "tipo": "texto",
+          "rotulo": "Canal",
+          "obrigatorio": false
+        },
+        {
+          "campo": "assunto",
+          "tipo": "texto",
+          "rotulo": "Assunto",
+          "obrigatorio": false
+        },
+        {
+          "campo": "resolvido",
+          "tipo": "flag",
+          "rotulo": "Resolvido",
+          "obrigatorio": false
+        },
+        {
+          "campo": "tempo_min",
+          "tipo": "numero",
+          "rotulo": "Tempo (min)",
+          "obrigatorio": false
+        },
+        {
+          "campo": "nota",
+          "tipo": "numero",
+          "rotulo": "Nota",
+          "obrigatorio": false
+        },
+        {
+          "campo": "atendente",
+          "tipo": "texto",
+          "rotulo": "Atendente",
+          "obrigatorio": false
+        }
+      ],
+      "kpis": [
+        "Atendimentos",
+        "Resolvidos",
+        "Tempo médio (min)",
+        "Nota média"
+      ],
+      "blocos": 7,
+      "previa": "modelos/biblioteca/painel-simples-atendimento/"
+    },
+    {
+      "id": "retencao",
+      "nome": "Retenção · Motivos e alavancas",
+      "modo": "padrao-lm",
+      "segmento": "Telecom, assinaturas e serviços recorrentes",
+      "descricao": "Pedidos de cancelamento, taxa de retenção, motivos em espelho, alavancas, ritmo diário, equipes e operadores.",
+      "titulo_painel": "Painel de Retenção",
+      "campos": [
+        {
+          "campo": "data",
+          "tipo": "data",
+          "rotulo": "Data de fechamento",
+          "obrigatorio": true
+        },
+        {
+          "campo": "retido",
+          "tipo": "flag",
+          "rotulo": "Retido",
+          "obrigatorio": true
+        },
+        {
+          "campo": "linha",
+          "tipo": "texto",
+          "rotulo": "Linha de negócio",
+          "obrigatorio": false
+        },
+        {
+          "campo": "regional",
+          "tipo": "texto",
+          "rotulo": "Regional",
+          "obrigatorio": false
+        },
+        {
+          "campo": "motivo",
+          "tipo": "texto",
+          "rotulo": "Motivo de cancelamento",
+          "obrigatorio": false
+        },
+        {
+          "campo": "como",
+          "tipo": "texto",
+          "rotulo": "Alavanca de retenção",
+          "obrigatorio": false
+        },
+        {
+          "campo": "supervisor",
+          "tipo": "texto",
+          "rotulo": "Supervisor",
+          "obrigatorio": false
+        },
+        {
+          "campo": "operador",
+          "tipo": "texto",
+          "rotulo": "Operador",
+          "obrigatorio": false
+        }
+      ],
+      "kpis": [
+        "Pedidos",
+        "Retidos",
+        "Cancelados",
+        "Taxa de retenção"
+      ],
+      "blocos": 12,
+      "previa": "modelos/biblioteca/retencao/"
+    }
+  ]
+}

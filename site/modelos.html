@@ -22,12 +22,28 @@
   .card div { padding:14px 16px; border-top:1px solid var(--linha); display:flex; justify-content:space-between; align-items:center; gap:8px; }
   .card b { font-size:15px; } .card span { font-size:13px; color:var(--ardosia); }
   .vazio { color:var(--ardosia); }
+  .secao { font-size:20px; margin:26px 0 4px; } .secao:first-child { margin-top:0; }
+  .nota { color:var(--ardosia); font-size:14px; margin-bottom:14px; }
+  .card p { padding:0 16px 14px; font-size:13px; color:var(--ardosia); border:0; }
+  .card small { display:inline-block; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--ardosia); }
 </style>
 </head>
 <body>
 <header><div class="wrap"><a href="index.html">← Vitrine</a><h1>Modelos de painéis</h1><p>Painéis de demonstração do Estúdio de Dashboards. Os dados são fictícios; o seu painel é montado com a sua base e os seus indicadores.</p></div></header>
-<main class="wrap"><div class="grade" id="grade"><p class="vazio">Carregando modelos…</p></div></main>
+<main class="wrap">
+  <h2 class="secao">Biblioteca de modelos</h2><p class="nota">Modelos prontos para reaproveitar: troca a base, ajusta os indicadores e entrega.</p>
+  <div class="grade" id="biblioteca"><p class="vazio">Carregando…</p></div>
+  <h2 class="secao">Painéis já produzidos</h2><p class="nota">Versões de vitrine, com dados fictícios, de painéis entregues.</p>
+  <div class="grade" id="grade"><p class="vazio">Carregando…</p></div>
+</main>
 <script>
+function limpa(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, ""); }
+function cartao(u, nome, extra) { return '<a class="card" href="' + u + '"><iframe src="' + u + '" loading="lazy" tabindex="-1" title="' + nome + '"></iframe><div><b>' + nome + '</b><span>Abrir →</span></div>' + (extra || "") + "</a>"; }
+fetch("modelos/biblioteca/catalogo.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (c) {
+  document.getElementById("biblioteca").innerHTML = c.modelos.map(function (m) {
+    return cartao("modelos/biblioteca/" + encodeURIComponent(m.id) + "/", limpa(m.nome), "<p><small>" + limpa(m.segmento) + "</small><br>" + limpa(m.descricao) + "</p>");
+  }).join("");
+}).catch(function () { document.getElementById("biblioteca").innerHTML = '<p class="vazio">Biblioteca indisponível.</p>'; });
 fetch("modelos/lista.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (l) {
   var g = document.getElementById("grade");
   if (!l.length) { g.innerHTML = '<p class="vazio">Nenhum modelo publicado ainda.</p>'; return; }

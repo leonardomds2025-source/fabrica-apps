@@ -1,0 +1,1801 @@
+data;canal;assunto;resolvido;tempo_min;nota;atendente
+2026-08-01;Chat do site;Troca e devolução;1;12;5;Nina
+2026-08-01;WhatsApp;Troca e devolução;0;17;3;Luan
+2026-08-01;WhatsApp;Troca e devolução;1;12;4;Luan
+2026-08-01;WhatsApp;Dúvida de produto;1;13;4;João
+2026-08-01;Chat do site;Dúvida de produto;1;11;3;João
+2026-08-01;WhatsApp;Pedido e entrega;1;7;4;Mara
+2026-08-01;E-mail;Dúvida de produto;1;57;5;Mara
+2026-08-01;Telefone;Pedido e entrega;0;10;5;Iara
+2026-08-01;Telefone;Pagamento;1;8;4;Mara
+2026-08-01;Chat do site;Pagamento;1;16;2;Nina
+2026-08-01;Telefone;Pagamento;0;7;4;Kátia
+2026-08-01;E-mail;Pedido e entrega;1;20;5;Nina
+2026-08-01;E-mail;Troca e devolução;1;36;5;João
+2026-08-01;WhatsApp;Pedido e entrega;1;7;2;João
+2026-08-01;E-mail;Dúvida de produto;1;60;1;Luan
+2026-08-02;Chat do site;Pagamento;1;10;5;Nina
+2026-08-02;Telefone;Suporte técnico;0;10;1;Mara
+2026-08-02;Chat do site;Dúvida de produto;1;14;5;Iara
+2026-08-02;Chat do site;Pedido e entrega;1;14;5;Luan
+2026-08-02;E-mail;Dúvida de produto;0;22;5;Iara
+2026-08-02;Chat do site;Pagamento;1;7;2;João
+2026-08-02;WhatsApp;Suporte técnico;1;15;5;Kátia
+2026-08-02;Telefone;Pedido e entrega;0;9;3;João
+2026-08-02;WhatsApp;Pedido e entrega;1;11;2;Kátia
+2026-08-02;E-mail;Pagamento;1;46;5;Iara
+2026-08-02;Telefone;Dúvida de produto;0;6;5;Mara
+2026-08-02;WhatsApp;Suporte técnico;0;6;3;Iara
+2026-08-02;E-mail;Dúvida de produto;1;24;3;Nina
+2026-08-02;E-mail;Pedido e entrega;1;58;4;João
+2026-08-02;WhatsApp;Dúvida de produto;1;8;2;João
+2026-08-03;WhatsApp;Dúvida de produto;1;12;4;Mara
+2026-08-03;Telefone;Dúvida de produto;1;9;3;Mara
+2026-08-03;Telefone;Suporte técnico;1;5;5;Luan
+2026-08-03;Telefone;Suporte técnico;1;9;4;Mara
+2026-08-03;Telefone;Pedido e entrega;1;10;5;Mara
+2026-08-03;E-mail;Dúvida de produto;1;45;2;João
+2026-08-03;Chat do site;Suporte técnico;0;16;5;Mara
+2026-08-03;Telefone;Pedido e entrega;1;8;5;Nina
+2026-08-03;Chat do site;Troca e devolução;1;7;1;Mara
+2026-08-03;Telefone;Pedido e entrega;1;8;5;João
+2026-08-03;Chat do site;Dúvida de produto;1;18;2;Kátia
+2026-08-03;WhatsApp;Pedido e entrega;1;11;5;Luan
+2026-08-03;E-mail;Dúvida de produto;0;30;3;Iara
+2026-08-03;E-mail;Suporte técnico;1;20;5;Luan
+2026-08-03;WhatsApp;Pagamento;0;18;3;Iara
+2026-08-04;WhatsApp;Pedido e entrega;1;7;3;Mara
+2026-08-04;Telefone;Troca e devolução;0;8;2;Mara
+2026-08-04;WhatsApp;Dúvida de produto;1;15;5;Iara
+2026-08-04;WhatsApp;Dúvida de produto;1;7;3;Iara
+2026-08-04;WhatsApp;Pedido e entrega;1;6;2;João
+2026-08-04;WhatsApp;Pedido e entrega;1;17;3;Mara
+2026-08-04;Telefone;Troca e devolução;1;10;1;Mara
+2026-08-04;WhatsApp;Dúvida de produto;1;11;1;Kátia
+2026-08-04;WhatsApp;Pedido e entrega;1;9;2;Luan
+2026-08-04;WhatsApp;Dúvida de produto;1;16;4;Nina
+2026-08-04;E-mail;Dúvida de produto;1;44;4;Mara
+2026-08-04;WhatsApp;Pedido e entrega;1;10;4;Luan
+2026-08-04;WhatsApp;Pedido e entrega;1;10;2;Iara
+2026-08-04;Telefone;Troca e devolução;0;10;5;João
+2026-08-04;WhatsApp;Dúvida de produto;1;17;1;João
+2026-08-05;Chat do site;Pedido e entrega;1;14;4;Luan
+2026-08-05;WhatsApp;Pagamento;1;12;1;Mara
+2026-08-05;Chat do site;Pedido e entrega;1;10;5;João
+2026-08-05;Telefone;Pedido e entrega;1;6;5;Mara
+2026-08-05;Chat do site;Dúvida de produto;1;15;1;Iara
+2026-08-05;Telefone;Pedido e entrega;1;6;3;Kátia
+2026-08-05;WhatsApp;Suporte técnico;1;18;2;Nina
+2026-08-05;WhatsApp;Suporte técnico;1;8;5;Nina
+2026-08-05;E-mail;Pedido e entrega;0;34;2;Luan
+2026-08-05;WhatsApp;Suporte técnico;0;8;5;Mara
+2026-08-05;WhatsApp;Dúvida de produto;1;15;2;João
+2026-08-05;Telefone;Pagamento;1;10;2;Mara
+2026-08-05;WhatsApp;Suporte técnico;0;16;5;Luan
+2026-08-05;WhatsApp;Pagamento;1;10;4;Kátia
+2026-08-06;WhatsApp;Pedido e entrega;1;9;2;João
+2026-08-06;WhatsApp;Dúvida de produto;1;18;4;Kátia
+2026-08-06;WhatsApp;Pedido e entrega;1;8;2;Nina
+2026-08-06;Telefone;Dúvida de produto;0;7;5;Kátia
+2026-08-06;WhatsApp;Troca e devolução;1;11;3;Mara
+2026-08-06;Chat do site;Pedido e entrega;1;7;3;Kátia
+2026-08-06;Chat do site;Pedido e entrega;1;8;1;Mara
+2026-08-06;WhatsApp;Dúvida de produto;1;12;4;João
+2026-08-06;Telefone;Pedido e entrega;1;5;2;Nina
+2026-08-06;WhatsApp;Pagamento;1;17;2;Mara
+2026-08-06;Chat do site;Dúvida de produto;1;9;5;Luan
+2026-08-06;Chat do site;Suporte técnico;1;14;5;João
+2026-08-06;E-mail;Dúvida de produto;1;59;2;Mara
+2026-08-06;WhatsApp;Suporte técnico;1;10;5;Luan
+2026-08-06;Telefone;Dúvida de produto;1;7;3;Luan
+2026-08-07;WhatsApp;Troca e devolução;1;12;5;Nina
+2026-08-07;Chat do site;Suporte técnico;1;14;2;João
+2026-08-07;Telefone;Dúvida de produto;1;7;5;João
+2026-08-07;Telefone;Pagamento;1;7;4;Iara
+2026-08-07;WhatsApp;Pedido e entrega;1;15;5;Mara
+2026-08-07;WhatsApp;Dúvida de produto;0;8;5;João
+2026-08-07;E-mail;Pagamento;0;59;5;Luan
+2026-08-07;Telefone;Suporte técnico;1;5;4;Mara
+2026-08-07;Chat do site;Dúvida de produto;1;10;2;Nina
+2026-08-07;Telefone;Pagamento;1;8;1;Nina
+2026-08-07;E-mail;Troca e devolução;1;37;2;Nina
+2026-08-07;Chat do site;Suporte técnico;1;14;5;Mara
+2026-08-07;Telefone;Troca e devolução;1;7;4;Kátia
+2026-08-07;WhatsApp;Pedido e entrega;1;9;1;Iara
+2026-08-07;WhatsApp;Pagamento;1;13;1;Mara
+2026-08-08;WhatsApp;Pagamento;1;15;4;Kátia
+2026-08-08;Chat do site;Pedido e entrega;1;7;5;Luan
+2026-08-08;WhatsApp;Pedido e entrega;1;16;4;Nina
+2026-08-08;WhatsApp;Suporte técnico;1;11;3;Iara
+2026-08-08;WhatsApp;Dúvida de produto;1;9;2;João
+2026-08-08;WhatsApp;Suporte técnico;1;12;3;Luan
+2026-08-08;WhatsApp;Troca e devolução;1;6;4;Iara
+2026-08-08;Telefone;Pedido e entrega;1;8;2;Iara
+2026-08-08;Telefone;Pedido e entrega;1;4;4;Mara
+2026-08-08;WhatsApp;Pagamento;1;16;4;Iara
+2026-08-08;WhatsApp;Troca e devolução;1;11;2;Luan
+2026-08-08;WhatsApp;Pedido e entrega;1;11;4;Mara
+2026-08-08;WhatsApp;Dúvida de produto;0;10;5;Kátia
+2026-08-08;WhatsApp;Dúvida de produto;1;8;4;Kátia
+2026-08-08;WhatsApp;Pedido e entrega;1;7;2;João
+2026-08-09;Chat do site;Dúvida de produto;1;17;5;Iara
+2026-08-09;WhatsApp;Dúvida de produto;1;10;1;Mara
+2026-08-09;WhatsApp;Pagamento;1;9;5;Luan
+2026-08-09;E-mail;Troca e devolução;1;41;3;Luan
+2026-08-09;WhatsApp;Troca e devolução;1;17;3;Mara
+2026-08-09;Chat do site;Pagamento;1;13;5;Mara
+2026-08-09;WhatsApp;Troca e devolução;1;10;5;Mara
+2026-08-09;WhatsApp;Suporte técnico;1;10;3;Nina
+2026-08-09;Telefone;Troca e devolução;1;5;1;Luan
+2026-08-09;WhatsApp;Pedido e entrega;1;12;5;Iara
+2026-08-09;Telefone;Suporte técnico;1;8;1;Nina
+2026-08-09;WhatsApp;Pagamento;1;9;1;João
+2026-08-09;Chat do site;Pagamento;1;11;1;Kátia
+2026-08-09;Telefone;Dúvida de produto;1;7;1;João
+2026-08-10;Chat do site;Pedido e entrega;1;18;5;Nina
+2026-08-10;Chat do site;Dúvida de produto;1;9;3;Mara
+2026-08-10;WhatsApp;Pedido e entrega;1;11;3;Mara
+2026-08-10;Chat do site;Suporte técnico;1;6;2;João
+2026-08-10;Telefone;Dúvida de produto;1;8;5;Mara
+2026-08-10;WhatsApp;Pedido e entrega;1;9;5;Iara
+2026-08-10;WhatsApp;Troca e devolução;1;8;5;Luan
+2026-08-10;Telefone;Pagamento;1;4;2;João
+2026-08-10;Chat do site;Pedido e entrega;1;17;1;Nina
+2026-08-10;WhatsApp;Pedido e entrega;1;17;2;Nina
+2026-08-10;Telefone;Pagamento;1;4;3;Nina
+2026-08-10;E-mail;Dúvida de produto;1;59;2;Iara
+2026-08-10;E-mail;Pagamento;1;46;4;João
+2026-08-10;Chat do site;Pedido e entrega;1;18;5;João
+2026-08-10;WhatsApp;Troca e devolução;0;17;5;Kátia
+2026-08-11;Telefone;Troca e devolução;1;5;2;Kátia
+2026-08-11;WhatsApp;Dúvida de produto;1;8;3;Nina
+2026-08-11;WhatsApp;Suporte técnico;1;13;1;Luan
+2026-08-11;WhatsApp;Suporte técnico;1;11;5;Iara
+2026-08-11;Telefone;Dúvida de produto;1;5;2;Nina
+2026-08-11;Chat do site;Dúvida de produto;1;10;5;Nina
+2026-08-11;WhatsApp;Troca e devolução;1;17;4;Mara
+2026-08-11;Telefone;Dúvida de produto;0;7;4;João
+2026-08-11;E-mail;Pedido e entrega;1;22;4;João
+2026-08-11;WhatsApp;Troca e devolução;1;9;4;Mara
+2026-08-11;Telefone;Pedido e entrega;0;7;1;Mara
+2026-08-11;Chat do site;Pedido e entrega;1;15;1;João
+2026-08-11;WhatsApp;Suporte técnico;1;16;3;Nina
+2026-08-11;WhatsApp;Suporte técnico;0;6;4;Mara
+2026-08-11;Telefone;Pagamento;1;5;2;Luan
+2026-08-12;E-mail;Suporte técnico;1;56;5;João
+2026-08-12;WhatsApp;Pedido e entrega;1;11;2;Nina
+2026-08-12;E-mail;Pedido e entrega;1;37;3;Nina
+2026-08-12;WhatsApp;Pedido e entrega;1;7;5;Kátia
+2026-08-12;Telefone;Pedido e entrega;1;4;5;Mara
+2026-08-12;Chat do site;Dúvida de produto;1;6;1;Mara
+2026-08-12;E-mail;Pagamento;1;28;5;Luan
+2026-08-12;WhatsApp;Pagamento;1;16;3;Luan
+2026-08-12;WhatsApp;Pedido e entrega;1;13;2;Mara
+2026-08-12;WhatsApp;Dúvida de produto;1;15;4;Nina
+2026-08-12;Chat do site;Pagamento;1;6;1;Nina
+2026-08-12;Chat do site;Dúvida de produto;1;12;3;Iara
+2026-08-12;Chat do site;Pagamento;1;13;1;Iara
+2026-08-12;Chat do site;Suporte técnico;1;15;5;Iara
+2026-08-12;Chat do site;Dúvida de produto;1;16;2;João
+2026-08-13;Telefone;Pedido e entrega;1;8;2;Mara
+2026-08-13;Chat do site;Troca e devolução;1;11;5;Iara
+2026-08-13;Telefone;Pagamento;1;4;4;João
+2026-08-13;Chat do site;Dúvida de produto;1;9;5;Kátia
+2026-08-13;WhatsApp;Suporte técnico;1;8;2;Kátia
+2026-08-13;Telefone;Pedido e entrega;1;10;2;Kátia
+2026-08-13;E-mail;Troca e devolução;1;25;4;Kátia
+2026-08-13;Telefone;Pedido e entrega;0;4;4;João
+2026-08-13;Telefone;Pedido e entrega;1;7;4;João
+2026-08-13;Chat do site;Pagamento;0;14;1;João
+2026-08-13;Telefone;Dúvida de produto;0;8;2;Kátia
+2026-08-13;Telefone;Pagamento;0;8;5;Nina
+2026-08-13;Telefone;Troca e devolução;1;8;3;Iara
+2026-08-13;Chat do site;Dúvida de produto;1;10;2;João
+2026-08-14;Telefone;Pagamento;1;8;4;João
+2026-08-14;WhatsApp;Dúvida de produto;1;11;1;Kátia
+2026-08-14;WhatsApp;Pedido e entrega;1;11;1;Mara
+2026-08-14;WhatsApp;Pagamento;0;15;5;João
+2026-08-14;WhatsApp;Pagamento;1;12;5;Nina
+2026-08-14;E-mail;Pedido e entrega;1;56;4;João
+2026-08-14;Telefone;Pedido e entrega;1;10;4;Iara
+2026-08-14;E-mail;Suporte técnico;1;45;1;Kátia
+2026-08-14;Telefone;Pedido e entrega;1;6;4;Iara
+2026-08-14;Chat do site;Troca e devolução;1;13;4;Luan
+2026-08-14;WhatsApp;Pedido e entrega;1;16;1;Luan
+2026-08-14;E-mail;Pagamento;1;28;3;João
+2026-08-14;WhatsApp;Troca e devolução;1;13;2;Luan
+2026-08-14;WhatsApp;Troca e devolução;1;9;3;Kátia
+2026-08-14;Telefone;Dúvida de produto;1;4;3;Luan
+2026-08-15;Chat do site;Suporte técnico;1;12;4;João
+2026-08-15;Chat do site;Pedido e entrega;1;9;4;Mara
+2026-08-15;Chat do site;Suporte técnico;1;7;1;Mara
+2026-08-15;WhatsApp;Pedido e entrega;1;10;5;Luan
+2026-08-15;WhatsApp;Dúvida de produto;1;14;4;Luan
+2026-08-15;Telefone;Suporte técnico;1;6;2;Luan
+2026-08-15;Chat do site;Suporte técnico;1;13;4;Iara
+2026-08-15;Chat do site;Suporte técnico;1;15;1;Mara
+2026-08-15;E-mail;Pagamento;1;50;4;Nina
+2026-08-15;Chat do site;Pedido e entrega;1;16;1;Kátia
+2026-08-15;Telefone;Troca e devolução;1;9;5;João
+2026-08-15;Chat do site;Pagamento;1;6;4;João
+2026-08-15;WhatsApp;Pedido e entrega;1;6;2;Iara
+2026-08-15;WhatsApp;Pagamento;1;7;5;Mara
+2026-08-15;Telefone;Pagamento;1;9;2;Nina
+2026-08-16;Telefone;Dúvida de produto;1;10;5;João
+2026-08-16;Telefone;Pagamento;0;10;2;Luan
+2026-08-16;Telefone;Dúvida de produto;1;6;5;Iara
+2026-08-16;WhatsApp;Pedido e entrega;0;13;3;Kátia
+2026-08-16;Telefone;Pedido e entrega;1;10;5;Iara
+2026-08-16;WhatsApp;Dúvida de produto;1;11;1;Iara
+2026-08-16;Chat do site;Pedido e entrega;1;16;2;João
+2026-08-16;E-mail;Dúvida de produto;1;42;5;Nina
+2026-08-16;WhatsApp;Suporte técnico;1;14;1;Mara
+2026-08-16;WhatsApp;Dúvida de produto;1;15;3;Iara
+2026-08-16;WhatsApp;Pedido e entrega;1;8;1;Luan
+2026-08-16;Chat do site;Pagamento;1;13;1;Kátia
+2026-08-16;WhatsApp;Pedido e entrega;1;6;5;Nina
+2026-08-16;E-mail;Pedido e entrega;1;31;2;Mara
+2026-08-16;WhatsApp;Suporte técnico;1;7;2;Luan
+2026-08-17;WhatsApp;Suporte técnico;1;15;4;João
+2026-08-17;WhatsApp;Pedido e entrega;0;17;1;João
+2026-08-17;E-mail;Dúvida de produto;1;22;1;Luan
+2026-08-17;WhatsApp;Troca e devolução;1;8;5;Mara
+2026-08-17;Chat do site;Pedido e entrega;1;11;1;Mara
+2026-08-17;E-mail;Troca e devolução;1;28;2;Nina
+2026-08-17;WhatsApp;Dúvida de produto;1;16;4;Kátia
+2026-08-17;E-mail;Pagamento;1;54;3;Mara
+2026-08-17;WhatsApp;Pagamento;1;10;5;Luan
+2026-08-17;Chat do site;Dúvida de produto;1;15;3;Nina
+2026-08-17;Telefone;Dúvida de produto;1;8;3;João
+2026-08-17;Telefone;Pagamento;1;5;5;Iara
+2026-08-17;Telefone;Pedido e entrega;1;6;1;Iara
+2026-08-17;Telefone;Dúvida de produto;1;8;1;Nina
+2026-08-18;Telefone;Troca e devolução;0;7;3;Mara
+2026-08-18;WhatsApp;Suporte técnico;1;17;5;Iara
+2026-08-18;E-mail;Dúvida de produto;1;54;4;Iara
+2026-08-18;E-mail;Pagamento;1;58;1;Mara
+2026-08-18;WhatsApp;Pedido e entrega;1;11;4;João
+2026-08-18;E-mail;Troca e devolução;1;27;2;Kátia
+2026-08-18;E-mail;Pedido e entrega;1;49;5;Mara
+2026-08-18;WhatsApp;Pedido e entrega;1;7;4;Mara
+2026-08-18;Telefone;Dúvida de produto;1;5;2;Luan
+2026-08-18;WhatsApp;Dúvida de produto;1;14;2;Mara
+2026-08-18;WhatsApp;Pedido e entrega;1;16;3;Iara
+2026-08-18;Chat do site;Dúvida de produto;1;14;2;Mara
+2026-08-18;WhatsApp;Suporte técnico;1;15;4;Iara
+2026-08-18;Telefone;Pagamento;0;8;2;Iara
+2026-08-18;WhatsApp;Pedido e entrega;1;16;4;João
+2026-08-19;Chat do site;Suporte técnico;1;17;4;Iara
+2026-08-19;Chat do site;Suporte técnico;1;10;4;Iara
+2026-08-19;Chat do site;Pedido e entrega;1;7;3;Luan
+2026-08-19;WhatsApp;Dúvida de produto;1;17;2;Mara
+2026-08-19;WhatsApp;Pagamento;1;15;5;Kátia
+2026-08-19;Chat do site;Dúvida de produto;1;8;4;Nina
+2026-08-19;Telefone;Pagamento;0;8;4;Nina
+2026-08-19;E-mail;Pedido e entrega;1;56;1;Kátia
+2026-08-19;Telefone;Suporte técnico;1;5;4;Luan
+2026-08-19;Chat do site;Dúvida de produto;1;16;4;Iara
+2026-08-19;E-mail;Troca e devolução;1;48;5;Luan
+2026-08-19;WhatsApp;Suporte técnico;1;7;2;Mara
+2026-08-19;Telefone;Dúvida de produto;1;4;3;Mara
+2026-08-19;WhatsApp;Suporte técnico;1;11;1;João
+2026-08-19;Chat do site;Troca e devolução;0;10;3;Luan
+2026-08-20;WhatsApp;Pagamento;1;16;3;Iara
+2026-08-20;WhatsApp;Pedido e entrega;1;6;4;João
+2026-08-20;Telefone;Pedido e entrega;1;9;4;João
+2026-08-20;WhatsApp;Pedido e entrega;1;9;1;Luan
+2026-08-20;E-mail;Troca e devolução;1;22;4;Mara
+2026-08-20;WhatsApp;Troca e devolução;1;6;3;Mara
+2026-08-20;Telefone;Dúvida de produto;1;4;4;Kátia
+2026-08-20;WhatsApp;Suporte técnico;0;17;1;João
+2026-08-20;Chat do site;Dúvida de produto;1;12;4;Iara
+2026-08-20;WhatsApp;Dúvida de produto;1;8;4;João
+2026-08-20;E-mail;Suporte técnico;1;45;4;Kátia
+2026-08-20;Telefone;Suporte técnico;1;8;5;Iara
+2026-08-20;WhatsApp;Troca e devolução;1;12;5;Iara
+2026-08-20;Telefone;Pedido e entrega;1;5;1;Iara
+2026-08-20;WhatsApp;Pedido e entrega;1;11;5;Mara
+2026-08-21;Telefone;Pagamento;1;5;4;Nina
+2026-08-21;Telefone;Dúvida de produto;1;7;2;Nina
+2026-08-21;WhatsApp;Pedido e entrega;1;18;3;Nina
+2026-08-21;Chat do site;Pagamento;1;16;2;João
+2026-08-21;WhatsApp;Suporte técnico;1;13;3;Kátia
+2026-08-21;WhatsApp;Troca e devolução;1;13;3;Nina
+2026-08-21;Telefone;Troca e devolução;0;9;1;Mara
+2026-08-21;Chat do site;Suporte técnico;1;14;2;João
+2026-08-21;Telefone;Dúvida de produto;1;5;5;João
+2026-08-21;Chat do site;Pedido e entrega;1;8;4;Mara
+2026-08-21;WhatsApp;Pedido e entrega;1;12;4;Iara
+2026-08-21;Telefone;Pedido e entrega;1;10;5;Kátia
+2026-08-21;Chat do site;Suporte técnico;1;10;5;Luan
+2026-08-21;E-mail;Pedido e entrega;0;57;5;João
+2026-08-22;WhatsApp;Pedido e entrega;1;11;4;Nina
+2026-08-22;Telefone;Suporte técnico;1;4;1;Iara
+2026-08-22;WhatsApp;Dúvida de produto;1;17;3;João
+2026-08-22;Telefone;Suporte técnico;1;9;5;João
+2026-08-22;Telefone;Pedido e entrega;1;7;4;Nina
+2026-08-22;WhatsApp;Dúvida de produto;0;7;4;Iara
+2026-08-22;E-mail;Suporte técnico;1;42;3;João
+2026-08-22;WhatsApp;Pedido e entrega;1;9;2;Iara
+2026-08-22;Telefone;Pedido e entrega;1;10;3;João
+2026-08-22;E-mail;Pedido e entrega;1;59;3;João
+2026-08-22;WhatsApp;Suporte técnico;1;6;4;João
+2026-08-22;E-mail;Dúvida de produto;1;31;3;Iara
+2026-08-22;WhatsApp;Suporte técnico;1;11;5;Iara
+2026-08-22;WhatsApp;Troca e devolução;0;12;4;Iara
+2026-08-22;Telefone;Troca e devolução;1;10;2;João
+2026-08-23;Telefone;Dúvida de produto;1;7;5;Kátia
+2026-08-23;E-mail;Troca e devolução;0;51;1;João
+2026-08-23;Telefone;Troca e devolução;1;4;3;Mara
+2026-08-23;Telefone;Suporte técnico;1;8;2;Luan
+2026-08-23;E-mail;Pedido e entrega;1;23;2;Kátia
+2026-08-23;Chat do site;Pedido e entrega;1;15;4;João
+2026-08-23;Telefone;Dúvida de produto;1;10;3;João
+2026-08-23;WhatsApp;Pedido e entrega;1;12;1;Nina
+2026-08-23;WhatsApp;Pedido e entrega;0;6;5;Iara
+2026-08-23;Telefone;Dúvida de produto;1;5;5;Kátia
+2026-08-23;WhatsApp;Pedido e entrega;1;17;1;Luan
+2026-08-23;Chat do site;Pagamento;1;9;5;Luan
+2026-08-23;E-mail;Dúvida de produto;1;31;3;Mara
+2026-08-23;WhatsApp;Pagamento;1;9;5;Luan
+2026-08-23;Telefone;Troca e devolução;1;9;3;Mara
+2026-08-24;Chat do site;Suporte técnico;1;13;5;Nina
+2026-08-24;Telefone;Pedido e entrega;1;10;5;João
+2026-08-24;WhatsApp;Pagamento;1;11;5;João
+2026-08-24;WhatsApp;Troca e devolução;0;11;3;Kátia
+2026-08-24;Telefone;Pedido e entrega;1;6;3;Kátia
+2026-08-24;Telefone;Pedido e entrega;1;10;1;Iara
+2026-08-24;E-mail;Pedido e entrega;1;31;5;Iara
+2026-08-24;Telefone;Pagamento;1;10;1;Luan
+2026-08-24;WhatsApp;Troca e devolução;1;12;4;Mara
+2026-08-24;Chat do site;Pedido e entrega;1;15;5;Iara
+2026-08-24;E-mail;Troca e devolução;0;25;3;João
+2026-08-24;Telefone;Dúvida de produto;1;7;5;Nina
+2026-08-24;WhatsApp;Pedido e entrega;1;8;5;João
+2026-08-24;Telefone;Dúvida de produto;1;7;5;Iara
+2026-08-24;Telefone;Pedido e entrega;1;8;1;Nina
+2026-08-25;Chat do site;Suporte técnico;1;6;1;Luan
+2026-08-25;Telefone;Dúvida de produto;1;4;1;Mara
+2026-08-25;WhatsApp;Pedido e entrega;1;6;5;João
+2026-08-25;Telefone;Dúvida de produto;1;8;1;Kátia
+2026-08-25;Chat do site;Suporte técnico;0;12;1;Iara
+2026-08-25;Chat do site;Pagamento;1;12;3;Nina
+2026-08-25;Chat do site;Pedido e entrega;1;6;3;João
+2026-08-25;WhatsApp;Dúvida de produto;0;8;1;João
+2026-08-25;Telefone;Troca e devolução;1;4;4;Luan
+2026-08-25;Telefone;Dúvida de produto;1;9;3;Mara
+2026-08-25;WhatsApp;Suporte técnico;0;13;1;Kátia
+2026-08-25;Chat do site;Pagamento;1;18;1;Iara
+2026-08-25;WhatsApp;Troca e devolução;1;6;1;Mara
+2026-08-25;Chat do site;Dúvida de produto;1;6;4;João
+2026-08-26;Chat do site;Dúvida de produto;0;17;5;João
+2026-08-26;Chat do site;Pagamento;1;12;2;Luan
+2026-08-26;WhatsApp;Pedido e entrega;1;12;1;Kátia
+2026-08-26;WhatsApp;Suporte técnico;1;12;2;Mara
+2026-08-26;WhatsApp;Suporte técnico;1;17;2;Iara
+2026-08-26;E-mail;Suporte técnico;1;26;3;Luan
+2026-08-26;WhatsApp;Suporte técnico;1;8;3;Kátia
+2026-08-26;Telefone;Troca e devolução;1;8;2;Mara
+2026-08-26;Chat do site;Pagamento;1;16;5;Luan
+2026-08-26;Chat do site;Dúvida de produto;1;17;3;Iara
+2026-08-26;Chat do site;Suporte técnico;0;10;1;Iara
+2026-08-26;Telefone;Troca e devolução;0;6;4;João
+2026-08-26;WhatsApp;Troca e devolução;0;13;5;Nina
+2026-08-26;WhatsApp;Dúvida de produto;1;7;3;Nina
+2026-08-26;E-mail;Troca e devolução;1;46;1;Kátia
+2026-08-27;WhatsApp;Pedido e entrega;1;15;3;Mara
+2026-08-27;WhatsApp;Pedido e entrega;1;14;5;Nina
+2026-08-27;E-mail;Pedido e entrega;1;20;2;Kátia
+2026-08-27;Telefone;Troca e devolução;1;5;5;Luan
+2026-08-27;Telefone;Dúvida de produto;1;4;2;Iara
+2026-08-27;WhatsApp;Suporte técnico;1;12;5;Luan
+2026-08-27;Chat do site;Pedido e entrega;1;18;5;Nina
+2026-08-27;E-mail;Pedido e entrega;1;42;5;João
+2026-08-27;WhatsApp;Pedido e entrega;1;8;1;Nina
+2026-08-27;WhatsApp;Dúvida de produto;1;17;3;Mara
+2026-08-27;Chat do site;Pagamento;1;12;4;Luan
+2026-08-27;Chat do site;Troca e devolução;1;14;4;João
+2026-08-27;WhatsApp;Suporte técnico;1;11;5;Luan
+2026-08-27;Telefone;Dúvida de produto;1;5;1;Nina
+2026-08-27;Telefone;Pedido e entrega;0;6;5;Iara
+2026-08-28;E-mail;Pagamento;1;41;4;Iara
+2026-08-28;WhatsApp;Pagamento;1;11;5;João
+2026-08-28;Telefone;Troca e devolução;1;6;5;Mara
+2026-08-28;Telefone;Pagamento;1;5;3;João
+2026-08-28;Chat do site;Troca e devolução;1;13;5;Nina
+2026-08-28;E-mail;Pedido e entrega;1;32;1;Kátia
+2026-08-28;WhatsApp;Pedido e entrega;1;14;3;Mara
+2026-08-28;WhatsApp;Dúvida de produto;1;14;5;João
+2026-08-28;E-mail;Suporte técnico;1;26;2;João
+2026-08-28;Chat do site;Dúvida de produto;1;10;5;Iara
+2026-08-28;Telefone;Pagamento;1;4;5;Nina
+2026-08-28;E-mail;Suporte técnico;1;50;5;Mara
+2026-08-28;Telefone;Pedido e entrega;1;7;1;Nina
+2026-08-28;WhatsApp;Pedido e entrega;1;13;3;Iara
+2026-08-28;Telefone;Suporte técnico;1;7;2;Luan
+2026-08-29;WhatsApp;Pagamento;1;6;2;João
+2026-08-29;Telefone;Dúvida de produto;1;8;2;Nina
+2026-08-29;E-mail;Troca e devolução;1;31;2;João
+2026-08-29;E-mail;Dúvida de produto;1;30;1;Nina
+2026-08-29;E-mail;Dúvida de produto;1;42;2;Mara
+2026-08-29;Chat do site;Troca e devolução;1;13;4;Kátia
+2026-08-29;WhatsApp;Dúvida de produto;1;9;2;Luan
+2026-08-29;WhatsApp;Dúvida de produto;1;16;1;Kátia
+2026-08-29;Chat do site;Pedido e entrega;0;17;5;João
+2026-08-29;WhatsApp;Pagamento;1;18;3;Nina
+2026-08-29;Telefone;Suporte técnico;1;4;5;Mara
+2026-08-29;Telefone;Suporte técnico;1;9;1;Kátia
+2026-08-29;WhatsApp;Dúvida de produto;1;8;2;Mara
+2026-08-29;Telefone;Suporte técnico;1;7;2;Kátia
+2026-08-30;WhatsApp;Pedido e entrega;0;8;3;Kátia
+2026-08-30;Chat do site;Pagamento;1;17;5;Kátia
+2026-08-30;WhatsApp;Pedido e entrega;1;18;3;Iara
+2026-08-30;Chat do site;Dúvida de produto;1;9;5;Mara
+2026-08-30;E-mail;Pedido e entrega;1;53;4;Nina
+2026-08-30;WhatsApp;Suporte técnico;1;16;1;Kátia
+2026-08-30;WhatsApp;Pagamento;1;11;4;Iara
+2026-08-30;Chat do site;Dúvida de produto;1;8;2;João
+2026-08-30;Chat do site;Suporte técnico;0;16;5;Kátia
+2026-08-30;Chat do site;Pedido e entrega;1;16;5;Luan
+2026-08-30;Telefone;Dúvida de produto;1;7;5;Iara
+2026-08-30;E-mail;Troca e devolução;1;22;3;João
+2026-08-30;WhatsApp;Pedido e entrega;1;11;4;Mara
+2026-08-30;Telefone;Dúvida de produto;0;7;2;João
+2026-08-30;Chat do site;Dúvida de produto;0;6;5;Nina
+2026-08-31;Telefone;Pedido e entrega;1;8;1;Nina
+2026-08-31;Chat do site;Pedido e entrega;1;12;5;Iara
+2026-08-31;Chat do site;Pagamento;1;10;3;Luan
+2026-08-31;E-mail;Dúvida de produto;1;22;4;Iara
+2026-08-31;Chat do site;Pedido e entrega;1;10;2;Iara
+2026-08-31;WhatsApp;Suporte técnico;1;13;2;Iara
+2026-08-31;Chat do site;Suporte técnico;0;6;1;Nina
+2026-08-31;WhatsApp;Suporte técnico;0;14;4;João
+2026-08-31;Chat do site;Pedido e entrega;1;13;4;Mara
+2026-08-31;WhatsApp;Pagamento;1;15;3;João
+2026-08-31;Telefone;Pagamento;0;5;2;Kátia
+2026-08-31;Telefone;Troca e devolução;1;7;1;João
+2026-08-31;E-mail;Dúvida de produto;0;53;4;Nina
+2026-08-31;WhatsApp;Pedido e entrega;1;16;2;Nina
+2026-08-31;WhatsApp;Dúvida de produto;1;7;4;João
+2026-09-01;Chat do site;Pedido e entrega;1;12;5;Mara
+2026-09-01;Telefone;Troca e devolução;0;10;4;Mara
+2026-09-01;Telefone;Pedido e entrega;1;8;4;Iara
+2026-09-01;E-mail;Suporte técnico;1;26;3;Kátia
+2026-09-01;Telefone;Pedido e entrega;1;10;5;Kátia
+2026-09-01;WhatsApp;Suporte técnico;1;11;3;Iara
+2026-09-01;Chat do site;Troca e devolução;1;9;3;Luan
+2026-09-01;Telefone;Pagamento;1;10;3;Nina
+2026-09-01;E-mail;Dúvida de produto;1;20;4;Mara
+2026-09-01;WhatsApp;Suporte técnico;1;13;5;Nina
+2026-09-01;Telefone;Pedido e entrega;1;8;5;Luan
+2026-09-01;E-mail;Troca e devolução;1;39;2;João
+2026-09-01;E-mail;Dúvida de produto;0;35;2;Nina
+2026-09-01;WhatsApp;Dúvida de produto;1;12;3;Luan
+2026-09-01;Telefone;Troca e devolução;0;9;4;Iara
+2026-09-02;Telefone;Dúvida de produto;0;9;3;Kátia
+2026-09-02;WhatsApp;Dúvida de produto;1;14;5;Nina
+2026-09-02;E-mail;Dúvida de produto;1;43;4;Iara
+2026-09-02;WhatsApp;Troca e devolução;1;8;5;Nina
+2026-09-02;Telefone;Troca e devolução;1;4;1;Nina
+2026-09-02;WhatsApp;Suporte técnico;1;12;2;João
+2026-09-02;WhatsApp;Dúvida de produto;1;10;1;Nina
+2026-09-02;WhatsApp;Dúvida de produto;1;15;5;Luan
+2026-09-02;Chat do site;Troca e devolução;1;11;3;Mara
+2026-09-02;Chat do site;Dúvida de produto;1;15;3;João
+2026-09-02;Chat do site;Pagamento;1;6;4;Iara
+2026-09-02;WhatsApp;Troca e devolução;1;16;2;Iara
+2026-09-02;Telefone;Suporte técnico;1;7;4;João
+2026-09-02;Chat do site;Dúvida de produto;0;7;5;Kátia
+2026-09-03;WhatsApp;Suporte técnico;1;10;4;Mara
+2026-09-03;WhatsApp;Suporte técnico;1;8;5;João
+2026-09-03;Telefone;Troca e devolução;1;9;5;Nina
+2026-09-03;Telefone;Troca e devolução;1;9;1;Mara
+2026-09-03;Telefone;Pagamento;1;7;5;João
+2026-09-03;Chat do site;Dúvida de produto;1;9;4;João
+2026-09-03;WhatsApp;Troca e devolução;1;11;2;Luan
+2026-09-03;E-mail;Troca e devolução;1;47;4;Mara
+2026-09-03;Telefone;Pagamento;1;6;2;Nina
+2026-09-03;Chat do site;Dúvida de produto;1;6;1;Mara
+2026-09-03;E-mail;Dúvida de produto;1;30;3;João
+2026-09-03;Chat do site;Pedido e entrega;1;14;5;João
+2026-09-03;E-mail;Pedido e entrega;0;36;1;Luan
+2026-09-03;WhatsApp;Pagamento;1;10;1;Iara
+2026-09-03;WhatsApp;Troca e devolução;1;15;5;Mara
+2026-09-04;Chat do site;Suporte técnico;0;7;5;Luan
+2026-09-04;WhatsApp;Troca e devolução;1;9;5;Iara
+2026-09-04;WhatsApp;Pedido e entrega;0;7;5;Luan
+2026-09-04;Chat do site;Pagamento;0;18;5;Nina
+2026-09-04;Chat do site;Dúvida de produto;1;17;2;Mara
+2026-09-04;WhatsApp;Pedido e entrega;1;11;4;Nina
+2026-09-04;Telefone;Suporte técnico;1;7;5;Kátia
+2026-09-04;Telefone;Dúvida de produto;1;10;2;João
+2026-09-04;WhatsApp;Dúvida de produto;0;12;2;Luan
+2026-09-04;Chat do site;Pedido e entrega;1;8;5;João
+2026-09-04;Chat do site;Pedido e entrega;1;12;1;Kátia
+2026-09-04;WhatsApp;Dúvida de produto;1;6;1;Iara
+2026-09-04;Chat do site;Dúvida de produto;1;9;5;Luan
+2026-09-04;Chat do site;Suporte técnico;1;7;2;Nina
+2026-09-04;WhatsApp;Dúvida de produto;1;11;2;Mara
+2026-09-05;E-mail;Troca e devolução;0;50;4;Mara
+2026-09-05;Telefone;Dúvida de produto;1;10;1;Mara
+2026-09-05;WhatsApp;Suporte técnico;1;18;5;Iara
+2026-09-05;WhatsApp;Dúvida de produto;0;12;1;Mara
+2026-09-05;WhatsApp;Suporte técnico;1;8;1;Luan
+2026-09-05;Telefone;Pagamento;1;6;5;Nina
+2026-09-05;Chat do site;Suporte técnico;1;9;1;Luan
+2026-09-05;Chat do site;Pedido e entrega;1;16;3;Iara
+2026-09-05;Chat do site;Dúvida de produto;1;8;4;Mara
+2026-09-05;Telefone;Troca e devolução;1;4;5;Iara
+2026-09-05;WhatsApp;Pedido e entrega;0;17;3;Nina
+2026-09-05;Telefone;Troca e devolução;1;6;3;Nina
+2026-09-05;Chat do site;Dúvida de produto;1;13;1;Iara
+2026-09-05;WhatsApp;Pedido e entrega;1;10;3;Iara
+2026-09-05;Chat do site;Pagamento;1;11;3;Luan
+2026-09-06;E-mail;Pagamento;0;38;1;Kátia
+2026-09-06;WhatsApp;Suporte técnico;1;6;4;Luan
+2026-09-06;E-mail;Dúvida de produto;1;35;2;Mara
+2026-09-06;Chat do site;Pedido e entrega;1;6;5;João
+2026-09-06;WhatsApp;Troca e devolução;0;10;5;João
+2026-09-06;Telefone;Troca e devolução;1;6;5;Kátia
+2026-09-06;E-mail;Pedido e entrega;0;32;5;João
+2026-09-06;Telefone;Dúvida de produto;1;4;5;Kátia
+2026-09-06;Telefone;Pagamento;1;9;4;Kátia
+2026-09-06;Telefone;Troca e devolução;1;6;4;Iara
+2026-09-06;Telefone;Dúvida de produto;1;8;5;Mara
+2026-09-06;Chat do site;Pedido e entrega;1;12;2;João
+2026-09-06;Telefone;Pedido e entrega;1;5;1;Luan
+2026-09-06;WhatsApp;Pedido e entrega;1;10;5;Iara
+2026-09-07;Telefone;Pagamento;1;7;3;Luan
+2026-09-07;Chat do site;Dúvida de produto;1;10;4;João
+2026-09-07;WhatsApp;Dúvida de produto;1;13;1;Iara
+2026-09-07;WhatsApp;Pedido e entrega;1;17;2;Kátia
+2026-09-07;Telefone;Dúvida de produto;1;8;3;Luan
+2026-09-07;WhatsApp;Dúvida de produto;1;16;4;Kátia
+2026-09-07;WhatsApp;Troca e devolução;1;10;5;Nina
+2026-09-07;WhatsApp;Suporte técnico;1;13;1;Mara
+2026-09-07;Chat do site;Dúvida de produto;1;17;2;Luan
+2026-09-07;Chat do site;Pedido e entrega;1;12;2;Nina
+2026-09-07;WhatsApp;Pedido e entrega;1;16;5;Kátia
+2026-09-07;E-mail;Dúvida de produto;1;38;2;Mara
+2026-09-07;Chat do site;Dúvida de produto;0;18;4;Kátia
+2026-09-07;Chat do site;Dúvida de produto;1;11;1;Iara
+2026-09-07;WhatsApp;Pedido e entrega;1;18;5;João
+2026-09-08;WhatsApp;Pedido e entrega;1;16;5;João
+2026-09-08;WhatsApp;Dúvida de produto;1;14;3;Luan
+2026-09-08;E-mail;Suporte técnico;0;43;4;Luan
+2026-09-08;E-mail;Pedido e entrega;0;49;5;Nina
+2026-09-08;Chat do site;Dúvida de produto;1;6;3;Iara
+2026-09-08;WhatsApp;Troca e devolução;1;12;1;Kátia
+2026-09-08;WhatsApp;Pedido e entrega;1;17;4;Iara
+2026-09-08;Chat do site;Pedido e entrega;1;16;3;Luan
+2026-09-08;WhatsApp;Pagamento;1;14;1;João
+2026-09-08;Chat do site;Dúvida de produto;0;7;4;Nina
+2026-09-08;Chat do site;Troca e devolução;1;12;1;Kátia
+2026-09-08;WhatsApp;Dúvida de produto;1;10;2;João
+2026-09-08;E-mail;Pagamento;1;55;5;Mara
+2026-09-08;WhatsApp;Dúvida de produto;1;16;4;João
+2026-09-08;Telefone;Pedido e entrega;0;10;1;João
+2026-09-09;E-mail;Dúvida de produto;1;42;3;Mara
+2026-09-09;Telefone;Troca e devolução;1;9;4;Mara
+2026-09-09;Telefone;Suporte técnico;1;4;1;Mara
+2026-09-09;WhatsApp;Pedido e entrega;1;12;5;Luan
+2026-09-09;Chat do site;Pedido e entrega;1;15;1;João
+2026-09-09;WhatsApp;Dúvida de produto;1;16;4;Mara
+2026-09-09;WhatsApp;Pedido e entrega;1;14;3;Nina
+2026-09-09;WhatsApp;Dúvida de produto;1;11;2;Iara
+2026-09-09;WhatsApp;Dúvida de produto;1;9;2;Mara
+2026-09-09;Telefone;Dúvida de produto;1;5;5;Luan
+2026-09-09;Chat do site;Suporte técnico;1;14;5;Iara
+2026-09-09;WhatsApp;Pagamento;1;16;5;Nina
+2026-09-09;Telefone;Dúvida de produto;1;9;4;Nina
+2026-09-09;WhatsApp;Pagamento;1;18;2;Mara
+2026-09-09;WhatsApp;Pagamento;1;13;2;Kátia
+2026-09-10;WhatsApp;Dúvida de produto;0;15;2;Luan
+2026-09-10;Chat do site;Troca e devolução;1;12;3;Mara
+2026-09-10;Telefone;Pagamento;0;5;4;Nina
+2026-09-10;Telefone;Dúvida de produto;1;4;3;João
+2026-09-10;Telefone;Pagamento;1;10;1;Mara
+2026-09-10;WhatsApp;Suporte técnico;1;17;5;Kátia
+2026-09-10;WhatsApp;Dúvida de produto;1;15;1;Nina
+2026-09-10;Chat do site;Troca e devolução;0;10;2;Kátia
+2026-09-10;Telefone;Dúvida de produto;0;4;1;Luan
+2026-09-10;WhatsApp;Suporte técnico;0;15;3;Kátia
+2026-09-10;Chat do site;Pedido e entrega;1;12;3;João
+2026-09-10;E-mail;Dúvida de produto;0;59;2;Luan
+2026-09-10;E-mail;Troca e devolução;1;40;1;Mara
+2026-09-10;WhatsApp;Suporte técnico;1;11;2;João
+2026-09-11;Chat do site;Pedido e entrega;0;14;1;João
+2026-09-11;WhatsApp;Pagamento;1;7;3;Iara
+2026-09-11;WhatsApp;Pedido e entrega;1;15;3;João
+2026-09-11;WhatsApp;Suporte técnico;1;17;1;João
+2026-09-11;Telefone;Pagamento;0;5;5;Nina
+2026-09-11;Telefone;Dúvida de produto;1;5;5;Kátia
+2026-09-11;Chat do site;Suporte técnico;1;15;4;João
+2026-09-11;Telefone;Troca e devolução;1;5;4;Luan
+2026-09-11;WhatsApp;Pagamento;1;14;5;Iara
+2026-09-11;WhatsApp;Troca e devolução;1;14;1;Iara
+2026-09-11;E-mail;Pedido e entrega;0;56;1;Nina
+2026-09-11;Telefone;Dúvida de produto;1;6;4;Mara
+2026-09-11;E-mail;Pedido e entrega;1;35;1;João
+2026-09-11;Telefone;Dúvida de produto;1;7;1;Kátia
+2026-09-11;E-mail;Troca e devolução;1;28;2;Nina
+2026-09-12;Chat do site;Pagamento;1;16;3;Iara
+2026-09-12;WhatsApp;Suporte técnico;1;14;2;Mara
+2026-09-12;Telefone;Pedido e entrega;1;9;5;Kátia
+2026-09-12;Chat do site;Dúvida de produto;0;16;3;Nina
+2026-09-12;Telefone;Dúvida de produto;1;8;1;João
+2026-09-12;Chat do site;Suporte técnico;1;6;5;Nina
+2026-09-12;WhatsApp;Pedido e entrega;1;8;4;Mara
+2026-09-12;WhatsApp;Troca e devolução;1;6;5;Luan
+2026-09-12;Telefone;Dúvida de produto;1;8;4;Kátia
+2026-09-12;E-mail;Suporte técnico;1;29;2;Iara
+2026-09-12;WhatsApp;Pedido e entrega;1;12;1;Iara
+2026-09-12;Telefone;Dúvida de produto;1;8;5;João
+2026-09-12;WhatsApp;Dúvida de produto;1;12;2;Mara
+2026-09-12;WhatsApp;Dúvida de produto;0;17;1;João
+2026-09-12;Chat do site;Pedido e entrega;0;10;1;Mara
+2026-09-13;Chat do site;Suporte técnico;1;17;1;Kátia
+2026-09-13;Chat do site;Suporte técnico;1;14;5;Iara
+2026-09-13;Telefone;Dúvida de produto;1;8;1;Iara
+2026-09-13;WhatsApp;Pedido e entrega;1;7;5;Iara
+2026-09-13;Chat do site;Dúvida de produto;1;15;3;Kátia
+2026-09-13;WhatsApp;Dúvida de produto;1;14;1;João
+2026-09-13;Telefone;Dúvida de produto;1;9;4;Kátia
+2026-09-13;WhatsApp;Pedido e entrega;1;9;2;João
+2026-09-13;WhatsApp;Suporte técnico;1;17;3;Mara
+2026-09-13;Telefone;Pedido e entrega;1;5;5;Mara
+2026-09-13;Telefone;Pagamento;1;9;5;Mara
+2026-09-13;Chat do site;Pedido e entrega;1;9;4;João
+2026-09-13;WhatsApp;Pagamento;1;10;4;Iara
+2026-09-13;WhatsApp;Pedido e entrega;1;8;1;Mara
+2026-09-13;Chat do site;Suporte técnico;1;13;5;Iara
+2026-09-14;WhatsApp;Dúvida de produto;1;12;2;Mara
+2026-09-14;Telefone;Pedido e entrega;1;10;2;João
+2026-09-14;Chat do site;Suporte técnico;1;10;3;Iara
+2026-09-14;WhatsApp;Dúvida de produto;1;17;5;Kátia
+2026-09-14;Chat do site;Pagamento;1;17;1;Kátia
+2026-09-14;WhatsApp;Dúvida de produto;1;6;5;Mara
+2026-09-14;Chat do site;Pagamento;1;15;3;Nina
+2026-09-14;WhatsApp;Troca e devolução;1;18;3;Luan
+2026-09-14;Chat do site;Pagamento;0;18;1;Nina
+2026-09-14;E-mail;Dúvida de produto;1;21;2;Iara
+2026-09-14;WhatsApp;Suporte técnico;1;9;1;Kátia
+2026-09-14;Telefone;Dúvida de produto;1;6;3;Nina
+2026-09-14;WhatsApp;Suporte técnico;1;15;5;João
+2026-09-14;Chat do site;Suporte técnico;0;10;5;Luan
+2026-09-15;E-mail;Suporte técnico;0;33;5;Nina
+2026-09-15;E-mail;Suporte técnico;1;38;4;Kátia
+2026-09-15;WhatsApp;Suporte técnico;1;7;3;Kátia
+2026-09-15;WhatsApp;Suporte técnico;1;14;5;Nina
+2026-09-15;WhatsApp;Pagamento;1;17;2;Iara
+2026-09-15;Telefone;Dúvida de produto;0;9;2;Luan
+2026-09-15;WhatsApp;Suporte técnico;1;8;5;Nina
+2026-09-15;Chat do site;Suporte técnico;1;18;5;Mara
+2026-09-15;WhatsApp;Suporte técnico;1;8;5;Mara
+2026-09-15;WhatsApp;Troca e devolução;1;11;5;João
+2026-09-15;WhatsApp;Pedido e entrega;1;11;1;Mara
+2026-09-15;E-mail;Pedido e entrega;1;52;3;Mara
+2026-09-15;Chat do site;Pagamento;1;11;5;Mara
+2026-09-15;WhatsApp;Pedido e entrega;1;18;1;Kátia
+2026-09-15;Telefone;Suporte técnico;1;10;5;Kátia
+2026-09-16;WhatsApp;Suporte técnico;1;15;5;João
+2026-09-16;Telefone;Suporte técnico;1;9;3;Iara
+2026-09-16;Telefone;Dúvida de produto;1;8;2;Nina
+2026-09-16;E-mail;Troca e devolução;1;28;2;Luan
+2026-09-16;Chat do site;Pedido e entrega;1;11;4;Kátia
+2026-09-16;WhatsApp;Dúvida de produto;0;8;5;Luan
+2026-09-16;WhatsApp;Pedido e entrega;0;9;5;Iara
+2026-09-16;E-mail;Pedido e entrega;1;47;5;Nina
+2026-09-16;WhatsApp;Troca e devolução;1;18;1;Nina
+2026-09-16;WhatsApp;Troca e devolução;1;10;1;João
+2026-09-16;WhatsApp;Pagamento;1;13;5;Luan
+2026-09-16;E-mail;Pedido e entrega;1;26;4;Luan
+2026-09-16;WhatsApp;Pedido e entrega;1;10;4;João
+2026-09-16;Telefone;Pedido e entrega;1;6;5;Nina
+2026-09-16;WhatsApp;Dúvida de produto;1;6;5;João
+2026-09-17;WhatsApp;Dúvida de produto;1;15;1;Iara
+2026-09-17;WhatsApp;Pagamento;1;17;2;Luan
+2026-09-17;WhatsApp;Dúvida de produto;1;8;2;Luan
+2026-09-17;Chat do site;Troca e devolução;1;12;5;Iara
+2026-09-17;WhatsApp;Pagamento;1;16;5;Iara
+2026-09-17;Chat do site;Suporte técnico;1;8;2;Nina
+2026-09-17;E-mail;Dúvida de produto;1;40;5;Kátia
+2026-09-17;WhatsApp;Pagamento;1;12;3;João
+2026-09-17;WhatsApp;Pagamento;0;10;3;Kátia
+2026-09-17;Telefone;Pedido e entrega;1;8;1;Nina
+2026-09-17;Telefone;Dúvida de produto;1;7;1;Luan
+2026-09-17;Telefone;Suporte técnico;1;4;4;Nina
+2026-09-17;Telefone;Dúvida de produto;1;10;1;Luan
+2026-09-17;Chat do site;Suporte técnico;1;10;3;João
+2026-09-17;Telefone;Suporte técnico;1;6;5;Kátia
+2026-09-18;E-mail;Pagamento;1;27;3;João
+2026-09-18;WhatsApp;Pedido e entrega;1;15;5;Kátia
+2026-09-18;Telefone;Dúvida de produto;1;5;2;João
+2026-09-18;WhatsApp;Dúvida de produto;1;14;5;Luan
+2026-09-18;Telefone;Pedido e entrega;1;8;4;Mara
+2026-09-18;E-mail;Troca e devolução;1;29;5;Nina
+2026-09-18;WhatsApp;Pagamento;1;18;3;João
+2026-09-18;WhatsApp;Pedido e entrega;1;11;3;Luan
+2026-09-18;WhatsApp;Pedido e entrega;1;11;1;Iara
+2026-09-18;WhatsApp;Dúvida de produto;1;17;4;Mara
+2026-09-18;Chat do site;Troca e devolução;0;9;5;Luan
+2026-09-18;Telefone;Pagamento;1;10;4;Iara
+2026-09-18;WhatsApp;Suporte técnico;1;11;4;Iara
+2026-09-18;WhatsApp;Dúvida de produto;1;9;3;Luan
+2026-09-19;WhatsApp;Dúvida de produto;1;18;3;Iara
+2026-09-19;Chat do site;Troca e devolução;1;13;3;João
+2026-09-19;WhatsApp;Dúvida de produto;1;13;2;Nina
+2026-09-19;WhatsApp;Pedido e entrega;1;6;1;Nina
+2026-09-19;WhatsApp;Dúvida de produto;1;9;3;Nina
+2026-09-19;Telefone;Dúvida de produto;1;6;1;Luan
+2026-09-19;WhatsApp;Troca e devolução;1;7;1;Nina
+2026-09-19;WhatsApp;Troca e devolução;0;10;3;Iara
+2026-09-19;E-mail;Dúvida de produto;1;41;5;Kátia
+2026-09-19;Chat do site;Troca e devolução;1;8;5;Luan
+2026-09-19;WhatsApp;Dúvida de produto;1;6;1;Nina
+2026-09-19;E-mail;Dúvida de produto;0;21;4;João
+2026-09-19;Chat do site;Suporte técnico;1;18;4;Mara
+2026-09-19;WhatsApp;Suporte técnico;0;16;5;Mara
+2026-09-19;WhatsApp;Troca e devolução;1;13;4;Nina
+2026-09-20;WhatsApp;Dúvida de produto;1;15;5;Luan
+2026-09-20;Chat do site;Dúvida de produto;1;11;2;Mara
+2026-09-20;WhatsApp;Troca e devolução;1;17;3;Kátia
+2026-09-20;WhatsApp;Dúvida de produto;1;16;1;Nina
+2026-09-20;E-mail;Dúvida de produto;1;26;2;Nina
+2026-09-20;WhatsApp;Pedido e entrega;1;16;1;Kátia
+2026-09-20;WhatsApp;Pagamento;1;11;5;Mara
+2026-09-20;Telefone;Dúvida de produto;1;7;4;Nina
+2026-09-20;WhatsApp;Troca e devolução;1;14;4;João
+2026-09-20;Telefone;Troca e devolução;1;7;4;Nina
+2026-09-20;Telefone;Pagamento;1;5;3;Iara
+2026-09-20;Telefone;Pedido e entrega;1;7;2;Kátia
+2026-09-20;E-mail;Dúvida de produto;0;52;4;Luan
+2026-09-20;Telefone;Troca e devolução;1;10;3;Iara
+2026-09-20;Telefone;Pedido e entrega;1;10;4;João
+2026-09-21;WhatsApp;Pedido e entrega;1;16;1;Kátia
+2026-09-21;Telefone;Pedido e entrega;1;9;1;Nina
+2026-09-21;Telefone;Suporte técnico;1;4;1;Nina
+2026-09-21;Chat do site;Pedido e entrega;1;16;5;Luan
+2026-09-21;WhatsApp;Dúvida de produto;1;10;4;Nina
+2026-09-21;WhatsApp;Dúvida de produto;1;10;5;Luan
+2026-09-21;Telefone;Dúvida de produto;1;9;3;Kátia
+2026-09-21;Chat do site;Pedido e entrega;1;8;3;Mara
+2026-09-21;Telefone;Troca e devolução;1;4;1;Iara
+2026-09-21;WhatsApp;Pagamento;1;10;5;Luan
+2026-09-21;WhatsApp;Dúvida de produto;0;9;1;Mara
+2026-09-21;Telefone;Dúvida de produto;1;6;5;Kátia
+2026-09-21;E-mail;Troca e devolução;1;32;4;Mara
+2026-09-21;WhatsApp;Pedido e entrega;1;9;3;Mara
+2026-09-21;Chat do site;Pedido e entrega;1;16;1;Kátia
+2026-09-22;WhatsApp;Dúvida de produto;1;15;4;Iara
+2026-09-22;WhatsApp;Pedido e entrega;1;15;5;João
+2026-09-22;Chat do site;Dúvida de produto;0;7;2;Luan
+2026-09-22;Telefone;Pedido e entrega;1;9;3;Luan
+2026-09-22;Telefone;Pedido e entrega;1;4;3;Kátia
+2026-09-22;Chat do site;Pedido e entrega;1;10;4;Nina
+2026-09-22;Telefone;Suporte técnico;1;7;5;Iara
+2026-09-22;E-mail;Troca e devolução;0;51;2;Kátia
+2026-09-22;Chat do site;Pedido e entrega;1;9;4;Mara
+2026-09-22;Telefone;Pagamento;1;6;5;Mara
+2026-09-22;WhatsApp;Dúvida de produto;0;16;3;Mara
+2026-09-22;Chat do site;Pedido e entrega;1;11;2;Nina
+2026-09-22;Telefone;Dúvida de produto;1;6;3;Mara
+2026-09-22;E-mail;Troca e devolução;1;46;2;João
+2026-09-23;E-mail;Pedido e entrega;1;22;3;Iara
+2026-09-23;Telefone;Dúvida de produto;1;4;2;Luan
+2026-09-23;WhatsApp;Dúvida de produto;1;14;2;Iara
+2026-09-23;Chat do site;Pedido e entrega;0;6;5;Kátia
+2026-09-23;WhatsApp;Pedido e entrega;1;13;5;Luan
+2026-09-23;WhatsApp;Troca e devolução;1;12;4;Luan
+2026-09-23;Telefone;Pedido e entrega;1;4;3;João
+2026-09-23;WhatsApp;Dúvida de produto;1;9;2;Kátia
+2026-09-23;Telefone;Troca e devolução;1;4;5;Luan
+2026-09-23;WhatsApp;Pedido e entrega;1;17;2;Luan
+2026-09-23;Chat do site;Pagamento;0;13;3;Kátia
+2026-09-23;Telefone;Pagamento;0;10;5;Luan
+2026-09-23;WhatsApp;Dúvida de produto;0;9;2;Kátia
+2026-09-23;WhatsApp;Dúvida de produto;1;9;3;Iara
+2026-09-23;Chat do site;Pagamento;1;13;4;Iara
+2026-09-24;Telefone;Pagamento;1;7;5;João
+2026-09-24;Chat do site;Dúvida de produto;1;17;5;João
+2026-09-24;Telefone;Suporte técnico;1;7;4;João
+2026-09-24;WhatsApp;Dúvida de produto;1;14;5;João
+2026-09-24;WhatsApp;Suporte técnico;1;6;4;Mara
+2026-09-24;E-mail;Suporte técnico;0;45;4;Luan
+2026-09-24;E-mail;Dúvida de produto;1;57;5;Luan
+2026-09-24;Telefone;Pagamento;1;6;5;Nina
+2026-09-24;WhatsApp;Troca e devolução;0;15;3;Luan
+2026-09-24;Telefone;Troca e devolução;1;6;2;Nina
+2026-09-24;WhatsApp;Suporte técnico;1;14;2;Nina
+2026-09-24;E-mail;Pedido e entrega;1;49;3;Iara
+2026-09-24;Chat do site;Pagamento;1;13;3;Nina
+2026-09-24;WhatsApp;Dúvida de produto;0;7;5;João
+2026-09-24;WhatsApp;Dúvida de produto;1;8;4;Mara
+2026-09-25;Chat do site;Suporte técnico;1;17;5;Mara
+2026-09-25;WhatsApp;Pedido e entrega;1;10;5;João
+2026-09-25;WhatsApp;Pagamento;1;14;3;João
+2026-09-25;WhatsApp;Suporte técnico;1;14;1;João
+2026-09-25;Telefone;Dúvida de produto;1;10;3;Kátia
+2026-09-25;Telefone;Troca e devolução;1;7;5;Iara
+2026-09-25;WhatsApp;Troca e devolução;1;12;3;Luan
+2026-09-25;Telefone;Dúvida de produto;1;5;5;Iara
+2026-09-25;WhatsApp;Pagamento;1;10;1;Mara
+2026-09-25;Chat do site;Pedido e entrega;1;14;3;Kátia
+2026-09-25;WhatsApp;Troca e devolução;1;14;2;Luan
+2026-09-25;WhatsApp;Suporte técnico;1;17;5;Iara
+2026-09-25;E-mail;Pedido e entrega;0;46;5;João
+2026-09-25;WhatsApp;Suporte técnico;1;16;3;Mara
+2026-09-25;Chat do site;Dúvida de produto;1;10;4;Kátia
+2026-09-26;E-mail;Pagamento;1;43;5;Nina
+2026-09-26;WhatsApp;Pagamento;1;10;1;Iara
+2026-09-26;Telefone;Pedido e entrega;0;9;4;Luan
+2026-09-26;Chat do site;Troca e devolução;1;11;4;Luan
+2026-09-26;E-mail;Dúvida de produto;0;25;1;Nina
+2026-09-26;E-mail;Suporte técnico;1;40;4;Iara
+2026-09-26;Telefone;Suporte técnico;1;5;5;Nina
+2026-09-26;Telefone;Dúvida de produto;0;9;4;Kátia
+2026-09-26;WhatsApp;Troca e devolução;1;11;5;Kátia
+2026-09-26;WhatsApp;Pedido e entrega;1;18;4;Luan
+2026-09-26;E-mail;Dúvida de produto;1;24;3;Kátia
+2026-09-26;E-mail;Dúvida de produto;0;29;2;Luan
+2026-09-26;WhatsApp;Pedido e entrega;1;9;3;Kátia
+2026-09-26;WhatsApp;Dúvida de produto;1;18;4;João
+2026-09-27;Chat do site;Pedido e entrega;1;15;5;Nina
+2026-09-27;WhatsApp;Pedido e entrega;1;8;5;Iara
+2026-09-27;WhatsApp;Dúvida de produto;1;11;5;Kátia
+2026-09-27;Chat do site;Pedido e entrega;1;7;5;Mara
+2026-09-27;WhatsApp;Pedido e entrega;1;13;2;Nina
+2026-09-27;WhatsApp;Troca e devolução;1;13;5;Kátia
+2026-09-27;Chat do site;Troca e devolução;1;17;4;Luan
+2026-09-27;Chat do site;Pagamento;1;7;2;Nina
+2026-09-27;Chat do site;Dúvida de produto;1;17;2;Iara
+2026-09-27;WhatsApp;Troca e devolução;1;17;4;Iara
+2026-09-27;Chat do site;Pagamento;1;7;1;Nina
+2026-09-27;Telefone;Dúvida de produto;1;10;4;Nina
+2026-09-27;Telefone;Pedido e entrega;1;8;1;Mara
+2026-09-27;Chat do site;Troca e devolução;0;12;5;Iara
+2026-09-27;E-mail;Pedido e entrega;1;41;5;João
+2026-09-28;Telefone;Troca e devolução;1;7;4;João
+2026-09-28;E-mail;Pedido e entrega;1;49;1;Iara
+2026-09-28;E-mail;Dúvida de produto;1;32;5;Kátia
+2026-09-28;WhatsApp;Dúvida de produto;1;10;2;Iara
+2026-09-28;WhatsApp;Pagamento;1;10;5;Iara
+2026-09-28;WhatsApp;Troca e devolução;1;16;3;Iara
+2026-09-28;WhatsApp;Suporte técnico;1;10;1;João
+2026-09-28;Telefone;Dúvida de produto;1;8;2;João
+2026-09-28;WhatsApp;Pagamento;1;12;3;Mara
+2026-09-28;WhatsApp;Pedido e entrega;1;14;2;João
+2026-09-28;Chat do site;Suporte técnico;1;8;3;Kátia
+2026-09-28;Telefone;Dúvida de produto;1;6;5;Luan
+2026-09-28;Chat do site;Suporte técnico;1;14;3;Luan
+2026-09-28;WhatsApp;Pagamento;1;18;5;Nina
+2026-09-28;Telefone;Dúvida de produto;1;7;3;Iara
+2026-09-29;Telefone;Pedido e entrega;1;5;3;João
+2026-09-29;Chat do site;Dúvida de produto;1;17;4;Kátia
+2026-09-29;E-mail;Dúvida de produto;1;40;5;Nina
+2026-09-29;Telefone;Pagamento;1;6;5;Kátia
+2026-09-29;Chat do site;Pedido e entrega;0;16;1;Mara
+2026-09-29;Telefone;Dúvida de produto;0;8;5;Mara
+2026-09-29;WhatsApp;Suporte técnico;0;10;1;João
+2026-09-29;WhatsApp;Pedido e entrega;1;15;3;Luan
+2026-09-29;E-mail;Troca e devolução;1;45;2;Luan
+2026-09-29;WhatsApp;Dúvida de produto;1;9;5;Kátia
+2026-09-29;E-mail;Pedido e entrega;0;57;4;Luan
+2026-09-29;E-mail;Dúvida de produto;0;50;5;Iara
+2026-09-29;WhatsApp;Pedido e entrega;1;6;4;Nina
+2026-09-29;WhatsApp;Pedido e entrega;1;16;1;Iara
+2026-09-29;WhatsApp;Pedido e entrega;1;8;4;Mara
+2026-09-30;Telefone;Dúvida de produto;1;7;2;João
+2026-09-30;Chat do site;Pagamento;1;15;5;Nina
+2026-09-30;Telefone;Pedido e entrega;0;8;3;Luan
+2026-09-30;WhatsApp;Dúvida de produto;1;18;1;Kátia
+2026-09-30;E-mail;Dúvida de produto;1;50;3;Kátia
+2026-09-30;E-mail;Pagamento;1;44;2;Kátia
+2026-09-30;E-mail;Dúvida de produto;0;60;3;João
+2026-09-30;E-mail;Troca e devolução;1;40;5;Luan
+2026-09-30;WhatsApp;Pedido e entrega;1;11;1;Iara
+2026-09-30;E-mail;Pedido e entrega;1;36;4;Mara
+2026-09-30;WhatsApp;Suporte técnico;1;14;5;João
+2026-09-30;WhatsApp;Pedido e entrega;1;11;1;Nina
+2026-09-30;WhatsApp;Pedido e entrega;1;10;3;João
+2026-09-30;WhatsApp;Suporte técnico;1;9;5;Mara
+2026-10-01;E-mail;Dúvida de produto;1;48;2;Iara
+2026-10-01;WhatsApp;Pedido e entrega;1;14;2;Luan
+2026-10-01;E-mail;Dúvida de produto;1;30;1;João
+2026-10-01;WhatsApp;Pedido e entrega;1;15;5;Iara
+2026-10-01;Telefone;Troca e devolução;1;6;3;Kátia
+2026-10-01;WhatsApp;Dúvida de produto;1;12;3;Luan
+2026-10-01;Telefone;Suporte técnico;1;8;3;Kátia
+2026-10-01;Chat do site;Troca e devolução;1;14;5;Kátia
+2026-10-01;WhatsApp;Dúvida de produto;0;8;3;Kátia
+2026-10-01;WhatsApp;Dúvida de produto;1;18;5;Nina
+2026-10-01;WhatsApp;Suporte técnico;1;8;1;Luan
+2026-10-01;Chat do site;Pedido e entrega;1;9;2;Nina
+2026-10-01;E-mail;Pagamento;1;51;5;Luan
+2026-10-01;Chat do site;Pagamento;1;13;5;Mara
+2026-10-01;WhatsApp;Dúvida de produto;0;16;1;João
+2026-10-02;Telefone;Pedido e entrega;1;10;3;Luan
+2026-10-02;WhatsApp;Pagamento;1;8;1;Mara
+2026-10-02;Telefone;Troca e devolução;0;9;3;Nina
+2026-10-02;E-mail;Dúvida de produto;0;58;3;Iara
+2026-10-02;WhatsApp;Pagamento;0;18;4;Iara
+2026-10-02;Chat do site;Suporte técnico;1;8;1;Mara
+2026-10-02;Telefone;Pedido e entrega;1;6;5;Kátia
+2026-10-02;Telefone;Pagamento;1;8;1;Kátia
+2026-10-02;Telefone;Pagamento;1;6;5;Luan
+2026-10-02;WhatsApp;Pagamento;0;11;4;João
+2026-10-02;Telefone;Pagamento;1;9;1;Kátia
+2026-10-02;Chat do site;Dúvida de produto;1;15;2;Kátia
+2026-10-02;WhatsApp;Pagamento;1;6;1;João
+2026-10-02;WhatsApp;Pedido e entrega;1;15;4;Iara
+2026-10-02;WhatsApp;Pagamento;0;17;3;Mara
+2026-10-03;Telefone;Pagamento;1;6;5;Mara
+2026-10-03;WhatsApp;Pedido e entrega;1;6;5;Kátia
+2026-10-03;Chat do site;Pagamento;1;8;4;Luan
+2026-10-03;E-mail;Suporte técnico;1;26;1;Luan
+2026-10-03;WhatsApp;Troca e devolução;1;8;1;Kátia
+2026-10-03;Chat do site;Pedido e entrega;1;14;5;João
+2026-10-03;E-mail;Pagamento;0;46;5;Kátia
+2026-10-03;WhatsApp;Pedido e entrega;1;15;1;Nina
+2026-10-03;Telefone;Dúvida de produto;1;4;5;Kátia
+2026-10-03;Chat do site;Dúvida de produto;0;15;4;Luan
+2026-10-03;Telefone;Dúvida de produto;0;10;3;Nina
+2026-10-03;Chat do site;Dúvida de produto;1;15;2;Nina
+2026-10-03;Chat do site;Troca e devolução;1;10;5;Mara
+2026-10-03;Chat do site;Pagamento;1;11;1;Mara
+2026-10-03;WhatsApp;Pedido e entrega;1;12;2;Iara
+2026-10-04;Telefone;Dúvida de produto;1;10;2;João
+2026-10-04;WhatsApp;Pedido e entrega;1;18;1;Iara
+2026-10-04;Chat do site;Dúvida de produto;1;7;2;João
+2026-10-04;Chat do site;Dúvida de produto;1;14;5;Kátia
+2026-10-04;WhatsApp;Dúvida de produto;1;8;2;Iara
+2026-10-04;Chat do site;Troca e devolução;1;8;3;Kátia
+2026-10-04;Telefone;Dúvida de produto;1;4;2;Iara
+2026-10-04;Telefone;Troca e devolução;1;10;4;Nina
+2026-10-04;WhatsApp;Dúvida de produto;1;10;2;Kátia
+2026-10-04;Telefone;Pedido e entrega;1;6;5;Mara
+2026-10-04;Chat do site;Pagamento;1;9;3;João
+2026-10-04;WhatsApp;Dúvida de produto;0;10;3;Nina
+2026-10-04;WhatsApp;Pagamento;1;10;3;Iara
+2026-10-04;Telefone;Suporte técnico;1;8;2;Iara
+2026-10-04;WhatsApp;Pedido e entrega;0;14;5;Luan
+2026-10-05;WhatsApp;Dúvida de produto;1;13;5;Mara
+2026-10-05;E-mail;Troca e devolução;0;38;5;Iara
+2026-10-05;Telefone;Pedido e entrega;1;8;4;João
+2026-10-05;WhatsApp;Dúvida de produto;1;11;4;Mara
+2026-10-05;WhatsApp;Troca e devolução;1;16;5;Iara
+2026-10-05;Telefone;Dúvida de produto;1;4;5;Mara
+2026-10-05;WhatsApp;Pagamento;1;12;2;Luan
+2026-10-05;WhatsApp;Dúvida de produto;1;6;5;Kátia
+2026-10-05;Chat do site;Dúvida de produto;1;7;5;João
+2026-10-05;Chat do site;Dúvida de produto;1;9;4;Iara
+2026-10-05;WhatsApp;Dúvida de produto;1;14;3;Nina
+2026-10-05;E-mail;Suporte técnico;1;41;3;Luan
+2026-10-05;Chat do site;Dúvida de produto;1;13;5;João
+2026-10-05;WhatsApp;Dúvida de produto;1;14;4;Mara
+2026-10-06;WhatsApp;Dúvida de produto;1;9;5;Iara
+2026-10-06;Telefone;Troca e devolução;1;7;4;Luan
+2026-10-06;Telefone;Suporte técnico;1;5;4;Iara
+2026-10-06;E-mail;Pedido e entrega;1;37;2;João
+2026-10-06;Telefone;Dúvida de produto;1;9;5;Nina
+2026-10-06;WhatsApp;Troca e devolução;1;13;1;Luan
+2026-10-06;Telefone;Troca e devolução;1;6;4;Kátia
+2026-10-06;WhatsApp;Pagamento;1;8;3;Iara
+2026-10-06;WhatsApp;Troca e devolução;1;8;3;João
+2026-10-06;WhatsApp;Dúvida de produto;1;12;3;Mara
+2026-10-06;Telefone;Troca e devolução;1;9;4;Nina
+2026-10-06;E-mail;Dúvida de produto;1;31;5;Mara
+2026-10-06;E-mail;Dúvida de produto;0;59;2;Mara
+2026-10-06;Chat do site;Pagamento;1;10;1;Luan
+2026-10-06;WhatsApp;Suporte técnico;1;11;5;Nina
+2026-10-07;WhatsApp;Pedido e entrega;1;13;1;Iara
+2026-10-07;Telefone;Suporte técnico;1;6;3;Iara
+2026-10-07;WhatsApp;Pagamento;0;8;1;Nina
+2026-10-07;Chat do site;Suporte técnico;1;9;3;Nina
+2026-10-07;WhatsApp;Troca e devolução;1;17;4;Mara
+2026-10-07;WhatsApp;Dúvida de produto;1;6;1;Nina
+2026-10-07;WhatsApp;Pagamento;1;14;2;Luan
+2026-10-07;Chat do site;Dúvida de produto;1;18;5;Luan
+2026-10-07;Chat do site;Dúvida de produto;1;12;2;Iara
+2026-10-07;Chat do site;Dúvida de produto;1;14;2;Iara
+2026-10-07;Telefone;Pedido e entrega;1;4;2;Luan
+2026-10-07;Telefone;Suporte técnico;1;8;1;João
+2026-10-07;E-mail;Dúvida de produto;1;48;3;Mara
+2026-10-07;E-mail;Dúvida de produto;1;47;5;Nina
+2026-10-07;E-mail;Dúvida de produto;0;25;5;Iara
+2026-10-08;WhatsApp;Troca e devolução;0;12;5;Mara
+2026-10-08;WhatsApp;Pedido e entrega;1;7;2;Iara
+2026-10-08;Telefone;Pedido e entrega;0;6;1;Iara
+2026-10-08;Chat do site;Dúvida de produto;0;14;4;Mara
+2026-10-08;WhatsApp;Pedido e entrega;1;11;1;Nina
+2026-10-08;Chat do site;Dúvida de produto;1;8;5;Kátia
+2026-10-08;WhatsApp;Pedido e entrega;1;17;5;Iara
+2026-10-08;Chat do site;Suporte técnico;1;7;4;Nina
+2026-10-08;WhatsApp;Troca e devolução;1;13;2;Iara
+2026-10-08;Telefone;Pagamento;1;7;3;Iara
+2026-10-08;Telefone;Suporte técnico;1;6;5;Mara
+2026-10-08;WhatsApp;Pedido e entrega;0;6;2;Kátia
+2026-10-08;Chat do site;Dúvida de produto;1;15;2;Luan
+2026-10-08;WhatsApp;Dúvida de produto;1;11;3;João
+2026-10-08;E-mail;Dúvida de produto;1;29;3;Kátia
+2026-10-09;Telefone;Pedido e entrega;1;5;1;Nina
+2026-10-09;WhatsApp;Dúvida de produto;0;9;2;Mara
+2026-10-09;WhatsApp;Troca e devolução;1;8;1;Mara
+2026-10-09;E-mail;Dúvida de produto;1;52;3;Kátia
+2026-10-09;Chat do site;Pedido e entrega;1;15;2;João
+2026-10-09;WhatsApp;Dúvida de produto;1;17;1;Mara
+2026-10-09;WhatsApp;Dúvida de produto;1;9;5;Iara
+2026-10-09;Chat do site;Dúvida de produto;1;11;3;João
+2026-10-09;Telefone;Pedido e entrega;1;5;2;Kátia
+2026-10-09;Telefone;Pagamento;1;10;1;Nina
+2026-10-09;E-mail;Dúvida de produto;1;59;4;Nina
+2026-10-09;WhatsApp;Dúvida de produto;1;8;3;Nina
+2026-10-09;E-mail;Dúvida de produto;1;34;2;Nina
+2026-10-09;Telefone;Dúvida de produto;1;9;5;Iara
+2026-10-10;WhatsApp;Pagamento;1;10;5;Nina
+2026-10-10;Telefone;Dúvida de produto;1;6;2;Nina
+2026-10-10;Telefone;Suporte técnico;1;10;3;Mara
+2026-10-10;Chat do site;Troca e devolução;1;13;5;Luan
+2026-10-10;WhatsApp;Pedido e entrega;1;12;1;Mara
+2026-10-10;Telefone;Pedido e entrega;1;7;4;Iara
+2026-10-10;WhatsApp;Dúvida de produto;1;12;4;Mara
+2026-10-10;E-mail;Dúvida de produto;1;21;2;Mara
+2026-10-10;WhatsApp;Suporte técnico;1;13;5;Luan
+2026-10-10;Telefone;Troca e devolução;1;7;5;João
+2026-10-10;Telefone;Suporte técnico;1;5;3;Iara
+2026-10-10;Chat do site;Pagamento;1;11;5;João
+2026-10-10;WhatsApp;Pedido e entrega;1;11;2;Mara
+2026-10-10;Chat do site;Pedido e entrega;1;12;4;Iara
+2026-10-10;Chat do site;Pagamento;1;14;5;Mara
+2026-10-11;E-mail;Dúvida de produto;0;27;4;Kátia
+2026-10-11;E-mail;Pedido e entrega;1;29;2;Luan
+2026-10-11;WhatsApp;Dúvida de produto;1;8;4;Nina
+2026-10-11;Chat do site;Dúvida de produto;0;14;3;Mara
+2026-10-11;WhatsApp;Dúvida de produto;1;17;5;João
+2026-10-11;Telefone;Troca e devolução;1;6;2;Iara
+2026-10-11;Telefone;Suporte técnico;1;4;2;Nina
+2026-10-11;WhatsApp;Troca e devolução;1;7;1;João
+2026-10-11;WhatsApp;Pagamento;1;14;2;João
+2026-10-11;Telefone;Suporte técnico;0;5;5;Mara
+2026-10-11;WhatsApp;Pedido e entrega;1;14;4;Iara
+2026-10-11;E-mail;Pedido e entrega;0;29;5;Iara
+2026-10-11;Telefone;Pagamento;1;4;5;Luan
+2026-10-11;WhatsApp;Pedido e entrega;1;16;1;Iara
+2026-10-11;WhatsApp;Troca e devolução;1;7;2;Nina
+2026-10-12;E-mail;Troca e devolução;1;47;1;Luan
+2026-10-12;Telefone;Troca e devolução;1;10;1;Nina
+2026-10-12;Telefone;Dúvida de produto;1;6;5;Nina
+2026-10-12;WhatsApp;Pagamento;1;10;1;Kátia
+2026-10-12;WhatsApp;Pagamento;1;15;5;Mara
+2026-10-12;Telefone;Dúvida de produto;1;9;1;Mara
+2026-10-12;Telefone;Suporte técnico;0;5;1;João
+2026-10-12;WhatsApp;Troca e devolução;1;10;4;João
+2026-10-12;Telefone;Troca e devolução;1;9;1;Luan
+2026-10-12;Chat do site;Pagamento;1;15;3;Mara
+2026-10-12;Chat do site;Pedido e entrega;1;17;2;Luan
+2026-10-12;E-mail;Dúvida de produto;1;55;2;Nina
+2026-10-12;WhatsApp;Pagamento;1;6;5;João
+2026-10-12;Chat do site;Dúvida de produto;1;15;5;Nina
+2026-10-12;Telefone;Dúvida de produto;1;10;1;Nina
+2026-10-13;WhatsApp;Dúvida de produto;1;17;5;Nina
+2026-10-13;Telefone;Dúvida de produto;1;5;1;Iara
+2026-10-13;WhatsApp;Dúvida de produto;1;17;4;Iara
+2026-10-13;Chat do site;Suporte técnico;1;7;1;João
+2026-10-13;E-mail;Suporte técnico;1;40;5;João
+2026-10-13;WhatsApp;Pedido e entrega;1;11;4;João
+2026-10-13;WhatsApp;Pagamento;0;6;5;Kátia
+2026-10-13;WhatsApp;Dúvida de produto;1;17;4;João
+2026-10-13;WhatsApp;Pedido e entrega;1;17;2;Mara
+2026-10-13;WhatsApp;Suporte técnico;1;9;5;Nina
+2026-10-13;Chat do site;Pagamento;0;6;5;Iara
+2026-10-13;Chat do site;Pedido e entrega;0;9;2;Kátia
+2026-10-13;Telefone;Dúvida de produto;1;5;4;João
+2026-10-13;WhatsApp;Pedido e entrega;1;9;5;Nina
+2026-10-14;Telefone;Pedido e entrega;1;9;5;Luan
+2026-10-14;WhatsApp;Pagamento;1;6;3;João
+2026-10-14;Telefone;Pagamento;1;5;2;João
+2026-10-14;Telefone;Dúvida de produto;0;7;4;Nina
+2026-10-14;WhatsApp;Dúvida de produto;1;14;1;João
+2026-10-14;Telefone;Pagamento;1;6;1;Nina
+2026-10-14;WhatsApp;Pedido e entrega;1;12;5;João
+2026-10-14;E-mail;Dúvida de produto;0;21;2;Luan
+2026-10-14;WhatsApp;Pedido e entrega;1;11;1;Mara
+2026-10-14;WhatsApp;Suporte técnico;0;11;2;Nina
+2026-10-14;WhatsApp;Dúvida de produto;1;13;1;Nina
+2026-10-14;WhatsApp;Dúvida de produto;1;18;2;Nina
+2026-10-14;WhatsApp;Dúvida de produto;1;15;2;Mara
+2026-10-14;WhatsApp;Suporte técnico;1;11;2;Nina
+2026-10-14;Telefone;Suporte técnico;1;10;1;Iara
+2026-10-15;Telefone;Pedido e entrega;1;9;1;Nina
+2026-10-15;Chat do site;Pagamento;1;9;1;Nina
+2026-10-15;Chat do site;Pagamento;1;7;3;Mara
+2026-10-15;Chat do site;Suporte técnico;1;12;4;Luan
+2026-10-15;Chat do site;Pagamento;0;14;5;Iara
+2026-10-15;Chat do site;Dúvida de produto;1;15;3;Iara
+2026-10-15;Telefone;Suporte técnico;1;4;4;João
+2026-10-15;E-mail;Pagamento;1;38;4;Kátia
+2026-10-15;WhatsApp;Suporte técnico;1;13;5;João
+2026-10-15;WhatsApp;Dúvida de produto;1;7;5;Mara
+2026-10-15;WhatsApp;Suporte técnico;1;8;1;Mara
+2026-10-15;Telefone;Troca e devolução;1;9;4;Kátia
+2026-10-15;WhatsApp;Suporte técnico;1;16;4;Nina
+2026-10-15;Telefone;Suporte técnico;1;7;2;Kátia
+2026-10-15;Telefone;Troca e devolução;0;7;1;Kátia
+2026-10-16;Telefone;Pedido e entrega;1;10;1;Nina
+2026-10-16;Telefone;Pedido e entrega;1;8;1;Kátia
+2026-10-16;E-mail;Pedido e entrega;1;29;1;Nina
+2026-10-16;Telefone;Dúvida de produto;1;10;5;João
+2026-10-16;Telefone;Dúvida de produto;1;10;4;João
+2026-10-16;WhatsApp;Suporte técnico;1;8;2;Luan
+2026-10-16;E-mail;Dúvida de produto;1;33;3;Mara
+2026-10-16;WhatsApp;Suporte técnico;1;10;5;Iara
+2026-10-16;WhatsApp;Pedido e entrega;1;15;5;Iara
+2026-10-16;WhatsApp;Dúvida de produto;1;7;1;João
+2026-10-16;Telefone;Dúvida de produto;1;6;5;Iara
+2026-10-16;Chat do site;Pedido e entrega;1;6;1;Luan
+2026-10-16;WhatsApp;Suporte técnico;1;7;3;Kátia
+2026-10-16;WhatsApp;Dúvida de produto;1;13;3;Nina
+2026-10-16;WhatsApp;Pagamento;1;7;2;Luan
+2026-10-17;Telefone;Pedido e entrega;1;8;4;Luan
+2026-10-17;WhatsApp;Dúvida de produto;0;11;3;Luan
+2026-10-17;Chat do site;Suporte técnico;1;11;3;João
+2026-10-17;WhatsApp;Suporte técnico;1;17;2;Kátia
+2026-10-17;Telefone;Pagamento;0;6;5;Iara
+2026-10-17;Chat do site;Dúvida de produto;1;17;3;João
+2026-10-17;E-mail;Dúvida de produto;0;21;4;Iara
+2026-10-17;E-mail;Pagamento;1;48;4;Mara
+2026-10-17;E-mail;Pedido e entrega;1;58;5;João
+2026-10-17;WhatsApp;Dúvida de produto;1;16;2;Iara
+2026-10-17;WhatsApp;Pagamento;1;16;4;Nina
+2026-10-17;E-mail;Troca e devolução;0;59;3;Mara
+2026-10-17;Telefone;Troca e devolução;1;6;4;Mara
+2026-10-17;Telefone;Pedido e entrega;1;7;3;Kátia
+2026-10-18;Telefone;Pagamento;1;8;5;Nina
+2026-10-18;Chat do site;Pedido e entrega;1;12;2;João
+2026-10-18;Telefone;Suporte técnico;1;4;4;Nina
+2026-10-18;WhatsApp;Dúvida de produto;1;9;5;Luan
+2026-10-18;E-mail;Pagamento;1;52;4;Luan
+2026-10-18;Telefone;Pedido e entrega;1;7;2;Nina
+2026-10-18;Chat do site;Pagamento;1;15;1;Mara
+2026-10-18;WhatsApp;Pagamento;1;14;1;Luan
+2026-10-18;Chat do site;Dúvida de produto;0;15;5;Kátia
+2026-10-18;Chat do site;Pagamento;1;14;1;Iara
+2026-10-18;WhatsApp;Dúvida de produto;1;13;1;Kátia
+2026-10-18;Telefone;Pagamento;1;7;5;João
+2026-10-18;E-mail;Dúvida de produto;0;54;4;Luan
+2026-10-18;Telefone;Pagamento;1;5;3;Kátia
+2026-10-18;WhatsApp;Suporte técnico;0;14;1;Luan
+2026-10-19;WhatsApp;Dúvida de produto;1;7;5;João
+2026-10-19;WhatsApp;Dúvida de produto;1;15;1;Nina
+2026-10-19;Telefone;Pedido e entrega;1;7;5;João
+2026-10-19;WhatsApp;Pedido e entrega;1;7;2;Iara
+2026-10-19;WhatsApp;Troca e devolução;1;11;2;Luan
+2026-10-19;WhatsApp;Suporte técnico;1;14;3;Nina
+2026-10-19;E-mail;Pagamento;1;28;5;Kátia
+2026-10-19;Telefone;Pagamento;1;7;3;Iara
+2026-10-19;WhatsApp;Pedido e entrega;1;13;4;Mara
+2026-10-19;WhatsApp;Troca e devolução;1;11;2;Nina
+2026-10-19;Telefone;Dúvida de produto;1;4;1;Iara
+2026-10-19;WhatsApp;Pedido e entrega;1;10;4;Iara
+2026-10-19;WhatsApp;Pedido e entrega;1;9;3;Iara
+2026-10-19;WhatsApp;Dúvida de produto;1;17;2;Kátia
+2026-10-19;Telefone;Dúvida de produto;1;4;4;Luan
+2026-10-20;WhatsApp;Pedido e entrega;1;7;5;João
+2026-10-20;Telefone;Suporte técnico;1;9;2;Iara
+2026-10-20;WhatsApp;Suporte técnico;1;15;2;João
+2026-10-20;WhatsApp;Dúvida de produto;1;11;2;Kátia
+2026-10-20;E-mail;Troca e devolução;0;53;5;Mara
+2026-10-20;WhatsApp;Troca e devolução;1;7;3;João
+2026-10-20;Telefone;Dúvida de produto;1;7;2;Kátia
+2026-10-20;WhatsApp;Pedido e entrega;1;9;3;Iara
+2026-10-20;Telefone;Dúvida de produto;1;8;5;Luan
+2026-10-20;WhatsApp;Pedido e entrega;1;16;1;Kátia
+2026-10-20;Chat do site;Troca e devolução;0;15;4;Luan
+2026-10-20;Telefone;Dúvida de produto;1;5;1;João
+2026-10-20;Chat do site;Troca e devolução;1;16;2;Iara
+2026-10-20;Telefone;Dúvida de produto;1;6;5;Kátia
+2026-10-20;WhatsApp;Dúvida de produto;0;9;5;Kátia
+2026-10-21;WhatsApp;Pedido e entrega;1;17;5;Kátia
+2026-10-21;E-mail;Troca e devolução;1;43;1;Iara
+2026-10-21;Chat do site;Troca e devolução;0;8;4;Luan
+2026-10-21;WhatsApp;Pedido e entrega;1;14;3;João
+2026-10-21;WhatsApp;Suporte técnico;0;18;5;Iara
+2026-10-21;Chat do site;Dúvida de produto;1;10;4;Kátia
+2026-10-21;Telefone;Pagamento;1;9;5;Nina
+2026-10-21;WhatsApp;Suporte técnico;1;14;4;João
+2026-10-21;WhatsApp;Pagamento;1;14;4;Iara
+2026-10-21;Telefone;Pagamento;1;10;5;Iara
+2026-10-21;Telefone;Pedido e entrega;1;9;3;João
+2026-10-21;Telefone;Pagamento;1;10;4;Kátia
+2026-10-21;E-mail;Pagamento;1;33;4;João
+2026-10-21;WhatsApp;Pedido e entrega;1;7;2;João
+2026-10-22;WhatsApp;Pedido e entrega;1;12;2;João
+2026-10-22;WhatsApp;Pedido e entrega;1;15;1;João
+2026-10-22;Telefone;Dúvida de produto;1;7;5;Kátia
+2026-10-22;Telefone;Pedido e entrega;1;10;3;Luan
+2026-10-22;Chat do site;Dúvida de produto;0;7;5;João
+2026-10-22;E-mail;Pedido e entrega;1;34;4;Kátia
+2026-10-22;WhatsApp;Dúvida de produto;1;10;3;Luan
+2026-10-22;WhatsApp;Dúvida de produto;1;12;1;Iara
+2026-10-22;WhatsApp;Dúvida de produto;1;18;1;Mara
+2026-10-22;WhatsApp;Pedido e entrega;1;9;4;Iara
+2026-10-22;WhatsApp;Pagamento;1;17;5;João
+2026-10-22;WhatsApp;Dúvida de produto;1;16;3;Mara
+2026-10-22;WhatsApp;Dúvida de produto;1;8;4;Kátia
+2026-10-22;E-mail;Dúvida de produto;1;33;5;Iara
+2026-10-22;WhatsApp;Pagamento;1;16;5;Luan
+2026-10-23;WhatsApp;Dúvida de produto;0;12;2;Luan
+2026-10-23;WhatsApp;Dúvida de produto;1;16;4;Kátia
+2026-10-23;Chat do site;Suporte técnico;1;9;3;Iara
+2026-10-23;WhatsApp;Pedido e entrega;1;8;3;Kátia
+2026-10-23;E-mail;Suporte técnico;1;26;1;Mara
+2026-10-23;WhatsApp;Pedido e entrega;1;9;2;Mara
+2026-10-23;Chat do site;Dúvida de produto;1;15;4;Kátia
+2026-10-23;WhatsApp;Dúvida de produto;1;16;2;João
+2026-10-23;Telefone;Troca e devolução;1;9;3;Iara
+2026-10-23;WhatsApp;Troca e devolução;1;10;2;Kátia
+2026-10-23;WhatsApp;Dúvida de produto;1;10;5;Iara
+2026-10-23;WhatsApp;Pedido e entrega;1;13;2;Kátia
+2026-10-23;WhatsApp;Dúvida de produto;1;10;5;Nina
+2026-10-23;Telefone;Troca e devolução;0;8;5;João
+2026-10-23;Chat do site;Troca e devolução;1;13;5;Mara
+2026-10-24;Telefone;Dúvida de produto;1;8;5;Kátia
+2026-10-24;E-mail;Dúvida de produto;0;59;5;Iara
+2026-10-24;Telefone;Pagamento;1;4;3;Luan
+2026-10-24;Telefone;Pedido e entrega;1;9;1;Nina
+2026-10-24;Chat do site;Dúvida de produto;1;6;5;Luan
+2026-10-24;WhatsApp;Pedido e entrega;1;7;5;Luan
+2026-10-24;WhatsApp;Suporte técnico;0;9;5;Nina
+2026-10-24;E-mail;Pagamento;1;36;3;Kátia
+2026-10-24;WhatsApp;Pedido e entrega;1;9;3;João
+2026-10-24;WhatsApp;Troca e devolução;1;14;3;Iara
+2026-10-24;Telefone;Pagamento;1;7;1;João
+2026-10-24;E-mail;Dúvida de produto;1;52;2;João
+2026-10-24;Chat do site;Suporte técnico;1;7;4;Kátia
+2026-10-24;WhatsApp;Pagamento;0;6;3;Kátia
+2026-10-24;Chat do site;Troca e devolução;1;6;3;Luan
+2026-10-25;E-mail;Pagamento;1;42;3;Kátia
+2026-10-25;E-mail;Dúvida de produto;1;34;5;Nina
+2026-10-25;WhatsApp;Pedido e entrega;1;11;4;Mara
+2026-10-25;Chat do site;Pagamento;1;12;1;Iara
+2026-10-25;WhatsApp;Troca e devolução;1;10;2;Nina
+2026-10-25;Chat do site;Dúvida de produto;0;12;2;Iara
+2026-10-25;Chat do site;Troca e devolução;1;7;5;Nina
+2026-10-25;E-mail;Pedido e entrega;1;41;5;João
+2026-10-25;Chat do site;Pedido e entrega;1;7;5;Kátia
+2026-10-25;E-mail;Suporte técnico;0;51;2;João
+2026-10-25;E-mail;Pedido e entrega;0;38;5;Luan
+2026-10-25;Chat do site;Dúvida de produto;1;6;2;Iara
+2026-10-25;Telefone;Pagamento;1;9;2;Kátia
+2026-10-25;Chat do site;Dúvida de produto;1;9;3;João
+2026-10-26;WhatsApp;Pedido e entrega;1;11;1;Nina
+2026-10-26;Chat do site;Pedido e entrega;1;12;5;Nina
+2026-10-26;Chat do site;Pedido e entrega;1;8;3;João
+2026-10-26;Telefone;Troca e devolução;1;6;3;Mara
+2026-10-26;Telefone;Dúvida de produto;1;5;4;João
+2026-10-26;Chat do site;Pedido e entrega;1;9;1;Mara
+2026-10-26;WhatsApp;Dúvida de produto;1;12;5;Kátia
+2026-10-26;Telefone;Pedido e entrega;0;6;3;João
+2026-10-26;E-mail;Troca e devolução;0;37;2;Mara
+2026-10-26;Telefone;Dúvida de produto;1;6;2;Nina
+2026-10-26;WhatsApp;Troca e devolução;1;15;4;Iara
+2026-10-26;Telefone;Dúvida de produto;1;7;4;Iara
+2026-10-26;WhatsApp;Pagamento;1;17;4;João
+2026-10-26;E-mail;Dúvida de produto;1;38;2;Kátia
+2026-10-26;Chat do site;Dúvida de produto;1;13;2;Kátia
+2026-10-27;WhatsApp;Dúvida de produto;1;7;1;João
+2026-10-27;E-mail;Suporte técnico;0;43;4;Kátia
+2026-10-27;E-mail;Suporte técnico;1;54;4;João
+2026-10-27;WhatsApp;Pedido e entrega;1;16;3;Nina
+2026-10-27;Telefone;Pedido e entrega;1;8;5;Mara
+2026-10-27;WhatsApp;Troca e devolução;1;11;5;João
+2026-10-27;WhatsApp;Pedido e entrega;1;11;3;Iara
+2026-10-27;Chat do site;Dúvida de produto;1;9;5;Iara
+2026-10-27;E-mail;Pagamento;1;50;4;Luan
+2026-10-27;WhatsApp;Suporte técnico;0;13;4;Mara
+2026-10-27;WhatsApp;Pedido e entrega;1;6;3;Mara
+2026-10-27;Chat do site;Pedido e entrega;1;9;5;Luan
+2026-10-27;Chat do site;Suporte técnico;0;9;2;Mara
+2026-10-27;E-mail;Pagamento;1;56;3;Kátia
+2026-10-27;WhatsApp;Pedido e entrega;1;13;2;Luan
+2026-10-28;Chat do site;Pagamento;1;9;2;Mara
+2026-10-28;Chat do site;Dúvida de produto;1;11;5;João
+2026-10-28;Telefone;Pedido e entrega;1;10;5;João
+2026-10-28;Chat do site;Dúvida de produto;1;14;3;Mara
+2026-10-28;E-mail;Pedido e entrega;1;58;2;Kátia
+2026-10-28;E-mail;Pedido e entrega;1;21;5;Mara
+2026-10-28;Telefone;Troca e devolução;1;7;1;Luan
+2026-10-28;Telefone;Pagamento;1;5;5;Iara
+2026-10-28;E-mail;Suporte técnico;1;49;5;Mara
+2026-10-28;WhatsApp;Dúvida de produto;1;10;4;Luan
+2026-10-28;E-mail;Pedido e entrega;1;58;2;Iara
+2026-10-28;Chat do site;Troca e devolução;1;15;3;Mara
+2026-10-28;WhatsApp;Pagamento;1;8;4;Iara
+2026-10-28;Chat do site;Pedido e entrega;1;10;3;Luan
+2026-10-28;E-mail;Suporte técnico;1;38;4;Kátia
+2026-10-29;Chat do site;Pedido e entrega;1;11;1;Luan
+2026-10-29;Telefone;Troca e devolução;1;9;4;Iara
+2026-10-29;WhatsApp;Pedido e entrega;1;8;2;Mara
+2026-10-29;E-mail;Pedido e entrega;1;53;3;Kátia
+2026-10-29;Telefone;Pedido e entrega;1;6;5;Luan
+2026-10-29;E-mail;Dúvida de produto;1;51;4;Luan
+2026-10-29;Telefone;Troca e devolução;1;10;4;João
+2026-10-29;WhatsApp;Suporte técnico;1;12;3;João
+2026-10-29;E-mail;Pedido e entrega;1;41;3;Kátia
+2026-10-29;Telefone;Pedido e entrega;1;9;5;Nina
+2026-10-29;Chat do site;Pedido e entrega;1;18;4;Luan
+2026-10-29;WhatsApp;Suporte técnico;1;7;2;Luan
+2026-10-29;WhatsApp;Pagamento;1;16;4;Mara
+2026-10-29;WhatsApp;Suporte técnico;0;14;3;Kátia
+2026-10-30;Telefone;Pagamento;1;8;5;Luan
+2026-10-30;Chat do site;Troca e devolução;1;10;5;Mara
+2026-10-30;Chat do site;Dúvida de produto;1;11;2;Iara
+2026-10-30;E-mail;Pagamento;0;41;1;Nina
+2026-10-30;Chat do site;Suporte técnico;1;10;1;Iara
+2026-10-30;WhatsApp;Suporte técnico;1;13;3;Mara
+2026-10-30;Chat do site;Dúvida de produto;1;10;5;Kátia
+2026-10-30;WhatsApp;Dúvida de produto;1;16;5;Luan
+2026-10-30;Telefone;Pedido e entrega;1;9;4;Mara
+2026-10-30;WhatsApp;Pedido e entrega;1;8;5;João
+2026-10-30;WhatsApp;Troca e devolução;1;15;2;Luan
+2026-10-30;Chat do site;Troca e devolução;1;7;4;Mara
+2026-10-30;WhatsApp;Dúvida de produto;1;14;1;Kátia
+2026-10-30;Chat do site;Pagamento;1;15;4;João
+2026-10-30;WhatsApp;Pedido e entrega;1;12;5;Luan
+2026-10-31;Telefone;Suporte técnico;1;9;5;Luan
+2026-10-31;WhatsApp;Pedido e entrega;1;16;5;João
+2026-10-31;WhatsApp;Pagamento;1;13;5;Mara
+2026-10-31;Telefone;Pagamento;1;4;5;Iara
+2026-10-31;WhatsApp;Troca e devolução;1;15;4;Kátia
+2026-10-31;WhatsApp;Suporte técnico;1;18;2;Nina
+2026-10-31;Telefone;Pedido e entrega;1;8;5;Kátia
+2026-10-31;Chat do site;Suporte técnico;1;17;4;Luan
+2026-10-31;E-mail;Pedido e entrega;1;32;2;Nina
+2026-10-31;Telefone;Troca e devolução;1;5;5;Iara
+2026-10-31;Chat do site;Pagamento;1;11;2;Mara
+2026-10-31;WhatsApp;Pagamento;1;16;5;João
+2026-10-31;WhatsApp;Dúvida de produto;0;16;5;João
+2026-10-31;WhatsApp;Dúvida de produto;1;12;1;Iara
+2026-10-31;Telefone;Pedido e entrega;0;9;2;Nina
+2026-11-01;WhatsApp;Pedido e entrega;1;18;3;Nina
+2026-11-01;WhatsApp;Pedido e entrega;0;16;2;Nina
+2026-11-01;Chat do site;Suporte técnico;1;12;4;Nina
+2026-11-01;Telefone;Dúvida de produto;1;8;5;Nina
+2026-11-01;WhatsApp;Pedido e entrega;1;6;4;João
+2026-11-01;Telefone;Pagamento;1;9;2;Iara
+2026-11-01;WhatsApp;Pedido e entrega;1;10;2;Mara
+2026-11-01;Telefone;Pagamento;0;5;5;Luan
+2026-11-01;Telefone;Dúvida de produto;1;6;3;João
+2026-11-01;E-mail;Dúvida de produto;0;46;5;Nina
+2026-11-01;WhatsApp;Dúvida de produto;0;18;4;Mara
+2026-11-01;Telefone;Pagamento;1;7;5;Luan
+2026-11-01;Chat do site;Dúvida de produto;0;16;4;Kátia
+2026-11-01;WhatsApp;Dúvida de produto;1;16;5;Kátia
+2026-11-01;Chat do site;Pagamento;1;7;2;João
+2026-11-02;Telefone;Pedido e entrega;1;8;5;Mara
+2026-11-02;E-mail;Pagamento;1;55;5;João
+2026-11-02;Chat do site;Pedido e entrega;1;8;4;João
+2026-11-02;E-mail;Pagamento;0;48;2;Nina
+2026-11-02;WhatsApp;Dúvida de produto;1;13;5;Luan
+2026-11-02;WhatsApp;Pedido e entrega;1;8;1;João
+2026-11-02;WhatsApp;Dúvida de produto;0;16;5;João
+2026-11-02;WhatsApp;Troca e devolução;1;11;3;Kátia
+2026-11-02;WhatsApp;Pedido e entrega;1;12;5;João
+2026-11-02;Telefone;Suporte técnico;1;10;5;Iara
+2026-11-02;WhatsApp;Suporte técnico;1;17;5;Iara
+2026-11-02;WhatsApp;Troca e devolução;1;7;1;Iara
+2026-11-02;Telefone;Dúvida de produto;0;9;4;Kátia
+2026-11-02;WhatsApp;Pagamento;1;7;2;Luan
+2026-11-03;WhatsApp;Pedido e entrega;1;12;5;Kátia
+2026-11-03;WhatsApp;Pedido e entrega;1;10;5;Luan
+2026-11-03;WhatsApp;Dúvida de produto;0;15;4;Kátia
+2026-11-03;WhatsApp;Dúvida de produto;1;10;1;Mara
+2026-11-03;WhatsApp;Troca e devolução;1;8;2;Iara
+2026-11-03;E-mail;Dúvida de produto;1;50;4;Kátia
+2026-11-03;WhatsApp;Suporte técnico;1;17;2;João
+2026-11-03;Telefone;Pagamento;1;4;4;João
+2026-11-03;Chat do site;Dúvida de produto;1;15;4;Luan
+2026-11-03;Chat do site;Pedido e entrega;0;7;3;Kátia
+2026-11-03;E-mail;Dúvida de produto;1;54;2;Iara
+2026-11-03;Chat do site;Suporte técnico;1;9;5;Luan
+2026-11-03;Telefone;Dúvida de produto;1;8;1;Luan
+2026-11-03;Telefone;Pedido e entrega;0;10;5;Nina
+2026-11-03;Chat do site;Troca e devolução;1;7;4;Luan
+2026-11-04;WhatsApp;Pedido e entrega;1;8;1;Luan
+2026-11-04;WhatsApp;Suporte técnico;0;13;1;Luan
+2026-11-04;WhatsApp;Pedido e entrega;1;7;3;Mara
+2026-11-04;E-mail;Pagamento;1;57;4;Mara
+2026-11-04;WhatsApp;Troca e devolução;1;16;3;Nina
+2026-11-04;WhatsApp;Dúvida de produto;1;16;3;Nina
+2026-11-04;WhatsApp;Pedido e entrega;1;8;2;Nina
+2026-11-04;WhatsApp;Suporte técnico;1;13;5;Kátia
+2026-11-04;WhatsApp;Dúvida de produto;1;12;2;Nina
+2026-11-04;WhatsApp;Pagamento;1;14;3;Kátia
+2026-11-04;WhatsApp;Dúvida de produto;1;10;5;Kátia
+2026-11-04;WhatsApp;Suporte técnico;1;16;5;Mara
+2026-11-04;WhatsApp;Pagamento;1;11;1;Kátia
+2026-11-04;Telefone;Pagamento;1;10;2;Nina
+2026-11-04;Telefone;Pedido e entrega;1;9;2;Nina
+2026-11-05;E-mail;Suporte técnico;1;47;3;Iara
+2026-11-05;Chat do site;Pagamento;1;13;4;Kátia
+2026-11-05;WhatsApp;Dúvida de produto;1;13;3;Luan
+2026-11-05;Chat do site;Dúvida de produto;0;12;5;Nina
+2026-11-05;WhatsApp;Pedido e entrega;1;16;2;João
+2026-11-05;E-mail;Pedido e entrega;1;34;3;Nina
+2026-11-05;WhatsApp;Troca e devolução;0;13;4;Luan
+2026-11-05;Telefone;Dúvida de produto;1;10;5;Kátia
+2026-11-05;Telefone;Pedido e entrega;1;9;3;Nina
+2026-11-05;WhatsApp;Pedido e entrega;1;10;2;João
+2026-11-05;WhatsApp;Suporte técnico;1;18;2;Mara
+2026-11-05;Telefone;Pedido e entrega;1;6;4;Nina
+2026-11-05;E-mail;Dúvida de produto;1;57;5;Nina
+2026-11-05;WhatsApp;Pagamento;1;15;3;Iara
+2026-11-05;WhatsApp;Pagamento;1;10;4;Kátia
+2026-11-06;Chat do site;Dúvida de produto;0;12;5;João
+2026-11-06;Telefone;Dúvida de produto;1;4;1;Luan
+2026-11-06;WhatsApp;Troca e devolução;1;6;5;Nina
+2026-11-06;Telefone;Suporte técnico;1;8;5;Mara
+2026-11-06;WhatsApp;Pedido e entrega;1;10;3;João
+2026-11-06;Chat do site;Dúvida de produto;1;15;1;Iara
+2026-11-06;E-mail;Pedido e entrega;1;59;2;Luan
+2026-11-06;WhatsApp;Pedido e entrega;1;7;4;Nina
+2026-11-06;E-mail;Dúvida de produto;1;53;2;Mara
+2026-11-06;Telefone;Pedido e entrega;1;5;5;Luan
+2026-11-06;Telefone;Pedido e entrega;1;9;1;Mara
+2026-11-06;E-mail;Pagamento;1;24;3;Kátia
+2026-11-06;WhatsApp;Pedido e entrega;1;11;5;Luan
+2026-11-06;E-mail;Pagamento;1;56;5;Nina
+2026-11-07;Telefone;Dúvida de produto;1;6;2;Kátia
+2026-11-07;Chat do site;Troca e devolução;1;8;4;Nina
+2026-11-07;E-mail;Pagamento;1;45;4;Iara
+2026-11-07;WhatsApp;Pagamento;1;8;1;Iara
+2026-11-07;Chat do site;Pagamento;1;11;2;Mara
+2026-11-07;WhatsApp;Pagamento;1;11;5;Luan
+2026-11-07;Telefone;Dúvida de produto;0;4;1;Mara
+2026-11-07;Chat do site;Suporte técnico;1;6;5;Nina
+2026-11-07;WhatsApp;Pedido e entrega;1;16;3;Iara
+2026-11-07;Telefone;Suporte técnico;1;9;2;Nina
+2026-11-07;Chat do site;Pedido e entrega;1;11;1;Mara
+2026-11-07;Chat do site;Pagamento;0;18;4;Mara
+2026-11-07;WhatsApp;Dúvida de produto;1;12;3;Nina
+2026-11-07;Chat do site;Pagamento;1;13;1;Iara
+2026-11-07;WhatsApp;Pagamento;1;15;5;Iara
+2026-11-08;Chat do site;Suporte técnico;1;13;5;João
+2026-11-08;Telefone;Pedido e entrega;0;4;1;Kátia
+2026-11-08;E-mail;Suporte técnico;0;42;4;Iara
+2026-11-08;Chat do site;Dúvida de produto;1;13;4;Iara
+2026-11-08;Telefone;Suporte técnico;1;4;1;Iara
+2026-11-08;WhatsApp;Pedido e entrega;1;9;5;Iara
+2026-11-08;WhatsApp;Pagamento;0;8;2;Mara
+2026-11-08;Chat do site;Pagamento;1;18;2;João
+2026-11-08;WhatsApp;Dúvida de produto;1;8;5;Kátia
+2026-11-08;WhatsApp;Dúvida de produto;1;14;2;Kátia
+2026-11-08;WhatsApp;Troca e devolução;1;8;1;Nina
+2026-11-08;E-mail;Dúvida de produto;1;54;1;Kátia
+2026-11-08;Telefone;Pedido e entrega;1;6;3;Kátia
+2026-11-08;Telefone;Pedido e entrega;1;9;2;Nina
+2026-11-08;Chat do site;Pedido e entrega;1;6;4;Nina
+2026-11-09;WhatsApp;Suporte técnico;1;11;2;Iara
+2026-11-09;WhatsApp;Suporte técnico;0;13;4;Kátia
+2026-11-09;Telefone;Pedido e entrega;1;6;4;Kátia
+2026-11-09;Chat do site;Pagamento;1;12;4;Luan
+2026-11-09;Chat do site;Pagamento;0;7;3;Iara
+2026-11-09;WhatsApp;Dúvida de produto;1;10;1;Nina
+2026-11-09;Chat do site;Troca e devolução;1;9;1;Luan
+2026-11-09;WhatsApp;Dúvida de produto;1;11;1;Iara
+2026-11-09;Chat do site;Dúvida de produto;1;9;5;Nina
+2026-11-09;WhatsApp;Pedido e entrega;1;8;4;Iara
+2026-11-09;Telefone;Dúvida de produto;1;10;5;Luan
+2026-11-09;Chat do site;Pagamento;0;12;1;Iara
+2026-11-09;WhatsApp;Pagamento;1;10;2;Iara
+2026-11-09;WhatsApp;Dúvida de produto;1;9;5;Kátia
+2026-11-09;Telefone;Suporte técnico;1;10;3;Luan
+2026-11-10;Telefone;Dúvida de produto;1;6;1;Luan
+2026-11-10;WhatsApp;Suporte técnico;1;8;5;Mara
+2026-11-10;E-mail;Pagamento;1;55;1;Nina
+2026-11-10;WhatsApp;Pagamento;1;9;1;Nina
+2026-11-10;WhatsApp;Dúvida de produto;0;15;3;Iara
+2026-11-10;WhatsApp;Dúvida de produto;1;15;2;João
+2026-11-10;WhatsApp;Pagamento;1;10;5;Mara
+2026-11-10;Telefone;Pedido e entrega;1;9;4;Luan
+2026-11-10;WhatsApp;Suporte técnico;1;9;1;Kátia
+2026-11-10;WhatsApp;Suporte técnico;1;15;1;Kátia
+2026-11-10;Chat do site;Dúvida de produto;1;12;2;Kátia
+2026-11-10;WhatsApp;Pagamento;1;12;1;Iara
+2026-11-10;WhatsApp;Troca e devolução;1;16;1;Luan
+2026-11-10;Chat do site;Dúvida de produto;0;15;3;Mara
+2026-11-11;Telefone;Suporte técnico;1;9;1;Luan
+2026-11-11;WhatsApp;Pedido e entrega;1;9;1;Luan
+2026-11-11;WhatsApp;Pagamento;1;14;4;Iara
+2026-11-11;E-mail;Dúvida de produto;1;39;4;Iara
+2026-11-11;WhatsApp;Pedido e entrega;1;6;3;Luan
+2026-11-11;Chat do site;Pedido e entrega;1;18;4;Nina
+2026-11-11;Telefone;Troca e devolução;1;10;5;Iara
+2026-11-11;WhatsApp;Suporte técnico;0;10;2;Iara
+2026-11-11;WhatsApp;Troca e devolução;1;12;2;Nina
+2026-11-11;Chat do site;Pagamento;1;9;3;Iara
+2026-11-11;WhatsApp;Dúvida de produto;0;13;1;Iara
+2026-11-11;Telefone;Pagamento;0;10;2;Luan
+2026-11-11;Telefone;Pagamento;1;6;2;Kátia
+2026-11-11;Chat do site;Troca e devolução;0;16;5;João
+2026-11-11;E-mail;Suporte técnico;1;49;2;Iara
+2026-11-12;WhatsApp;Dúvida de produto;1;15;2;Kátia
+2026-11-12;Chat do site;Dúvida de produto;1;11;2;Mara
+2026-11-12;E-mail;Dúvida de produto;0;24;3;Mara
+2026-11-12;Chat do site;Suporte técnico;1;8;1;Kátia
+2026-11-12;Telefone;Suporte técnico;1;8;3;Iara
+2026-11-12;WhatsApp;Dúvida de produto;1;8;3;Nina
+2026-11-12;Telefone;Dúvida de produto;1;10;3;João
+2026-11-12;Telefone;Pagamento;1;8;5;João
+2026-11-12;Chat do site;Suporte técnico;1;11;5;João
+2026-11-12;Chat do site;Pedido e entrega;1;10;4;João
+2026-11-12;E-mail;Suporte técnico;1;46;5;Nina
+2026-11-12;WhatsApp;Dúvida de produto;1;16;1;João
+2026-11-12;WhatsApp;Pagamento;1;16;2;Kátia
+2026-11-12;WhatsApp;Dúvida de produto;1;11;3;João
+2026-11-12;Telefone;Dúvida de produto;1;4;4;João
+2026-11-13;Telefone;Pedido e entrega;0;7;2;Kátia
+2026-11-13;Telefone;Pagamento;1;7;3;João
+2026-11-13;E-mail;Dúvida de produto;1;51;3;Iara
+2026-11-13;E-mail;Suporte técnico;0;38;5;João
+2026-11-13;WhatsApp;Suporte técnico;1;13;3;Mara
+2026-11-13;E-mail;Pedido e entrega;1;56;4;Mara
+2026-11-13;WhatsApp;Pagamento;1;12;1;João
+2026-11-13;Telefone;Pagamento;1;4;4;Nina
+2026-11-13;Telefone;Pagamento;1;6;4;Iara
+2026-11-13;E-mail;Suporte técnico;1;32;5;Nina
+2026-11-13;Chat do site;Dúvida de produto;1;8;5;João
+2026-11-13;Chat do site;Suporte técnico;1;9;5;Nina
+2026-11-13;WhatsApp;Suporte técnico;1;12;3;Mara
+2026-11-13;WhatsApp;Troca e devolução;1;17;1;Nina
+2026-11-13;Telefone;Pedido e entrega;1;4;1;Nina
+2026-11-14;Telefone;Pedido e entrega;1;6;2;Mara
+2026-11-14;E-mail;Pagamento;1;44;2;Iara
+2026-11-14;E-mail;Pagamento;1;21;2;Mara
+2026-11-14;Telefone;Pagamento;0;7;5;Nina
+2026-11-14;WhatsApp;Troca e devolução;1;9;4;Nina
+2026-11-14;Telefone;Dúvida de produto;1;10;2;Iara
+2026-11-14;Telefone;Troca e devolução;1;5;3;Nina
+2026-11-14;WhatsApp;Pagamento;1;8;4;João
+2026-11-14;Chat do site;Pagamento;1;17;2;Kátia
+2026-11-14;E-mail;Suporte técnico;0;26;3;Nina
+2026-11-14;WhatsApp;Dúvida de produto;1;8;4;Iara
+2026-11-14;Chat do site;Suporte técnico;1;10;1;Luan
+2026-11-14;Telefone;Pedido e entrega;1;4;2;Mara
+2026-11-14;E-mail;Troca e devolução;1;28;5;Iara
+2026-11-15;WhatsApp;Troca e devolução;1;10;1;João
+2026-11-15;Telefone;Pagamento;1;10;5;Mara
+2026-11-15;Chat do site;Troca e devolução;1;10;4;Nina
+2026-11-15;E-mail;Dúvida de produto;0;41;5;Iara
+2026-11-15;WhatsApp;Dúvida de produto;1;13;5;Iara
+2026-11-15;Chat do site;Troca e devolução;1;13;5;João
+2026-11-15;WhatsApp;Suporte técnico;1;15;1;Mara
+2026-11-15;Chat do site;Dúvida de produto;0;14;3;João
+2026-11-15;Telefone;Pedido e entrega;1;7;5;Mara
+2026-11-15;Telefone;Suporte técnico;1;9;2;Mara
+2026-11-15;Telefone;Dúvida de produto;1;10;3;Luan
+2026-11-15;E-mail;Suporte técnico;1;49;5;Mara
+2026-11-15;WhatsApp;Pedido e entrega;1;8;4;Mara
+2026-11-15;Telefone;Dúvida de produto;1;4;4;Nina
+2026-11-15;WhatsApp;Troca e devolução;1;7;4;Iara
+2026-11-16;WhatsApp;Suporte técnico;1;10;2;Luan
+2026-11-16;Chat do site;Suporte técnico;1;12;5;Luan
+2026-11-16;Chat do site;Troca e devolução;1;9;5;Nina
+2026-11-16;WhatsApp;Dúvida de produto;1;12;1;Nina
+2026-11-16;Telefone;Dúvida de produto;1;9;2;João
+2026-11-16;Telefone;Dúvida de produto;1;7;5;Luan
+2026-11-16;Telefone;Pagamento;1;8;2;Iara
+2026-11-16;Chat do site;Troca e devolução;1;11;1;Kátia
+2026-11-16;WhatsApp;Pedido e entrega;1;7;3;João
+2026-11-16;E-mail;Pagamento;1;34;4;Luan
+2026-11-16;WhatsApp;Dúvida de produto;0;14;5;Mara
+2026-11-16;WhatsApp;Dúvida de produto;1;10;4;Nina
+2026-11-16;Telefone;Suporte técnico;1;7;5;Luan
+2026-11-16;E-mail;Pedido e entrega;1;26;3;Nina
+2026-11-16;E-mail;Pagamento;1;45;5;Iara
+2026-11-17;E-mail;Pedido e entrega;1;52;3;Iara
+2026-11-17;Telefone;Troca e devolução;1;10;1;João
+2026-11-17;WhatsApp;Pagamento;1;7;3;João
+2026-11-17;E-mail;Troca e devolução;0;27;5;Luan
+2026-11-17;Telefone;Pedido e entrega;0;9;3;Mara
+2026-11-17;WhatsApp;Suporte técnico;1;9;2;Luan
+2026-11-17;Chat do site;Suporte técnico;1;15;1;Iara
+2026-11-17;WhatsApp;Suporte técnico;1;8;1;João
+2026-11-17;Telefone;Suporte técnico;1;6;3;João
+2026-11-17;WhatsApp;Pagamento;1;10;4;Iara
+2026-11-17;Telefone;Troca e devolução;1;5;1;Iara
+2026-11-17;E-mail;Pagamento;0;53;1;Mara
+2026-11-17;E-mail;Pagamento;1;55;3;Kátia
+2026-11-17;WhatsApp;Pedido e entrega;1;10;4;Nina
+2026-11-17;WhatsApp;Troca e devolução;1;6;1;Mara
+2026-11-18;WhatsApp;Dúvida de produto;1;16;5;Mara
+2026-11-18;E-mail;Dúvida de produto;1;58;1;Mara
+2026-11-18;Chat do site;Pagamento;0;7;2;João
+2026-11-18;Telefone;Pedido e entrega;0;4;4;Kátia
+2026-11-18;WhatsApp;Dúvida de produto;1;14;1;João
+2026-11-18;Telefone;Troca e devolução;1;4;3;Mara
+2026-11-18;WhatsApp;Suporte técnico;1;13;4;Mara
+2026-11-18;E-mail;Dúvida de produto;1;25;2;Kátia
+2026-11-18;WhatsApp;Pedido e entrega;1;17;4;Kátia
+2026-11-18;Telefone;Troca e devolução;1;6;2;Nina
+2026-11-18;E-mail;Dúvida de produto;1;26;5;João
+2026-11-18;WhatsApp;Dúvida de produto;1;9;3;Iara
+2026-11-18;WhatsApp;Dúvida de produto;1;18;5;Luan
+2026-11-18;WhatsApp;Pagamento;0;14;3;João
+2026-11-19;Telefone;Suporte técnico;1;10;5;Kátia
+2026-11-19;WhatsApp;Suporte técnico;1;17;1;João
+2026-11-19;E-mail;Pagamento;1;21;5;Luan
+2026-11-19;WhatsApp;Suporte técnico;1;8;5;Mara
+2026-11-19;WhatsApp;Suporte técnico;1;8;4;Mara
+2026-11-19;Telefone;Troca e devolução;1;9;4;Kátia
+2026-11-19;Chat do site;Pagamento;1;8;2;Kátia
+2026-11-19;Chat do site;Pagamento;1;10;4;João
+2026-11-19;WhatsApp;Pedido e entrega;1;16;4;Kátia
+2026-11-19;Telefone;Dúvida de produto;0;10;4;Luan
+2026-11-19;WhatsApp;Suporte técnico;1;10;2;Luan
+2026-11-19;Chat do site;Dúvida de produto;1;7;3;Kátia
+2026-11-19;Telefone;Pagamento;1;8;2;João
+2026-11-19;WhatsApp;Pedido e entrega;1;12;5;Iara
+2026-11-19;E-mail;Dúvida de produto;1;59;4;Nina
+2026-11-20;Telefone;Pedido e entrega;1;9;4;Iara
+2026-11-20;Telefone;Dúvida de produto;1;10;1;Luan
+2026-11-20;WhatsApp;Suporte técnico;1;13;5;Mara
+2026-11-20;WhatsApp;Troca e devolução;1;11;3;Nina
+2026-11-20;E-mail;Pagamento;0;44;5;Kátia
+2026-11-20;Telefone;Dúvida de produto;0;6;5;Kátia
+2026-11-20;Telefone;Pagamento;1;7;5;João
+2026-11-20;WhatsApp;Dúvida de produto;1;10;3;João
+2026-11-20;Telefone;Troca e devolução;1;4;5;Luan
+2026-11-20;Chat do site;Dúvida de produto;1;9;2;Nina
+2026-11-20;Telefone;Suporte técnico;0;8;4;Nina
+2026-11-20;Chat do site;Pedido e entrega;1;11;2;Iara
+2026-11-20;Chat do site;Pedido e entrega;1;11;5;Luan
+2026-11-20;WhatsApp;Suporte técnico;0;7;1;Nina
+2026-11-20;Chat do site;Dúvida de produto;1;17;1;Kátia
+2026-11-21;Chat do site;Suporte técnico;1;16;4;Luan
+2026-11-21;Telefone;Pedido e entrega;1;6;1;Iara
+2026-11-21;WhatsApp;Pedido e entrega;1;8;3;Iara
+2026-11-21;WhatsApp;Troca e devolução;1;17;4;Luan
+2026-11-21;Telefone;Pedido e entrega;1;8;4;Iara
+2026-11-21;Chat do site;Troca e devolução;1;11;2;Iara
+2026-11-21;WhatsApp;Pedido e entrega;1;7;5;Nina
+2026-11-21;Telefone;Pedido e entrega;0;10;2;Iara
+2026-11-21;WhatsApp;Pagamento;1;14;3;João
+2026-11-21;WhatsApp;Dúvida de produto;1;10;5;Iara
+2026-11-21;Chat do site;Pagamento;1;11;2;Mara
+2026-11-21;WhatsApp;Pedido e entrega;1;11;5;Luan
+2026-11-21;WhatsApp;Suporte técnico;0;12;3;Iara
+2026-11-21;WhatsApp;Dúvida de produto;1;16;3;Mara
+2026-11-21;Chat do site;Troca e devolução;1;15;4;Nina
+2026-11-22;WhatsApp;Pedido e entrega;1;13;3;Kátia
+2026-11-22;WhatsApp;Pedido e entrega;0;13;5;Nina
+2026-11-22;Chat do site;Suporte técnico;0;9;2;Luan
+2026-11-22;WhatsApp;Dúvida de produto;1;14;5;João
+2026-11-22;E-mail;Pagamento;1;22;5;Kátia
+2026-11-22;Chat do site;Pedido e entrega;1;10;3;Kátia
+2026-11-22;E-mail;Pedido e entrega;0;46;5;Kátia
+2026-11-22;Telefone;Dúvida de produto;0;9;5;Iara
+2026-11-22;WhatsApp;Pedido e entrega;0;6;4;Luan
+2026-11-22;Telefone;Pedido e entrega;1;6;1;Iara
+2026-11-22;Telefone;Troca e devolução;1;9;4;Luan
+2026-11-22;E-mail;Pedido e entrega;1;55;1;Nina
+2026-11-22;WhatsApp;Dúvida de produto;1;9;5;Kátia
+2026-11-22;Chat do site;Troca e devolução;1;6;5;Luan
+2026-11-23;WhatsApp;Dúvida de produto;1;13;3;Iara
+2026-11-23;Telefone;Dúvida de produto;1;7;1;Nina
+2026-11-23;WhatsApp;Suporte técnico;1;14;2;João
+2026-11-23;WhatsApp;Suporte técnico;1;11;4;Iara
+2026-11-23;E-mail;Dúvida de produto;1;52;1;Iara
+2026-11-23;Chat do site;Suporte técnico;1;10;1;Nina
+2026-11-23;WhatsApp;Pagamento;1;15;1;Nina
+2026-11-23;WhatsApp;Pedido e entrega;0;8;1;Kátia
+2026-11-23;Telefone;Pagamento;1;4;1;Kátia
+2026-11-23;E-mail;Pedido e entrega;1;27;5;Kátia
+2026-11-23;WhatsApp;Troca e devolução;0;12;5;Mara
+2026-11-23;Telefone;Pedido e entrega;1;8;2;Mara
+2026-11-23;E-mail;Suporte técnico;1;42;5;Luan
+2026-11-23;WhatsApp;Troca e devolução;1;16;4;Nina
+2026-11-23;WhatsApp;Dúvida de produto;1;16;2;João
+2026-11-24;WhatsApp;Troca e devolução;1;16;5;Kátia
+2026-11-24;WhatsApp;Troca e devolução;1;11;2;Mara
+2026-11-24;Telefone;Troca e devolução;1;9;1;Mara
+2026-11-24;WhatsApp;Suporte técnico;1;15;1;Luan
+2026-11-24;Telefone;Pagamento;1;7;4;Nina
+2026-11-24;Telefone;Pedido e entrega;1;9;3;Luan
+2026-11-24;Telefone;Troca e devolução;1;9;5;Mara
+2026-11-24;Chat do site;Pedido e entrega;1;7;5;Iara
+2026-11-24;WhatsApp;Troca e devolução;1;7;1;Mara
+2026-11-24;Chat do site;Pedido e entrega;1;8;2;João
+2026-11-24;WhatsApp;Pagamento;0;14;4;Kátia
+2026-11-24;E-mail;Dúvida de produto;1;40;5;Mara
+2026-11-24;WhatsApp;Suporte técnico;1;16;3;Mara
+2026-11-24;Chat do site;Pedido e entrega;1;14;5;João
+2026-11-24;Telefone;Dúvida de produto;1;10;4;Iara
+2026-11-25;Chat do site;Suporte técnico;1;14;2;João
+2026-11-25;Telefone;Pedido e entrega;0;9;2;Luan
+2026-11-25;WhatsApp;Troca e devolução;1;12;5;Iara
+2026-11-25;Telefone;Pagamento;1;7;2;João
+2026-11-25;Chat do site;Pagamento;1;12;3;João
+2026-11-25;Chat do site;Pagamento;1;13;5;Luan
+2026-11-25;WhatsApp;Pedido e entrega;1;12;1;Luan
+2026-11-25;WhatsApp;Suporte técnico;1;14;5;Luan
+2026-11-25;E-mail;Suporte técnico;1;25;5;Kátia
+2026-11-25;E-mail;Dúvida de produto;1;57;5;Mara
+2026-11-25;Telefone;Pedido e entrega;0;6;4;Luan
+2026-11-25;WhatsApp;Pedido e entrega;1;9;2;Mara
+2026-11-25;Chat do site;Pagamento;1;17;3;João
+2026-11-25;Chat do site;Troca e devolução;1;17;5;Iara
+2026-11-25;WhatsApp;Pedido e entrega;1;15;3;Kátia
+2026-11-26;E-mail;Pagamento;0;47;1;João
+2026-11-26;Chat do site;Pagamento;1;11;1;Nina
+2026-11-26;Telefone;Pagamento;1;7;5;Luan
+2026-11-26;Telefone;Dúvida de produto;1;9;3;João
+2026-11-26;Telefone;Dúvida de produto;1;5;1;Nina
+2026-11-26;WhatsApp;Dúvida de produto;0;15;1;Nina
+2026-11-26;WhatsApp;Dúvida de produto;1;14;3;Mara
+2026-11-26;WhatsApp;Dúvida de produto;1;12;1;Mara
+2026-11-26;WhatsApp;Troca e devolução;1;11;3;Kátia
+2026-11-26;WhatsApp;Pedido e entrega;1;12;5;Kátia
+2026-11-26;Telefone;Pagamento;1;7;1;Mara
+2026-11-26;WhatsApp;Pagamento;1;10;5;João
+2026-11-26;Chat do site;Pedido e entrega;1;18;1;Mara
+2026-11-26;E-mail;Pedido e entrega;0;25;2;Iara
+2026-11-27;Telefone;Pedido e entrega;1;9;3;Mara
+2026-11-27;WhatsApp;Pedido e entrega;1;16;5;Luan
+2026-11-27;E-mail;Pedido e entrega;1;39;2;Kátia
+2026-11-27;WhatsApp;Troca e devolução;1;9;1;Kátia
+2026-11-27;WhatsApp;Pedido e entrega;1;13;1;João
+2026-11-27;Chat do site;Pedido e entrega;0;14;3;Nina
+2026-11-27;Chat do site;Dúvida de produto;1;16;2;João
+2026-11-27;WhatsApp;Pagamento;1;17;3;Mara
+2026-11-27;WhatsApp;Dúvida de produto;1;14;5;Iara
+2026-11-27;WhatsApp;Pedido e entrega;0;6;3;João
+2026-11-27;Telefone;Pedido e entrega;1;8;5;Kátia
+2026-11-27;WhatsApp;Dúvida de produto;1;8;3;Kátia
+2026-11-27;Telefone;Pagamento;1;9;1;Kátia
+2026-11-27;WhatsApp;Suporte técnico;1;12;1;Mara
+2026-11-27;Telefone;Dúvida de produto;1;4;3;Mara
+2026-11-28;WhatsApp;Dúvida de produto;1;12;5;Mara
+2026-11-28;WhatsApp;Pedido e entrega;1;13;5;Kátia
+2026-11-28;WhatsApp;Dúvida de produto;1;9;2;Mara
+2026-11-28;E-mail;Dúvida de produto;0;35;3;Iara
+2026-11-28;Chat do site;Dúvida de produto;1;13;5;João
+2026-11-28;Telefone;Pagamento;1;6;5;Iara
+2026-11-28;E-mail;Dúvida de produto;1;26;5;João
+2026-11-28;E-mail;Dúvida de produto;0;23;4;Mara
+2026-11-28;E-mail;Suporte técnico;1;29;5;Iara
+2026-11-28;WhatsApp;Pedido e entrega;1;7;4;João
+2026-11-28;WhatsApp;Troca e devolução;1;17;3;Iara
+2026-11-28;WhatsApp;Troca e devolução;1;10;1;Iara
+2026-11-28;Telefone;Pedido e entrega;1;6;5;Iara
+2026-11-28;E-mail;Pagamento;1;42;2;João
+2026-11-28;E-mail;Pedido e entrega;1;59;4;Kátia
+2026-11-29;Telefone;Pagamento;1;10;3;Luan
+2026-11-29;Chat do site;Dúvida de produto;1;18;4;Luan
+2026-11-29;Telefone;Pedido e entrega;1;8;2;Kátia
+2026-11-29;WhatsApp;Dúvida de produto;1;7;5;João
+2026-11-29;Telefone;Pedido e entrega;1;7;4;João
+2026-11-29;Chat do site;Pagamento;1;15;4;Luan
+2026-11-29;WhatsApp;Pagamento;1;17;3;Luan
+2026-11-29;E-mail;Dúvida de produto;1;38;5;João
+2026-11-29;Telefone;Suporte técnico;1;4;2;Iara
+2026-11-29;WhatsApp;Suporte técnico;1;18;3;Kátia
+2026-11-29;WhatsApp;Dúvida de produto;0;7;2;Mara
+2026-11-29;WhatsApp;Pedido e entrega;1;8;2;Kátia
+2026-11-29;Chat do site;Suporte técnico;1;16;5;João
+2026-11-29;WhatsApp;Dúvida de produto;1;7;3;Kátia
+2026-11-29;WhatsApp;Pedido e entrega;1;8;5;Nina
+2026-11-30;WhatsApp;Pagamento;1;17;4;Luan
+2026-11-30;Telefone;Troca e devolução;1;8;2;Nina
+2026-11-30;Telefone;Troca e devolução;0;6;1;Iara
+2026-11-30;Telefone;Pagamento;1;7;2;Iara
+2026-11-30;Telefone;Pedido e entrega;1;4;2;Kátia
+2026-11-30;WhatsApp;Pagamento;1;17;4;Luan
+2026-11-30;Telefone;Pedido e entrega;1;10;5;Nina
+2026-11-30;WhatsApp;Pagamento;1;12;5;Mara
+2026-11-30;Chat do site;Troca e devolução;1;11;1;Kátia
+2026-11-30;WhatsApp;Pagamento;1;16;2;Kátia
+2026-11-30;WhatsApp;Pedido e entrega;0;9;4;Luan
+2026-11-30;Telefone;Pedido e entrega;1;6;1;Luan
+2026-11-30;WhatsApp;Suporte técnico;1;15;5;Kátia
+2026-11-30;Telefone;Pedido e entrega;0;9;2;João

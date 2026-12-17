@@ -1,0 +1,2601 @@
+data;vendedor;regiao;produto;canal;valor;custo;cliente_novo
+2026-08-01;Bruno Leal;Leste;Serviço de Instalação;Telefone;290;185;1
+2026-08-01;Gabi Torres;Sul;Linha Pro;Online;1130;528;0
+2026-08-01;Elisa Rocha;Leste;Linha Plus;Online;434;213;0
+2026-08-01;Bruno Leal;Centro;Linha Pro;Loja;969;586;0
+2026-08-01;Ana Prado;Sul;Linha Plus;Loja;392;183;0
+2026-08-01;Ana Prado;Norte;Serviço de Instalação;Telefone;300;184;0
+2026-08-01;Hugo Pires;Centro;Linha Pro;Representante;932;430;0
+2026-08-01;Elisa Rocha;Leste;Linha Pro;Representante;948;579;0
+2026-08-01;Bruno Leal;Centro;Linha Essencial;Online;222;135;0
+2026-08-01;Diego Faria;Oeste;Linha Plus;Online;470;216;1
+2026-08-01;Fábio Nunes;Leste;Serviço de Instalação;Loja;338;179;0
+2026-08-01;Carla Dias;Norte;Linha Essencial;Loja;172;90;1
+2026-08-01;Diego Faria;Centro;Serviço de Instalação;Loja;231;129;0
+2026-08-01;Carla Dias;Centro;Serviço de Instalação;Telefone;270;155;0
+2026-08-01;Bruno Leal;Centro;Assinatura Anual;Representante;1531;716;1
+2026-08-01;Ana Prado;Centro;Linha Pro;Online;1138;648;0
+2026-08-01;Fábio Nunes;Norte;Serviço de Instalação;Telefone;292;134;0
+2026-08-01;Fábio Nunes;Leste;Linha Essencial;Loja;226;115;1
+2026-08-01;Bruno Leal;Oeste;Linha Essencial;Representante;224;119;0
+2026-08-01;Gabi Torres;Leste;Linha Plus;Loja;526;246;1
+2026-08-01;Carla Dias;Sul;Serviço de Instalação;Representante;259;154;0
+2026-08-01;Ana Prado;Leste;Linha Pro;Loja;1101;687;0
+2026-08-02;Ana Prado;Centro;Assinatura Anual;Telefone;1416;643;0
+2026-08-02;Bruno Leal;Oeste;Linha Essencial;Loja;215;112;0
+2026-08-02;Fábio Nunes;Centro;Linha Pro;Representante;844;426;1
+2026-08-02;Ana Prado;Sul;Linha Essencial;Loja;152;71;1
+2026-08-02;Fábio Nunes;Centro;Linha Plus;Online;450;203;0
+2026-08-02;Gabi Torres;Leste;Serviço de Instalação;Telefone;262;152;1
+2026-08-02;Diego Faria;Centro;Assinatura Anual;Loja;1299;791;0
+2026-08-02;Carla Dias;Oeste;Serviço de Instalação;Telefone;270;164;0
+2026-08-02;Elisa Rocha;Leste;Serviço de Instalação;Loja;232;118;0
+2026-08-02;Gabi Torres;Oeste;Assinatura Anual;Representante;1536;875;0
+2026-08-02;Hugo Pires;Centro;Linha Plus;Representante;482;277;0
+2026-08-02;Gabi Torres;Leste;Linha Essencial;Online;149;81;0
+2026-08-02;Hugo Pires;Norte;Assinatura Anual;Loja;1142;737;1
+2026-08-02;Carla Dias;Leste;Linha Plus;Online;415;257;0
+2026-08-02;Hugo Pires;Sul;Serviço de Instalação;Online;213;97;0
+2026-08-02;Ana Prado;Centro;Serviço de Instalação;Online;226;107;0
+2026-08-02;Carla Dias;Norte;Assinatura Anual;Online;1562;857;0
+2026-08-02;Gabi Torres;Leste;Linha Essencial;Online;188;120;0
+2026-08-02;Carla Dias;Sul;Linha Essencial;Online;214;130;0
+2026-08-02;Ana Prado;Leste;Linha Essencial;Loja;174;93;1
+2026-08-02;Carla Dias;Norte;Linha Essencial;Loja;188;94;1
+2026-08-03;Hugo Pires;Sul;Linha Plus;Representante;509;293;0
+2026-08-03;Ana Prado;Centro;Linha Plus;Loja;537;266;1
+2026-08-03;Diego Faria;Norte;Linha Plus;Online;354;179;1
+2026-08-03;Bruno Leal;Sul;Linha Essencial;Online;191;117;0
+2026-08-03;Ana Prado;Leste;Assinatura Anual;Online;1386;801;0
+2026-08-03;Gabi Torres;Sul;Linha Essencial;Representante;170;96;0
+2026-08-03;Carla Dias;Sul;Linha Plus;Loja;344;185;0
+2026-08-03;Fábio Nunes;Sul;Assinatura Anual;Loja;1523;745;0
+2026-08-03;Bruno Leal;Centro;Assinatura Anual;Loja;1004;492;0
+2026-08-03;Bruno Leal;Oeste;Linha Pro;Loja;1004;552;1
+2026-08-03;Bruno Leal;Leste;Linha Pro;Loja;1157;732;1
+2026-08-03;Gabi Torres;Sul;Linha Plus;Telefone;413;247;0
+2026-08-03;Gabi Torres;Norte;Linha Essencial;Loja;145;79;0
+2026-08-03;Diego Faria;Sul;Linha Essencial;Loja;183;118;1
+2026-08-03;Gabi Torres;Norte;Assinatura Anual;Telefone;1085;599;1
+2026-08-03;Fábio Nunes;Leste;Serviço de Instalação;Telefone;319;167;1
+2026-08-03;Hugo Pires;Centro;Linha Pro;Loja;758;491;0
+2026-08-03;Fábio Nunes;Oeste;Linha Essencial;Loja;163;84;0
+2026-08-03;Hugo Pires;Sul;Serviço de Instalação;Representante;214;101;0
+2026-08-03;Fábio Nunes;Leste;Serviço de Instalação;Loja;313;193;1
+2026-08-03;Carla Dias;Norte;Linha Plus;Loja;467;224;1
+2026-08-04;Bruno Leal;Norte;Linha Essencial;Online;164;106;0
+2026-08-04;Carla Dias;Leste;Linha Plus;Loja;339;176;0
+2026-08-04;Hugo Pires;Leste;Linha Plus;Telefone;375;202;1
+2026-08-04;Carla Dias;Sul;Linha Pro;Representante;891;548;0
+2026-08-04;Diego Faria;Sul;Serviço de Instalação;Telefone;224;120;0
+2026-08-04;Gabi Torres;Sul;Linha Essencial;Loja;148;87;0
+2026-08-04;Carla Dias;Sul;Linha Pro;Online;791;394;1
+2026-08-04;Fábio Nunes;Leste;Assinatura Anual;Telefone;1145;587;0
+2026-08-04;Gabi Torres;Sul;Serviço de Instalação;Telefone;213;118;0
+2026-08-04;Fábio Nunes;Centro;Serviço de Instalação;Loja;311;187;1
+2026-08-04;Bruno Leal;Oeste;Linha Pro;Loja;1152;723;1
+2026-08-04;Elisa Rocha;Leste;Linha Plus;Loja;519;267;0
+2026-08-04;Bruno Leal;Oeste;Linha Plus;Loja;463;257;0
+2026-08-04;Gabi Torres;Sul;Assinatura Anual;Representante;1517;770;1
+2026-08-04;Carla Dias;Leste;Linha Plus;Representante;369;185;0
+2026-08-04;Elisa Rocha;Leste;Serviço de Instalação;Loja;291;142;0
+2026-08-04;Fábio Nunes;Oeste;Linha Pro;Loja;1055;483;0
+2026-08-04;Bruno Leal;Oeste;Linha Essencial;Representante;218;137;0
+2026-08-04;Diego Faria;Centro;Serviço de Instalação;Loja;289;144;0
+2026-08-04;Bruno Leal;Leste;Serviço de Instalação;Loja;315;153;0
+2026-08-04;Ana Prado;Oeste;Linha Pro;Loja;1061;676;0
+2026-08-04;Carla Dias;Sul;Linha Pro;Telefone;825;520;0
+2026-08-05;Hugo Pires;Oeste;Linha Pro;Online;997;583;1
+2026-08-05;Diego Faria;Sul;Linha Plus;Online;465;218;1
+2026-08-05;Bruno Leal;Oeste;Linha Essencial;Online;151;85;1
+2026-08-05;Fábio Nunes;Leste;Linha Pro;Representante;761;442;0
+2026-08-05;Ana Prado;Norte;Serviço de Instalação;Telefone;265;152;1
+2026-08-05;Gabi Torres;Oeste;Linha Plus;Telefone;389;185;0
+2026-08-05;Carla Dias;Norte;Linha Essencial;Loja;185;88;1
+2026-08-05;Carla Dias;Sul;Linha Essencial;Telefone;170;94;0
+2026-08-05;Carla Dias;Leste;Linha Plus;Representante;477;217;0
+2026-08-05;Carla Dias;Sul;Linha Essencial;Representante;193;95;1
+2026-08-05;Ana Prado;Norte;Linha Pro;Online;844;506;1
+2026-08-05;Gabi Torres;Oeste;Serviço de Instalação;Loja;318;167;0
+2026-08-05;Carla Dias;Leste;Linha Pro;Loja;920;475;1
+2026-08-05;Gabi Torres;Sul;Linha Plus;Loja;478;306;1
+2026-08-05;Bruno Leal;Sul;Assinatura Anual;Loja;1266;606;0
+2026-08-05;Bruno Leal;Leste;Linha Plus;Loja;376;183;1
+2026-08-05;Elisa Rocha;Centro;Assinatura Anual;Telefone;970;438;0
+2026-08-05;Bruno Leal;Norte;Linha Essencial;Representante;152;72;0
+2026-08-05;Gabi Torres;Leste;Linha Essencial;Representante;164;96;0
+2026-08-05;Diego Faria;Norte;Linha Plus;Online;450;234;0
+2026-08-05;Gabi Torres;Oeste;Linha Plus;Online;511;288;0
+2026-08-06;Elisa Rocha;Sul;Serviço de Instalação;Loja;248;159;0
+2026-08-06;Gabi Torres;Sul;Linha Essencial;Online;230;146;0
+2026-08-06;Ana Prado;Norte;Linha Pro;Online;961;482;0
+2026-08-06;Hugo Pires;Norte;Linha Essencial;Online;189;117;1
+2026-08-06;Hugo Pires;Sul;Linha Pro;Representante;759;449;1
+2026-08-06;Hugo Pires;Oeste;Linha Essencial;Loja;173;91;1
+2026-08-06;Ana Prado;Oeste;Linha Plus;Online;463;211;1
+2026-08-06;Fábio Nunes;Centro;Assinatura Anual;Telefone;1208;773;0
+2026-08-06;Bruno Leal;Sul;Linha Essencial;Representante;215;101;0
+2026-08-06;Carla Dias;Centro;Linha Essencial;Telefone;186;121;0
+2026-08-06;Bruno Leal;Leste;Linha Essencial;Loja;173;90;0
+2026-08-06;Ana Prado;Sul;Serviço de Instalação;Representante;313;156;0
+2026-08-06;Elisa Rocha;Sul;Linha Essencial;Loja;171;106;0
+2026-08-06;Elisa Rocha;Norte;Linha Plus;Loja;510;256;0
+2026-08-06;Hugo Pires;Norte;Linha Plus;Telefone;464;240;0
+2026-08-06;Bruno Leal;Centro;Linha Plus;Online;536;322;0
+2026-08-06;Gabi Torres;Oeste;Linha Essencial;Loja;188;90;0
+2026-08-06;Fábio Nunes;Centro;Linha Essencial;Loja;146;85;0
+2026-08-06;Diego Faria;Sul;Linha Essencial;Telefone;221;137;1
+2026-08-06;Hugo Pires;Centro;Linha Plus;Telefone;458;250;0
+2026-08-06;Bruno Leal;Sul;Linha Plus;Loja;378;195;1
+2026-08-07;Carla Dias;Centro;Linha Plus;Loja;370;236;1
+2026-08-07;Elisa Rocha;Norte;Linha Pro;Telefone;753;403;0
+2026-08-07;Diego Faria;Norte;Serviço de Instalação;Representante;219;109;1
+2026-08-07;Bruno Leal;Leste;Assinatura Anual;Loja;1490;962;0
+2026-08-07;Diego Faria;Centro;Linha Essencial;Representante;198;119;0
+2026-08-07;Diego Faria;Leste;Linha Essencial;Loja;224;136;0
+2026-08-07;Elisa Rocha;Sul;Linha Pro;Loja;739;428;0
+2026-08-07;Fábio Nunes;Leste;Linha Essencial;Online;197;128;0
+2026-08-07;Hugo Pires;Sul;Linha Essencial;Online;209;125;1
+2026-08-07;Hugo Pires;Sul;Linha Essencial;Representante;168;90;0
+2026-08-07;Hugo Pires;Norte;Linha Essencial;Representante;224;138;0
+2026-08-07;Bruno Leal;Sul;Serviço de Instalação;Online;296;175;0
+2026-08-07;Hugo Pires;Sul;Linha Essencial;Loja;227;121;0
+2026-08-07;Hugo Pires;Oeste;Linha Plus;Online;404;209;0
+2026-08-07;Ana Prado;Sul;Linha Plus;Online;539;248;0
+2026-08-07;Diego Faria;Norte;Linha Plus;Loja;449;266;0
+2026-08-07;Gabi Torres;Norte;Serviço de Instalação;Loja;210;124;0
+2026-08-07;Bruno Leal;Centro;Serviço de Instalação;Online;294;150;0
+2026-08-07;Carla Dias;Leste;Linha Plus;Loja;519;265;1
+2026-08-07;Fábio Nunes;Sul;Linha Pro;Loja;874;463;0
+2026-08-07;Gabi Torres;Oeste;Linha Plus;Representante;545;246;1
+2026-08-07;Bruno Leal;Leste;Assinatura Anual;Online;1477;808;1
+2026-08-08;Carla Dias;Leste;Assinatura Anual;Loja;1454;672;0
+2026-08-08;Fábio Nunes;Centro;Assinatura Anual;Loja;1132;696;1
+2026-08-08;Carla Dias;Sul;Linha Pro;Online;1100;612;0
+2026-08-08;Gabi Torres;Centro;Linha Pro;Online;839;415;0
+2026-08-08;Elisa Rocha;Centro;Assinatura Anual;Loja;1051;487;0
+2026-08-08;Ana Prado;Sul;Linha Essencial;Loja;229;138;0
+2026-08-08;Bruno Leal;Norte;Linha Essencial;Loja;228;123;0
+2026-08-08;Hugo Pires;Sul;Linha Plus;Online;410;239;0
+2026-08-08;Fábio Nunes;Sul;Linha Pro;Online;771;405;0
+2026-08-08;Bruno Leal;Sul;Linha Essencial;Online;206;95;0
+2026-08-08;Hugo Pires;Oeste;Linha Plus;Telefone;387;226;1
+2026-08-08;Ana Prado;Centro;Linha Essencial;Online;189;93;0
+2026-08-08;Gabi Torres;Leste;Linha Plus;Representante;487;304;0
+2026-08-08;Elisa Rocha;Sul;Linha Pro;Loja;1095;687;1
+2026-08-08;Carla Dias;Sul;Linha Plus;Online;413;254;1
+2026-08-08;Bruno Leal;Norte;Serviço de Instalação;Loja;296;154;0
+2026-08-08;Bruno Leal;Sul;Linha Essencial;Online;182;97;1
+2026-08-08;Fábio Nunes;Centro;Serviço de Instalação;Representante;255;155;1
+2026-08-08;Ana Prado;Leste;Linha Essencial;Representante;216;137;0
+2026-08-08;Hugo Pires;Leste;Linha Plus;Loja;410;218;0
+2026-08-08;Elisa Rocha;Norte;Linha Essencial;Representante;224;143;0
+2026-08-09;Diego Faria;Sul;Linha Pro;Online;730;336;0
+2026-08-09;Gabi Torres;Oeste;Serviço de Instalação;Loja;226;128;0
+2026-08-09;Bruno Leal;Norte;Linha Plus;Representante;405;190;0
+2026-08-09;Elisa Rocha;Sul;Serviço de Instalação;Online;301;147;1
+2026-08-09;Elisa Rocha;Sul;Linha Pro;Online;795;415;0
+2026-08-09;Carla Dias;Leste;Linha Plus;Online;386;183;1
+2026-08-09;Elisa Rocha;Centro;Linha Essencial;Telefone;188;92;0
+2026-08-09;Hugo Pires;Sul;Linha Pro;Online;807;407;0
+2026-08-09;Hugo Pires;Oeste;Linha Pro;Loja;1129;514;0
+2026-08-09;Bruno Leal;Sul;Linha Essencial;Representante;178;101;0
+2026-08-09;Elisa Rocha;Oeste;Linha Essencial;Online;147;82;0
+2026-08-09;Carla Dias;Leste;Linha Essencial;Telefone;175;109;1
+2026-08-09;Ana Prado;Centro;Linha Pro;Representante;1005;558;0
+2026-08-09;Gabi Torres;Oeste;Linha Essencial;Loja;215;129;0
+2026-08-09;Bruno Leal;Oeste;Serviço de Instalação;Representante;325;154;0
+2026-08-09;Diego Faria;Centro;Linha Plus;Representante;470;230;0
+2026-08-09;Ana Prado;Leste;Serviço de Instalação;Loja;225;113;0
+2026-08-09;Bruno Leal;Norte;Linha Pro;Loja;725;432;1
+2026-08-09;Fábio Nunes;Leste;Linha Essencial;Representante;216;122;0
+2026-08-09;Diego Faria;Norte;Linha Essencial;Loja;233;149;0
+2026-08-09;Gabi Torres;Centro;Linha Essencial;Telefone;186;96;0
+2026-08-10;Ana Prado;Sul;Linha Plus;Telefone;386;182;0
+2026-08-10;Elisa Rocha;Sul;Linha Plus;Online;526;296;0
+2026-08-10;Gabi Torres;Norte;Linha Essencial;Loja;234;118;0
+2026-08-10;Ana Prado;Centro;Linha Plus;Online;349;186;0
+2026-08-10;Fábio Nunes;Sul;Linha Essencial;Loja;173;97;0
+2026-08-10;Hugo Pires;Leste;Assinatura Anual;Representante;1125;512;0
+2026-08-10;Bruno Leal;Oeste;Linha Plus;Online;379;173;1
+2026-08-10;Bruno Leal;Norte;Linha Plus;Online;469;291;0
+2026-08-10;Ana Prado;Sul;Linha Essencial;Loja;200;106;1
+2026-08-10;Hugo Pires;Oeste;Linha Essencial;Online;230;110;1
+2026-08-10;Carla Dias;Centro;Linha Plus;Representante;482;223;1
+2026-08-10;Gabi Torres;Centro;Linha Plus;Representante;422;240;1
+2026-08-10;Hugo Pires;Centro;Linha Plus;Loja;448;228;0
+2026-08-10;Ana Prado;Norte;Linha Essencial;Online;174;90;0
+2026-08-10;Fábio Nunes;Oeste;Linha Essencial;Telefone;160;85;0
+2026-08-10;Gabi Torres;Oeste;Linha Plus;Online;376;220;1
+2026-08-10;Carla Dias;Norte;Linha Essencial;Representante;222;139;0
+2026-08-10;Fábio Nunes;Norte;Linha Plus;Representante;493;269;0
+2026-08-10;Gabi Torres;Sul;Linha Essencial;Representante;219;126;0
+2026-08-10;Fábio Nunes;Sul;Linha Essencial;Telefone;171;92;1
+2026-08-10;Diego Faria;Sul;Linha Essencial;Online;203;119;0
+2026-08-10;Ana Prado;Leste;Linha Essencial;Online;222;122;1
+2026-08-11;Diego Faria;Norte;Linha Essencial;Online;153;87;1
+2026-08-11;Fábio Nunes;Centro;Serviço de Instalação;Online;278;154;0
+2026-08-11;Elisa Rocha;Centro;Linha Essencial;Telefone;224;103;0
+2026-08-11;Gabi Torres;Oeste;Linha Essencial;Loja;151;88;0
+2026-08-11;Bruno Leal;Oeste;Linha Essencial;Loja;233;122;1
+2026-08-11;Bruno Leal;Oeste;Linha Plus;Online;463;254;1
+2026-08-11;Fábio Nunes;Sul;Linha Plus;Online;423;253;0
+2026-08-11;Carla Dias;Oeste;Linha Pro;Loja;745;439;0
+2026-08-11;Bruno Leal;Sul;Linha Plus;Loja;353;202;1
+2026-08-11;Fábio Nunes;Sul;Linha Essencial;Representante;201;99;0
+2026-08-11;Diego Faria;Norte;Linha Plus;Telefone;519;247;1
+2026-08-11;Fábio Nunes;Norte;Serviço de Instalação;Telefone;243;129;0
+2026-08-11;Elisa Rocha;Centro;Linha Plus;Telefone;359;207;1
+2026-08-11;Diego Faria;Sul;Linha Essencial;Representante;159;91;1
+2026-08-11;Elisa Rocha;Centro;Serviço de Instalação;Representante;327;149;0
+2026-08-11;Carla Dias;Leste;Serviço de Instalação;Loja;314;196;0
+2026-08-11;Carla Dias;Leste;Linha Essencial;Loja;153;69;0
+2026-08-11;Gabi Torres;Norte;Assinatura Anual;Representante;1189;706;0
+2026-08-11;Hugo Pires;Norte;Serviço de Instalação;Online;275;132;0
+2026-08-11;Fábio Nunes;Centro;Assinatura Anual;Representante;1335;744;0
+2026-08-11;Fábio Nunes;Centro;Linha Pro;Loja;866;456;0
+2026-08-12;Bruno Leal;Leste;Assinatura Anual;Online;994;634;1
+2026-08-12;Elisa Rocha;Norte;Linha Essencial;Representante;223;130;1
+2026-08-12;Diego Faria;Norte;Linha Pro;Telefone;1072;617;1
+2026-08-12;Diego Faria;Norte;Linha Plus;Online;497;234;0
+2026-08-12;Hugo Pires;Oeste;Serviço de Instalação;Online;262;124;1
+2026-08-12;Hugo Pires;Sul;Assinatura Anual;Online;1321;770;1
+2026-08-12;Gabi Torres;Leste;Serviço de Instalação;Loja;316;156;1
+2026-08-12;Fábio Nunes;Norte;Linha Pro;Online;739;388;1
+2026-08-12;Carla Dias;Sul;Serviço de Instalação;Online;296;171;1
+2026-08-12;Fábio Nunes;Leste;Linha Essencial;Representante;202;93;0
+2026-08-12;Elisa Rocha;Centro;Serviço de Instalação;Loja;258;136;0
+2026-08-12;Ana Prado;Norte;Linha Plus;Representante;399;210;1
+2026-08-12;Hugo Pires;Norte;Assinatura Anual;Loja;1529;954;1
+2026-08-12;Elisa Rocha;Norte;Serviço de Instalação;Loja;278;139;0
+2026-08-12;Bruno Leal;Oeste;Linha Essencial;Representante;211;125;0
+2026-08-12;Diego Faria;Centro;Linha Pro;Loja;890;526;0
+2026-08-12;Elisa Rocha;Sul;Linha Essencial;Online;181;112;1
+2026-08-12;Gabi Torres;Norte;Linha Pro;Loja;952;457;1
+2026-08-12;Diego Faria;Centro;Linha Plus;Representante;469;261;0
+2026-08-12;Fábio Nunes;Centro;Linha Pro;Online;793;388;1
+2026-08-12;Hugo Pires;Sul;Linha Plus;Online;409;249;0
+2026-08-13;Hugo Pires;Centro;Linha Plus;Representante;545;340;1
+2026-08-13;Gabi Torres;Norte;Linha Essencial;Online;178;99;0
+2026-08-13;Bruno Leal;Leste;Linha Essencial;Online;201;128;0
+2026-08-13;Fábio Nunes;Norte;Linha Plus;Representante;549;352;0
+2026-08-13;Bruno Leal;Sul;Linha Plus;Online;474;215;1
+2026-08-13;Carla Dias;Centro;Linha Essencial;Online;236;115;1
+2026-08-13;Carla Dias;Leste;Linha Pro;Loja;1033;564;0
+2026-08-13;Carla Dias;Leste;Linha Essencial;Telefone;201;127;0
+2026-08-13;Carla Dias;Sul;Assinatura Anual;Representante;1529;841;0
+2026-08-13;Hugo Pires;Centro;Linha Plus;Loja;506;256;0
+2026-08-13;Elisa Rocha;Centro;Linha Plus;Online;435;274;0
+2026-08-13;Ana Prado;Sul;Linha Essencial;Loja;155;73;0
+2026-08-13;Diego Faria;Centro;Linha Plus;Representante;403;250;0
+2026-08-13;Diego Faria;Leste;Linha Essencial;Online;204;115;0
+2026-08-13;Hugo Pires;Norte;Linha Plus;Online;351;168;0
+2026-08-13;Diego Faria;Sul;Assinatura Anual;Loja;1127;555;0
+2026-08-13;Carla Dias;Norte;Linha Pro;Online;841;449;1
+2026-08-13;Bruno Leal;Oeste;Assinatura Anual;Online;1242;686;0
+2026-08-13;Ana Prado;Centro;Linha Plus;Loja;397;179;0
+2026-08-13;Bruno Leal;Sul;Linha Essencial;Loja;207;109;1
+2026-08-13;Bruno Leal;Sul;Linha Essencial;Telefone;238;110;1
+2026-08-13;Diego Faria;Leste;Linha Pro;Loja;1117;637;0
+2026-08-14;Bruno Leal;Sul;Linha Plus;Online;543;263;1
+2026-08-14;Diego Faria;Oeste;Linha Plus;Representante;545;326;0
+2026-08-14;Diego Faria;Leste;Linha Essencial;Representante;169;81;0
+2026-08-14;Gabi Torres;Norte;Serviço de Instalação;Online;291;145;0
+2026-08-14;Elisa Rocha;Norte;Serviço de Instalação;Online;268;141;0
+2026-08-14;Fábio Nunes;Leste;Linha Plus;Loja;495;280;1
+2026-08-14;Diego Faria;Sul;Linha Essencial;Loja;226;124;0
+2026-08-14;Gabi Torres;Sul;Linha Plus;Online;379;242;1
+2026-08-14;Diego Faria;Sul;Assinatura Anual;Representante;1045;529;0
+2026-08-14;Carla Dias;Leste;Linha Plus;Telefone;365;169;0
+2026-08-14;Elisa Rocha;Sul;Assinatura Anual;Telefone;1411;807;0
+2026-08-14;Bruno Leal;Sul;Linha Essencial;Representante;175;85;0
+2026-08-14;Hugo Pires;Leste;Linha Plus;Online;398;230;1
+2026-08-14;Fábio Nunes;Centro;Serviço de Instalação;Telefone;272;137;0
+2026-08-14;Carla Dias;Leste;Serviço de Instalação;Loja;332;208;0
+2026-08-14;Fábio Nunes;Leste;Linha Plus;Online;404;245;1
+2026-08-14;Hugo Pires;Leste;Linha Plus;Online;460;239;0
+2026-08-14;Carla Dias;Leste;Linha Plus;Online;470;267;0
+2026-08-14;Ana Prado;Norte;Linha Plus;Representante;539;280;0
+2026-08-14;Ana Prado;Leste;Linha Essencial;Representante;227;137;0
+2026-08-14;Bruno Leal;Leste;Linha Essencial;Loja;203;112;0
+2026-08-15;Carla Dias;Leste;Serviço de Instalação;Representante;332;215;1
+2026-08-15;Fábio Nunes;Norte;Linha Pro;Online;1017;499;0
+2026-08-15;Diego Faria;Centro;Linha Essencial;Telefone;199;95;1
+2026-08-15;Gabi Torres;Sul;Serviço de Instalação;Online;233;108;1
+2026-08-15;Ana Prado;Leste;Linha Pro;Loja;1148;530;0
+2026-08-15;Gabi Torres;Centro;Linha Essencial;Loja;237;108;1
+2026-08-15;Bruno Leal;Sul;Linha Plus;Loja;431;205;0
+2026-08-15;Fábio Nunes;Norte;Linha Essencial;Telefone;183;89;0
+2026-08-15;Fábio Nunes;Norte;Linha Essencial;Loja;181;113;0
+2026-08-15;Ana Prado;Norte;Serviço de Instalação;Telefone;279;172;0
+2026-08-15;Hugo Pires;Centro;Linha Plus;Online;448;204;1
+2026-08-15;Carla Dias;Norte;Linha Plus;Telefone;407;198;1
+2026-08-15;Diego Faria;Norte;Linha Plus;Loja;448;255;0
+2026-08-15;Diego Faria;Oeste;Linha Plus;Online;363;215;1
+2026-08-15;Diego Faria;Norte;Assinatura Anual;Online;1540;997;0
+2026-08-15;Ana Prado;Norte;Serviço de Instalação;Loja;342;200;0
+2026-08-15;Fábio Nunes;Centro;Linha Essencial;Loja;150;72;1
+2026-08-15;Gabi Torres;Sul;Linha Pro;Telefone;817;519;0
+2026-08-15;Gabi Torres;Sul;Linha Essencial;Online;237;123;0
+2026-08-15;Carla Dias;Leste;Linha Plus;Loja;450;246;1
+2026-08-15;Diego Faria;Sul;Assinatura Anual;Representante;1108;528;0
+2026-08-16;Bruno Leal;Norte;Linha Plus;Representante;541;344;1
+2026-08-16;Elisa Rocha;Sul;Linha Essencial;Telefone;180;96;1
+2026-08-16;Diego Faria;Leste;Linha Plus;Online;427;242;1
+2026-08-16;Gabi Torres;Oeste;Linha Pro;Telefone;1148;699;0
+2026-08-16;Ana Prado;Centro;Assinatura Anual;Online;1114;510;0
+2026-08-16;Carla Dias;Norte;Assinatura Anual;Loja;1571;881;0
+2026-08-16;Elisa Rocha;Sul;Assinatura Anual;Online;1207;692;0
+2026-08-16;Hugo Pires;Norte;Linha Pro;Loja;1161;539;1
+2026-08-16;Gabi Torres;Oeste;Linha Plus;Loja;540;313;1
+2026-08-16;Bruno Leal;Norte;Linha Plus;Representante;394;211;0
+2026-08-16;Diego Faria;Leste;Linha Essencial;Telefone;183;118;0
+2026-08-16;Ana Prado;Sul;Linha Plus;Online;478;258;0
+2026-08-16;Gabi Torres;Leste;Serviço de Instalação;Online;248;118;1
+2026-08-16;Ana Prado;Sul;Linha Essencial;Telefone;166;75;0
+2026-08-16;Hugo Pires;Leste;Assinatura Anual;Online;1381;896;0
+2026-08-16;Bruno Leal;Norte;Assinatura Anual;Online;1439;914;1
+2026-08-16;Bruno Leal;Norte;Linha Essencial;Loja;173;112;1
+2026-08-16;Hugo Pires;Leste;Linha Essencial;Representante;167;106;0
+2026-08-16;Elisa Rocha;Leste;Serviço de Instalação;Representante;274;157;1
+2026-08-16;Bruno Leal;Norte;Linha Pro;Telefone;980;591;0
+2026-08-16;Diego Faria;Norte;Assinatura Anual;Representante;1305;653;1
+2026-08-17;Diego Faria;Centro;Assinatura Anual;Online;1287;795;1
+2026-08-17;Carla Dias;Leste;Serviço de Instalação;Online;321;148;1
+2026-08-17;Carla Dias;Centro;Serviço de Instalação;Loja;315;173;0
+2026-08-17;Gabi Torres;Oeste;Linha Plus;Online;412;243;0
+2026-08-17;Bruno Leal;Centro;Linha Essencial;Online;183;102;0
+2026-08-17;Fábio Nunes;Sul;Serviço de Instalação;Loja;327;167;1
+2026-08-17;Diego Faria;Sul;Linha Plus;Representante;387;204;0
+2026-08-17;Fábio Nunes;Leste;Linha Essencial;Telefone;147;73;0
+2026-08-17;Bruno Leal;Sul;Assinatura Anual;Loja;1028;646;1
+2026-08-17;Hugo Pires;Norte;Linha Plus;Online;405;240;0
+2026-08-17;Gabi Torres;Oeste;Linha Essencial;Telefone;238;139;0
+2026-08-17;Diego Faria;Leste;Serviço de Instalação;Loja;317;177;1
+2026-08-17;Diego Faria;Sul;Assinatura Anual;Online;1086;591;1
+2026-08-17;Carla Dias;Leste;Linha Pro;Loja;1138;661;0
+2026-08-17;Ana Prado;Sul;Serviço de Instalação;Loja;242;132;1
+2026-08-17;Carla Dias;Centro;Linha Essencial;Representante;210;118;0
+2026-08-17;Carla Dias;Oeste;Linha Essencial;Loja;174;85;1
+2026-08-17;Fábio Nunes;Norte;Linha Essencial;Online;228;127;0
+2026-08-17;Elisa Rocha;Sul;Serviço de Instalação;Online;322;183;0
+2026-08-17;Carla Dias;Sul;Linha Essencial;Loja;172;98;1
+2026-08-17;Gabi Torres;Norte;Linha Essencial;Loja;211;133;0
+2026-08-17;Fábio Nunes;Sul;Assinatura Anual;Loja;1543;939;1
+2026-08-18;Hugo Pires;Sul;Assinatura Anual;Telefone;1208;575;1
+2026-08-18;Elisa Rocha;Centro;Assinatura Anual;Representante;1469;878;1
+2026-08-18;Bruno Leal;Oeste;Linha Plus;Loja;372;183;0
+2026-08-18;Diego Faria;Leste;Linha Pro;Loja;1174;621;0
+2026-08-18;Ana Prado;Sul;Linha Plus;Online;533;335;0
+2026-08-18;Fábio Nunes;Sul;Linha Pro;Loja;1140;605;0
+2026-08-18;Ana Prado;Centro;Assinatura Anual;Loja;1295;763;1
+2026-08-18;Fábio Nunes;Sul;Assinatura Anual;Loja;1426;878;0
+2026-08-18;Hugo Pires;Leste;Assinatura Anual;Representante;1065;489;0
+2026-08-18;Fábio Nunes;Leste;Linha Essencial;Representante;212;98;0
+2026-08-18;Ana Prado;Sul;Linha Essencial;Loja;196;120;0
+2026-08-18;Hugo Pires;Sul;Assinatura Anual;Telefone;1473;801;0
+2026-08-18;Elisa Rocha;Sul;Serviço de Instalação;Loja;345;160;0
+2026-08-18;Fábio Nunes;Leste;Serviço de Instalação;Online;230;106;0
+2026-08-18;Carla Dias;Norte;Linha Plus;Online;349;197;0
+2026-08-18;Hugo Pires;Leste;Linha Pro;Loja;799;396;0
+2026-08-18;Ana Prado;Centro;Linha Essencial;Telefone;232;129;0
+2026-08-18;Ana Prado;Centro;Linha Plus;Representante;490;258;0
+2026-08-18;Ana Prado;Centro;Linha Plus;Representante;539;324;0
+2026-08-18;Fábio Nunes;Norte;Linha Plus;Loja;471;216;0
+2026-08-18;Diego Faria;Oeste;Linha Essencial;Loja;223;115;1
+2026-08-19;Elisa Rocha;Leste;Linha Essencial;Loja;229;104;0
+2026-08-19;Ana Prado;Norte;Assinatura Anual;Telefone;1512;765;0
+2026-08-19;Diego Faria;Sul;Assinatura Anual;Telefone;1374;744;0
+2026-08-19;Fábio Nunes;Norte;Linha Pro;Representante;1052;624;0
+2026-08-19;Diego Faria;Oeste;Linha Plus;Telefone;413;209;1
+2026-08-19;Elisa Rocha;Sul;Linha Plus;Online;443;202;1
+2026-08-19;Hugo Pires;Centro;Serviço de Instalação;Representante;218;136;0
+2026-08-19;Gabi Torres;Sul;Linha Essencial;Telefone;161;82;1
+2026-08-19;Elisa Rocha;Sul;Linha Pro;Telefone;761;416;1
+2026-08-19;Gabi Torres;Leste;Linha Plus;Online;513;329;0
+2026-08-19;Elisa Rocha;Sul;Linha Pro;Online;1078;637;0
+2026-08-19;Hugo Pires;Sul;Linha Essencial;Loja;213;115;0
+2026-08-19;Carla Dias;Centro;Linha Plus;Representante;406;219;1
+2026-08-19;Carla Dias;Sul;Serviço de Instalação;Loja;291;180;0
+2026-08-19;Diego Faria;Leste;Linha Essencial;Online;170;104;0
+2026-08-19;Hugo Pires;Oeste;Assinatura Anual;Loja;1251;687;1
+2026-08-19;Bruno Leal;Centro;Linha Pro;Loja;1102;624;0
+2026-08-19;Carla Dias;Leste;Assinatura Anual;Representante;1293;837;0
+2026-08-19;Elisa Rocha;Leste;Serviço de Instalação;Loja;287;144;0
+2026-08-19;Carla Dias;Sul;Linha Essencial;Telefone;226;104;1
+2026-08-19;Diego Faria;Leste;Linha Pro;Online;948;536;0
+2026-08-20;Ana Prado;Leste;Serviço de Instalação;Loja;308;194;0
+2026-08-20;Carla Dias;Norte;Linha Plus;Online;418;243;0
+2026-08-20;Bruno Leal;Norte;Serviço de Instalação;Online;306;181;1
+2026-08-20;Ana Prado;Sul;Linha Essencial;Telefone;202;127;0
+2026-08-20;Ana Prado;Norte;Linha Pro;Telefone;1015;517;0
+2026-08-20;Bruno Leal;Sul;Serviço de Instalação;Loja;279;133;0
+2026-08-20;Gabi Torres;Norte;Linha Essencial;Loja;152;74;0
+2026-08-20;Gabi Torres;Leste;Serviço de Instalação;Representante;288;152;0
+2026-08-20;Bruno Leal;Oeste;Serviço de Instalação;Representante;320;173;1
+2026-08-20;Ana Prado;Norte;Serviço de Instalação;Representante;317;146;1
+2026-08-20;Gabi Torres;Sul;Linha Pro;Loja;944;509;0
+2026-08-20;Elisa Rocha;Sul;Linha Essencial;Representante;190;94;0
+2026-08-20;Carla Dias;Sul;Linha Essencial;Telefone;220;111;0
+2026-08-20;Ana Prado;Centro;Serviço de Instalação;Representante;319;153;0
+2026-08-20;Elisa Rocha;Norte;Linha Plus;Representante;438;263;0
+2026-08-20;Diego Faria;Oeste;Linha Pro;Loja;976;594;0
+2026-08-20;Diego Faria;Centro;Serviço de Instalação;Loja;324;203;1
+2026-08-20;Elisa Rocha;Sul;Serviço de Instalação;Online;246;141;0
+2026-08-20;Diego Faria;Oeste;Linha Plus;Representante;396;213;0
+2026-08-20;Carla Dias;Oeste;Linha Pro;Online;1035;538;1
+2026-08-20;Ana Prado;Leste;Assinatura Anual;Loja;1560;714;0
+2026-08-20;Ana Prado;Sul;Serviço de Instalação;Online;224;114;0
+2026-08-21;Fábio Nunes;Centro;Linha Plus;Loja;403;240;0
+2026-08-21;Ana Prado;Leste;Serviço de Instalação;Loja;266;163;0
+2026-08-21;Ana Prado;Norte;Linha Plus;Online;350;166;0
+2026-08-21;Gabi Torres;Centro;Serviço de Instalação;Telefone;319;148;0
+2026-08-21;Elisa Rocha;Sul;Linha Pro;Loja;783;497;1
+2026-08-21;Hugo Pires;Norte;Linha Essencial;Representante;188;104;0
+2026-08-21;Hugo Pires;Centro;Serviço de Instalação;Telefone;341;219;1
+2026-08-21;Carla Dias;Oeste;Linha Plus;Loja;546;288;0
+2026-08-21;Hugo Pires;Leste;Linha Plus;Telefone;487;289;0
+2026-08-21;Diego Faria;Norte;Assinatura Anual;Online;1272;810;1
+2026-08-21;Bruno Leal;Centro;Linha Essencial;Online;169;88;0
+2026-08-21;Ana Prado;Norte;Assinatura Anual;Representante;1168;571;0
+2026-08-21;Diego Faria;Norte;Linha Plus;Online;412;213;1
+2026-08-21;Ana Prado;Norte;Linha Pro;Telefone;743;339;0
+2026-08-21;Elisa Rocha;Centro;Linha Essencial;Telefone;231;141;1
+2026-08-21;Ana Prado;Norte;Linha Essencial;Online;227;121;1
+2026-08-21;Elisa Rocha;Centro;Serviço de Instalação;Representante;305;175;0
+2026-08-21;Fábio Nunes;Centro;Linha Plus;Loja;390;229;1
+2026-08-21;Hugo Pires;Centro;Assinatura Anual;Loja;1125;583;1
+2026-08-21;Ana Prado;Centro;Assinatura Anual;Loja;1273;806;1
+2026-08-21;Elisa Rocha;Leste;Linha Essencial;Representante;160;99;0
+2026-08-22;Gabi Torres;Centro;Assinatura Anual;Loja;1590;802;1
+2026-08-22;Diego Faria;Leste;Linha Pro;Representante;1128;591;1
+2026-08-22;Bruno Leal;Norte;Serviço de Instalação;Representante;214;127;0
+2026-08-22;Ana Prado;Centro;Linha Pro;Loja;896;421;0
+2026-08-22;Diego Faria;Centro;Assinatura Anual;Online;1545;880;0
+2026-08-22;Hugo Pires;Centro;Linha Plus;Loja;422;260;0
+2026-08-22;Bruno Leal;Leste;Linha Essencial;Representante;155;80;0
+2026-08-22;Fábio Nunes;Sul;Linha Essencial;Online;235;124;0
+2026-08-22;Gabi Torres;Leste;Serviço de Instalação;Loja;310;165;1
+2026-08-22;Ana Prado;Leste;Assinatura Anual;Online;985;600;1
+2026-08-22;Bruno Leal;Oeste;Linha Pro;Representante;906;487;0
+2026-08-22;Bruno Leal;Norte;Linha Essencial;Online;239;153;1
+2026-08-22;Diego Faria;Leste;Assinatura Anual;Online;1140;601;0
+2026-08-22;Diego Faria;Centro;Linha Plus;Loja;490;314;1
+2026-08-22;Fábio Nunes;Norte;Linha Plus;Representante;355;192;0
+2026-08-22;Gabi Torres;Leste;Serviço de Instalação;Online;315;172;0
+2026-08-22;Fábio Nunes;Norte;Serviço de Instalação;Online;263;119;0
+2026-08-22;Gabi Torres;Centro;Linha Pro;Online;1121;634;0
+2026-08-22;Diego Faria;Sul;Linha Essencial;Online;173;88;1
+2026-08-22;Diego Faria;Sul;Linha Plus;Loja;351;223;1
+2026-08-22;Gabi Torres;Leste;Linha Pro;Online;1089;611;0
+2026-08-23;Carla Dias;Leste;Linha Essencial;Loja;167;77;1
+2026-08-23;Ana Prado;Norte;Linha Essencial;Loja;203;103;1
+2026-08-23;Carla Dias;Leste;Assinatura Anual;Loja;1132;561;0
+2026-08-23;Bruno Leal;Norte;Linha Plus;Online;471;287;0
+2026-08-23;Elisa Rocha;Leste;Linha Plus;Loja;416;262;0
+2026-08-23;Gabi Torres;Leste;Linha Essencial;Loja;234;144;0
+2026-08-23;Hugo Pires;Sul;Linha Essencial;Online;185;120;0
+2026-08-23;Carla Dias;Centro;Linha Pro;Loja;973;541;1
+2026-08-23;Carla Dias;Oeste;Serviço de Instalação;Loja;310;179;0
+2026-08-23;Gabi Torres;Norte;Linha Plus;Telefone;514;331;0
+2026-08-23;Bruno Leal;Oeste;Linha Plus;Online;536;248;1
+2026-08-23;Bruno Leal;Centro;Linha Essencial;Representante;197;96;1
+2026-08-23;Gabi Torres;Centro;Linha Plus;Loja;458;215;1
+2026-08-23;Carla Dias;Leste;Linha Pro;Representante;1018;660;0
+2026-08-23;Elisa Rocha;Oeste;Linha Pro;Loja;1000;620;0
+2026-08-23;Gabi Torres;Norte;Serviço de Instalação;Online;329;149;0
+2026-08-23;Elisa Rocha;Sul;Linha Essencial;Online;173;79;0
+2026-08-23;Fábio Nunes;Centro;Linha Plus;Representante;423;199;0
+2026-08-23;Gabi Torres;Leste;Linha Plus;Online;362;172;0
+2026-08-23;Ana Prado;Sul;Linha Pro;Representante;1019;463;0
+2026-08-23;Hugo Pires;Centro;Linha Essencial;Online;205;93;0
+2026-08-23;Ana Prado;Sul;Linha Essencial;Loja;179;92;1
+2026-08-24;Fábio Nunes;Sul;Linha Essencial;Telefone;219;137;0
+2026-08-24;Diego Faria;Centro;Linha Essencial;Representante;158;77;0
+2026-08-24;Hugo Pires;Norte;Linha Plus;Loja;545;322;1
+2026-08-24;Diego Faria;Centro;Linha Pro;Online;980;566;0
+2026-08-24;Fábio Nunes;Leste;Serviço de Instalação;Telefone;300;183;1
+2026-08-24;Ana Prado;Sul;Linha Essencial;Loja;221;121;0
+2026-08-24;Carla Dias;Sul;Linha Pro;Representante;1188;540;1
+2026-08-24;Bruno Leal;Centro;Linha Plus;Online;401;236;1
+2026-08-24;Elisa Rocha;Leste;Linha Plus;Telefone;405;209;1
+2026-08-24;Carla Dias;Norte;Serviço de Instalação;Loja;275;130;0
+2026-08-24;Fábio Nunes;Sul;Linha Essencial;Loja;181;83;1
+2026-08-24;Gabi Torres;Centro;Assinatura Anual;Representante;1354;795;0
+2026-08-24;Fábio Nunes;Norte;Linha Essencial;Representante;160;95;0
+2026-08-24;Elisa Rocha;Centro;Linha Plus;Representante;376;238;1
+2026-08-24;Hugo Pires;Sul;Serviço de Instalação;Representante;286;147;0
+2026-08-24;Carla Dias;Sul;Linha Pro;Loja;1004;464;0
+2026-08-24;Elisa Rocha;Centro;Serviço de Instalação;Online;259;117;0
+2026-08-24;Elisa Rocha;Centro;Linha Plus;Telefone;496;245;0
+2026-08-24;Ana Prado;Leste;Serviço de Instalação;Loja;292;161;1
+2026-08-24;Ana Prado;Centro;Linha Plus;Loja;526;322;1
+2026-08-24;Hugo Pires;Centro;Assinatura Anual;Online;1243;629;1
+2026-08-25;Ana Prado;Centro;Linha Essencial;Telefone;219;126;0
+2026-08-25;Diego Faria;Leste;Linha Essencial;Loja;179;114;1
+2026-08-25;Bruno Leal;Centro;Linha Essencial;Telefone;205;122;0
+2026-08-25;Carla Dias;Sul;Linha Plus;Online;544;299;0
+2026-08-25;Fábio Nunes;Centro;Serviço de Instalação;Loja;226;125;0
+2026-08-25;Diego Faria;Norte;Linha Plus;Representante;451;221;0
+2026-08-25;Bruno Leal;Sul;Serviço de Instalação;Telefone;267;144;0
+2026-08-25;Bruno Leal;Sul;Linha Pro;Representante;802;400;1
+2026-08-25;Ana Prado;Sul;Linha Plus;Online;369;220;0
+2026-08-25;Hugo Pires;Leste;Linha Essencial;Telefone;162;76;1
+2026-08-25;Gabi Torres;Sul;Linha Pro;Representante;1080;668;0
+2026-08-25;Bruno Leal;Oeste;Linha Essencial;Online;184;119;0
+2026-08-25;Diego Faria;Sul;Linha Essencial;Online;216;125;1
+2026-08-25;Diego Faria;Sul;Linha Essencial;Representante;200;99;0
+2026-08-25;Ana Prado;Leste;Serviço de Instalação;Loja;229;133;1
+2026-08-25;Carla Dias;Centro;Linha Essencial;Telefone;217;99;0
+2026-08-25;Carla Dias;Sul;Linha Plus;Representante;390;233;0
+2026-08-25;Carla Dias;Norte;Linha Plus;Loja;355;203;1
+2026-08-25;Ana Prado;Sul;Linha Pro;Representante;978;570;1
+2026-08-25;Gabi Torres;Centro;Linha Essencial;Representante;175;80;0
+2026-08-25;Ana Prado;Centro;Linha Plus;Online;364;213;1
+2026-08-26;Diego Faria;Leste;Serviço de Instalação;Representante;294;174;0
+2026-08-26;Hugo Pires;Centro;Assinatura Anual;Online;1070;660;0
+2026-08-26;Fábio Nunes;Norte;Linha Essencial;Loja;225;146;0
+2026-08-26;Hugo Pires;Centro;Linha Essencial;Loja;150;79;0
+2026-08-26;Gabi Torres;Norte;Linha Essencial;Online;207;109;1
+2026-08-26;Diego Faria;Norte;Serviço de Instalação;Online;303;175;0
+2026-08-26;Gabi Torres;Norte;Linha Plus;Loja;513;252;1
+2026-08-26;Elisa Rocha;Leste;Linha Essencial;Loja;180;84;0
+2026-08-26;Elisa Rocha;Oeste;Linha Essencial;Loja;226;112;1
+2026-08-26;Bruno Leal;Oeste;Linha Plus;Loja;453;210;0
+2026-08-26;Bruno Leal;Centro;Assinatura Anual;Online;1071;670;1
+2026-08-26;Gabi Torres;Centro;Linha Essencial;Loja;211;132;1
+2026-08-26;Hugo Pires;Sul;Linha Plus;Representante;547;341;1
+2026-08-26;Ana Prado;Oeste;Linha Plus;Loja;373;178;1
+2026-08-26;Ana Prado;Centro;Linha Plus;Loja;431;280;1
+2026-08-26;Carla Dias;Sul;Linha Plus;Online;502;236;0
+2026-08-26;Bruno Leal;Leste;Serviço de Instalação;Loja;228;109;0
+2026-08-26;Carla Dias;Leste;Linha Pro;Online;946;479;1
+2026-08-26;Hugo Pires;Oeste;Linha Essencial;Telefone;186;98;0
+2026-08-26;Fábio Nunes;Sul;Linha Pro;Representante;911;555;0
+2026-08-26;Gabi Torres;Centro;Serviço de Instalação;Representante;291;178;0
+2026-08-26;Elisa Rocha;Sul;Linha Essencial;Loja;172;105;1
+2026-08-27;Ana Prado;Sul;Linha Plus;Loja;496;276;1
+2026-08-27;Hugo Pires;Centro;Linha Essencial;Telefone;223;127;0
+2026-08-27;Ana Prado;Leste;Linha Essencial;Online;180;90;0
+2026-08-27;Bruno Leal;Centro;Linha Plus;Loja;412;201;0
+2026-08-27;Bruno Leal;Leste;Assinatura Anual;Loja;1479;714;1
+2026-08-27;Gabi Torres;Leste;Linha Essencial;Telefone;233;141;0
+2026-08-27;Diego Faria;Sul;Serviço de Instalação;Loja;225;117;1
+2026-08-27;Gabi Torres;Oeste;Serviço de Instalação;Loja;307;187;0
+2026-08-27;Elisa Rocha;Norte;Assinatura Anual;Telefone;1013;557;0
+2026-08-27;Hugo Pires;Centro;Serviço de Instalação;Loja;321;199;0
+2026-08-27;Ana Prado;Sul;Linha Essencial;Loja;169;88;0
+2026-08-27;Ana Prado;Sul;Serviço de Instalação;Online;252;115;1
+2026-08-27;Hugo Pires;Norte;Linha Plus;Telefone;459;275;0
+2026-08-27;Gabi Torres;Centro;Assinatura Anual;Telefone;1190;605;0
+2026-08-27;Gabi Torres;Centro;Linha Pro;Loja;1078;681;0
+2026-08-27;Carla Dias;Leste;Serviço de Instalação;Online;330;173;0
+2026-08-27;Ana Prado;Sul;Assinatura Anual;Online;1092;556;0
+2026-08-27;Hugo Pires;Centro;Linha Essencial;Loja;209;123;0
+2026-08-27;Ana Prado;Leste;Assinatura Anual;Loja;1117;721;0
+2026-08-27;Carla Dias;Centro;Linha Essencial;Loja;210;100;0
+2026-08-27;Hugo Pires;Sul;Assinatura Anual;Telefone;1490;916;0
+2026-08-28;Diego Faria;Norte;Linha Essencial;Telefone;231;137;1
+2026-08-28;Diego Faria;Centro;Linha Pro;Loja;1090;492;0
+2026-08-28;Ana Prado;Oeste;Linha Essencial;Representante;191;105;1
+2026-08-28;Gabi Torres;Centro;Serviço de Instalação;Representante;271;137;0
+2026-08-28;Ana Prado;Sul;Assinatura Anual;Online;1508;974;1
+2026-08-28;Gabi Torres;Norte;Linha Plus;Telefone;465;277;0
+2026-08-28;Gabi Torres;Oeste;Linha Essencial;Representante;230;116;0
+2026-08-28;Gabi Torres;Leste;Assinatura Anual;Loja;1010;556;1
+2026-08-28;Bruno Leal;Centro;Linha Pro;Representante;1003;570;0
+2026-08-28;Elisa Rocha;Centro;Linha Essencial;Online;169;93;0
+2026-08-28;Bruno Leal;Sul;Linha Pro;Telefone;937;453;0
+2026-08-28;Diego Faria;Centro;Linha Plus;Loja;383;227;1
+2026-08-28;Diego Faria;Oeste;Serviço de Instalação;Representante;277;174;1
+2026-08-28;Hugo Pires;Norte;Linha Pro;Representante;980;481;0
+2026-08-28;Ana Prado;Sul;Linha Pro;Loja;889;534;1
+2026-08-28;Diego Faria;Oeste;Linha Pro;Loja;1143;589;1
+2026-08-28;Ana Prado;Sul;Linha Pro;Online;970;500;0
+2026-08-28;Diego Faria;Oeste;Linha Essencial;Loja;201;125;0
+2026-08-28;Diego Faria;Norte;Linha Essencial;Representante;152;75;1
+2026-08-28;Gabi Torres;Norte;Linha Essencial;Loja;206;96;0
+2026-08-28;Carla Dias;Leste;Serviço de Instalação;Loja;339;163;1
+2026-08-29;Elisa Rocha;Centro;Linha Essencial;Online;179;107;0
+2026-08-29;Bruno Leal;Centro;Serviço de Instalação;Loja;218;135;0
+2026-08-29;Gabi Torres;Centro;Linha Essencial;Loja;233;120;0
+2026-08-29;Diego Faria;Leste;Linha Pro;Telefone;864;453;1
+2026-08-29;Diego Faria;Leste;Serviço de Instalação;Loja;225;102;0
+2026-08-29;Diego Faria;Sul;Assinatura Anual;Online;1208;631;0
+2026-08-29;Hugo Pires;Leste;Linha Pro;Loja;756;382;0
+2026-08-29;Carla Dias;Centro;Linha Essencial;Loja;211;99;0
+2026-08-29;Ana Prado;Oeste;Assinatura Anual;Telefone;1290;604;0
+2026-08-29;Ana Prado;Sul;Serviço de Instalação;Online;331;169;0
+2026-08-29;Carla Dias;Centro;Assinatura Anual;Online;1239;755;0
+2026-08-29;Carla Dias;Sul;Linha Plus;Loja;384;201;1
+2026-08-29;Diego Faria;Leste;Serviço de Instalação;Loja;331;168;1
+2026-08-29;Ana Prado;Norte;Linha Essencial;Online;169;98;0
+2026-08-29;Diego Faria;Sul;Linha Pro;Online;945;542;0
+2026-08-29;Carla Dias;Sul;Serviço de Instalação;Telefone;292;188;1
+2026-08-29;Hugo Pires;Leste;Serviço de Instalação;Loja;220;106;0
+2026-08-29;Diego Faria;Leste;Linha Essencial;Loja;187;99;0
+2026-08-29;Ana Prado;Sul;Linha Plus;Loja;362;175;0
+2026-08-29;Gabi Torres;Oeste;Linha Pro;Telefone;1076;544;0
+2026-08-29;Gabi Torres;Sul;Linha Plus;Telefone;461;271;1
+2026-08-29;Ana Prado;Sul;Linha Plus;Online;548;258;1
+2026-08-30;Bruno Leal;Leste;Linha Essencial;Online;176;81;1
+2026-08-30;Diego Faria;Norte;Linha Essencial;Telefone;239;140;1
+2026-08-30;Bruno Leal;Sul;Linha Pro;Loja;918;428;0
+2026-08-30;Ana Prado;Leste;Linha Essencial;Online;228;103;1
+2026-08-30;Ana Prado;Leste;Serviço de Instalação;Loja;247;135;0
+2026-08-30;Carla Dias;Sul;Linha Pro;Loja;750;427;0
+2026-08-30;Ana Prado;Norte;Linha Pro;Telefone;1050;554;0
+2026-08-30;Diego Faria;Norte;Serviço de Instalação;Representante;263;120;0
+2026-08-30;Carla Dias;Centro;Linha Plus;Online;532;327;1
+2026-08-30;Ana Prado;Sul;Serviço de Instalação;Representante;302;137;1
+2026-08-30;Ana Prado;Oeste;Assinatura Anual;Loja;1468;867;1
+2026-08-30;Diego Faria;Centro;Serviço de Instalação;Representante;336;199;1
+2026-08-30;Gabi Torres;Centro;Assinatura Anual;Representante;1540;776;0
+2026-08-30;Elisa Rocha;Centro;Serviço de Instalação;Loja;292;133;0
+2026-08-30;Elisa Rocha;Centro;Serviço de Instalação;Loja;340;189;0
+2026-08-30;Bruno Leal;Leste;Linha Essencial;Representante;214;136;0
+2026-08-30;Ana Prado;Leste;Linha Plus;Representante;386;181;0
+2026-08-30;Diego Faria;Norte;Serviço de Instalação;Loja;245;157;1
+2026-08-30;Gabi Torres;Norte;Linha Essencial;Online;220;102;0
+2026-08-30;Gabi Torres;Centro;Linha Essencial;Online;191;87;0
+2026-08-30;Hugo Pires;Sul;Linha Plus;Online;485;246;0
+2026-08-31;Diego Faria;Leste;Linha Pro;Loja;845;456;0
+2026-08-31;Fábio Nunes;Oeste;Assinatura Anual;Loja;1364;724;1
+2026-08-31;Carla Dias;Sul;Linha Plus;Loja;454;236;0
+2026-08-31;Gabi Torres;Leste;Linha Essencial;Online;239;129;0
+2026-08-31;Carla Dias;Norte;Linha Plus;Online;552;286;0
+2026-08-31;Bruno Leal;Sul;Assinatura Anual;Online;1434;680;0
+2026-08-31;Diego Faria;Leste;Linha Essencial;Representante;192;118;1
+2026-08-31;Hugo Pires;Leste;Serviço de Instalação;Loja;272;128;0
+2026-08-31;Bruno Leal;Centro;Assinatura Anual;Telefone;1289;738;1
+2026-08-31;Carla Dias;Leste;Linha Essencial;Telefone;162;83;1
+2026-08-31;Hugo Pires;Leste;Linha Plus;Online;413;208;1
+2026-08-31;Carla Dias;Centro;Serviço de Instalação;Online;274;148;1
+2026-08-31;Elisa Rocha;Oeste;Linha Plus;Online;502;231;1
+2026-08-31;Gabi Torres;Sul;Linha Essencial;Online;164;105;0
+2026-08-31;Hugo Pires;Sul;Linha Essencial;Loja;166;98;0
+2026-08-31;Carla Dias;Centro;Linha Essencial;Online;175;106;0
+2026-08-31;Elisa Rocha;Oeste;Linha Plus;Loja;414;214;0
+2026-08-31;Fábio Nunes;Centro;Linha Essencial;Loja;196;94;0
+2026-08-31;Bruno Leal;Sul;Linha Essencial;Online;192;117;0
+2026-08-31;Diego Faria;Sul;Linha Essencial;Representante;155;95;1
+2026-08-31;Hugo Pires;Norte;Serviço de Instalação;Loja;222;124;0
+2026-09-01;Gabi Torres;Leste;Linha Plus;Online;510;282;0
+2026-09-01;Carla Dias;Leste;Linha Essencial;Telefone;157;85;1
+2026-09-01;Hugo Pires;Leste;Linha Plus;Telefone;498;261;0
+2026-09-01;Fábio Nunes;Leste;Assinatura Anual;Representante;1070;646;1
+2026-09-01;Diego Faria;Sul;Linha Plus;Loja;524;299;0
+2026-09-01;Ana Prado;Sul;Linha Plus;Representante;531;316;1
+2026-09-01;Gabi Torres;Sul;Linha Essencial;Representante;242;149;1
+2026-09-01;Bruno Leal;Centro;Linha Pro;Online;931;468;1
+2026-09-01;Fábio Nunes;Oeste;Linha Plus;Online;432;251;0
+2026-09-01;Fábio Nunes;Sul;Linha Essencial;Representante;169;78;0
+2026-09-01;Bruno Leal;Leste;Linha Essencial;Loja;199;103;0
+2026-09-01;Ana Prado;Leste;Linha Essencial;Loja;154;71;0
+2026-09-01;Ana Prado;Oeste;Linha Plus;Online;559;289;0
+2026-09-01;Fábio Nunes;Leste;Linha Plus;Online;477;276;1
+2026-09-01;Elisa Rocha;Leste;Linha Plus;Online;494;296;1
+2026-09-01;Bruno Leal;Norte;Linha Plus;Online;405;204;1
+2026-09-01;Elisa Rocha;Norte;Linha Plus;Loja;485;310;0
+2026-09-01;Diego Faria;Centro;Linha Essencial;Loja;188;107;0
+2026-09-01;Elisa Rocha;Sul;Serviço de Instalação;Online;347;185;0
+2026-09-01;Hugo Pires;Leste;Assinatura Anual;Loja;1578;726;0
+2026-09-01;Diego Faria;Sul;Linha Essencial;Loja;171;91;1
+2026-09-02;Gabi Torres;Oeste;Linha Plus;Online;355;200;0
+2026-09-02;Fábio Nunes;Leste;Linha Essencial;Online;188;119;1
+2026-09-02;Gabi Torres;Centro;Serviço de Instalação;Representante;222;108;0
+2026-09-02;Diego Faria;Leste;Serviço de Instalação;Loja;262;128;1
+2026-09-02;Gabi Torres;Sul;Linha Pro;Loja;1064;665;1
+2026-09-02;Gabi Torres;Oeste;Linha Essencial;Telefone;204;127;0
+2026-09-02;Elisa Rocha;Sul;Linha Pro;Loja;1011;643;0
+2026-09-02;Fábio Nunes;Norte;Linha Pro;Loja;931;588;0
+2026-09-02;Hugo Pires;Oeste;Linha Essencial;Online;205;119;0
+2026-09-02;Carla Dias;Sul;Linha Pro;Telefone;830;405;0
+2026-09-02;Carla Dias;Centro;Linha Plus;Representante;486;251;1
+2026-09-02;Ana Prado;Centro;Serviço de Instalação;Representante;268;123;0
+2026-09-02;Ana Prado;Sul;Linha Plus;Telefone;562;261;0
+2026-09-02;Ana Prado;Oeste;Linha Essencial;Loja;162;91;0
+2026-09-02;Bruno Leal;Centro;Assinatura Anual;Telefone;1619;963;1
+2026-09-02;Carla Dias;Centro;Linha Plus;Loja;368;169;0
+2026-09-02;Carla Dias;Sul;Linha Essencial;Loja;215;133;0
+2026-09-02;Bruno Leal;Leste;Linha Pro;Loja;748;391;0
+2026-09-02;Diego Faria;Leste;Linha Plus;Online;447;241;0
+2026-09-02;Elisa Rocha;Norte;Linha Essencial;Online;171;95;0
+2026-09-02;Ana Prado;Norte;Linha Plus;Representante;383;182;1
+2026-09-02;Carla Dias;Norte;Serviço de Instalação;Representante;316;205;1
+2026-09-03;Carla Dias;Sul;Linha Essencial;Loja;212;120;1
+2026-09-03;Elisa Rocha;Sul;Linha Pro;Telefone;825;424;0
+2026-09-03;Fábio Nunes;Leste;Assinatura Anual;Representante;1089;632;0
+2026-09-03;Hugo Pires;Sul;Linha Plus;Representante;403;217;0
+2026-09-03;Carla Dias;Sul;Serviço de Instalação;Online;226;119;0
+2026-09-03;Elisa Rocha;Oeste;Serviço de Instalação;Telefone;271;143;0
+2026-09-03;Ana Prado;Norte;Linha Essencial;Online;183;100;0
+2026-09-03;Diego Faria;Centro;Serviço de Instalação;Online;308;177;0
+2026-09-03;Fábio Nunes;Sul;Linha Pro;Telefone;1049;500;1
+2026-09-03;Gabi Torres;Norte;Serviço de Instalação;Online;310;173;1
+2026-09-03;Bruno Leal;Sul;Linha Plus;Representante;545;346;0
+2026-09-03;Gabi Torres;Oeste;Linha Essencial;Online;240;119;0
+2026-09-03;Gabi Torres;Leste;Linha Plus;Online;446;230;0
+2026-09-03;Elisa Rocha;Oeste;Assinatura Anual;Loja;1349;659;1
+2026-09-03;Fábio Nunes;Norte;Linha Plus;Telefone;438;218;1
+2026-09-03;Diego Faria;Sul;Linha Pro;Loja;833;443;0
+2026-09-03;Bruno Leal;Centro;Linha Essencial;Representante;155;77;0
+2026-09-03;Fábio Nunes;Centro;Linha Plus;Telefone;412;214;0
+2026-09-03;Gabi Torres;Norte;Linha Plus;Loja;390;190;1
+2026-09-03;Carla Dias;Centro;Linha Plus;Online;522;279;1
+2026-09-03;Ana Prado;Sul;Serviço de Instalação;Online;323;186;1
+2026-09-04;Fábio Nunes;Norte;Assinatura Anual;Online;1210;738;0
+2026-09-04;Elisa Rocha;Centro;Serviço de Instalação;Online;294;166;0
+2026-09-04;Ana Prado;Sul;Serviço de Instalação;Telefone;302;186;1
+2026-09-04;Bruno Leal;Norte;Linha Pro;Loja;1149;657;0
+2026-09-04;Ana Prado;Centro;Assinatura Anual;Representante;1349;613;1
+2026-09-04;Elisa Rocha;Norte;Linha Essencial;Loja;229;143;0
+2026-09-04;Diego Faria;Norte;Assinatura Anual;Representante;1258;570;0
+2026-09-04;Hugo Pires;Leste;Serviço de Instalação;Representante;293;141;0
+2026-09-04;Diego Faria;Oeste;Linha Plus;Loja;449;244;0
+2026-09-04;Fábio Nunes;Sul;Linha Essencial;Representante;199;107;0
+2026-09-04;Ana Prado;Oeste;Serviço de Instalação;Loja;237;134;1
+2026-09-04;Ana Prado;Norte;Serviço de Instalação;Representante;277;141;1
+2026-09-04;Fábio Nunes;Oeste;Linha Essencial;Loja;154;93;1
+2026-09-04;Carla Dias;Centro;Linha Essencial;Online;206;93;0
+2026-09-04;Carla Dias;Norte;Assinatura Anual;Loja;1130;627;1
+2026-09-04;Bruno Leal;Sul;Serviço de Instalação;Loja;307;184;0
+2026-09-04;Fábio Nunes;Sul;Linha Plus;Online;442;226;0
+2026-09-04;Hugo Pires;Centro;Linha Plus;Loja;412;202;0
+2026-09-04;Ana Prado;Norte;Linha Plus;Online;447;282;0
+2026-09-04;Bruno Leal;Leste;Assinatura Anual;Online;1571;896;1
+2026-09-04;Hugo Pires;Centro;Serviço de Instalação;Telefone;237;131;1
+2026-09-05;Diego Faria;Norte;Linha Essencial;Online;196;109;0
+2026-09-05;Bruno Leal;Centro;Linha Essencial;Loja;189;88;0
+2026-09-05;Fábio Nunes;Norte;Serviço de Instalação;Online;277;153;0
+2026-09-05;Gabi Torres;Centro;Serviço de Instalação;Loja;288;174;0
+2026-09-05;Hugo Pires;Centro;Serviço de Instalação;Loja;266;156;0
+2026-09-05;Fábio Nunes;Oeste;Linha Essencial;Representante;236;110;0
+2026-09-05;Ana Prado;Sul;Assinatura Anual;Loja;1214;643;0
+2026-09-05;Elisa Rocha;Oeste;Serviço de Instalação;Representante;285;136;0
+2026-09-05;Ana Prado;Norte;Linha Plus;Online;465;232;0
+2026-09-05;Carla Dias;Centro;Linha Plus;Telefone;510;290;0
+2026-09-05;Fábio Nunes;Oeste;Serviço de Instalação;Representante;219;104;0
+2026-09-05;Ana Prado;Leste;Linha Plus;Telefone;400;194;0
+2026-09-05;Ana Prado;Norte;Linha Plus;Loja;537;290;0
+2026-09-05;Fábio Nunes;Leste;Linha Essencial;Loja;204;107;0
+2026-09-05;Gabi Torres;Centro;Linha Plus;Online;409;249;0
+2026-09-05;Carla Dias;Centro;Assinatura Anual;Representante;1340;701;0
+2026-09-05;Diego Faria;Centro;Linha Essencial;Loja;163;87;0
+2026-09-05;Fábio Nunes;Sul;Linha Essencial;Online;190;115;0
+2026-09-05;Bruno Leal;Leste;Linha Essencial;Representante;206;98;0
+2026-09-05;Bruno Leal;Oeste;Assinatura Anual;Online;1294;693;0
+2026-09-05;Carla Dias;Sul;Assinatura Anual;Online;1396;734;1
+2026-09-05;Diego Faria;Leste;Linha Essencial;Online;213;122;0
+2026-09-06;Carla Dias;Leste;Linha Essencial;Telefone;239;117;0
+2026-09-06;Carla Dias;Norte;Linha Plus;Telefone;407;214;1
+2026-09-06;Carla Dias;Sul;Linha Essencial;Loja;185;118;0
+2026-09-06;Gabi Torres;Leste;Linha Essencial;Loja;240;123;0
+2026-09-06;Carla Dias;Sul;Linha Essencial;Loja;162;94;1
+2026-09-06;Ana Prado;Leste;Linha Plus;Loja;520;245;1
+2026-09-06;Carla Dias;Oeste;Linha Essencial;Telefone;181;87;0
+2026-09-06;Carla Dias;Sul;Linha Pro;Online;857;393;1
+2026-09-06;Diego Faria;Leste;Linha Essencial;Online;194;120;1
+2026-09-06;Diego Faria;Centro;Linha Pro;Online;989;539;0
+2026-09-06;Bruno Leal;Norte;Assinatura Anual;Telefone;1261;604;0
+2026-09-06;Bruno Leal;Leste;Linha Plus;Telefone;417;271;0
+2026-09-06;Elisa Rocha;Sul;Linha Essencial;Loja;242;141;0
+2026-09-06;Bruno Leal;Sul;Linha Plus;Telefone;501;298;0
+2026-09-06;Fábio Nunes;Leste;Linha Plus;Telefone;523;310;0
+2026-09-06;Fábio Nunes;Norte;Linha Pro;Loja;1182;736;0
+2026-09-06;Diego Faria;Sul;Linha Essencial;Loja;180;115;0
+2026-09-06;Fábio Nunes;Sul;Linha Plus;Loja;361;173;0
+2026-09-06;Hugo Pires;Oeste;Linha Plus;Online;491;312;0
+2026-09-06;Hugo Pires;Sul;Linha Essencial;Loja;239;124;0
+2026-09-06;Elisa Rocha;Norte;Serviço de Instalação;Telefone;351;226;0
+2026-09-07;Fábio Nunes;Leste;Linha Essencial;Online;151;91;0
+2026-09-07;Diego Faria;Oeste;Serviço de Instalação;Representante;274;159;1
+2026-09-07;Gabi Torres;Sul;Linha Plus;Loja;487;299;0
+2026-09-07;Hugo Pires;Leste;Linha Plus;Online;506;257;0
+2026-09-07;Fábio Nunes;Norte;Serviço de Instalação;Online;241;150;1
+2026-09-07;Carla Dias;Leste;Serviço de Instalação;Loja;320;193;0
+2026-09-07;Bruno Leal;Norte;Linha Essencial;Online;162;86;0
+2026-09-07;Ana Prado;Oeste;Linha Pro;Telefone;756;478;0
+2026-09-07;Fábio Nunes;Leste;Serviço de Instalação;Loja;274;165;0
+2026-09-07;Ana Prado;Norte;Linha Plus;Telefone;453;239;0
+2026-09-07;Ana Prado;Leste;Linha Pro;Online;1120;670;0
+2026-09-07;Ana Prado;Leste;Linha Essencial;Loja;164;92;1
+2026-09-07;Carla Dias;Centro;Linha Essencial;Loja;165;86;0
+2026-09-07;Gabi Torres;Centro;Assinatura Anual;Representante;1202;696;0
+2026-09-07;Diego Faria;Oeste;Linha Plus;Representante;404;194;0
+2026-09-07;Diego Faria;Norte;Linha Plus;Representante;358;194;0
+2026-09-07;Gabi Torres;Oeste;Linha Essencial;Online;243;133;1
+2026-09-07;Carla Dias;Centro;Assinatura Anual;Telefone;1575;753;0
+2026-09-07;Hugo Pires;Centro;Serviço de Instalação;Online;256;142;0
+2026-09-07;Hugo Pires;Oeste;Assinatura Anual;Loja;1481;788;1
+2026-09-07;Diego Faria;Leste;Serviço de Instalação;Online;258;132;1
+2026-09-08;Elisa Rocha;Centro;Linha Pro;Loja;873;434;0
+2026-09-08;Hugo Pires;Norte;Linha Plus;Loja;454;283;1
+2026-09-08;Bruno Leal;Sul;Linha Plus;Telefone;374;172;0
+2026-09-08;Carla Dias;Norte;Linha Pro;Loja;1207;748;1
+2026-09-08;Gabi Torres;Leste;Linha Essencial;Loja;160;78;0
+2026-09-08;Ana Prado;Norte;Linha Plus;Loja;448;228;1
+2026-09-08;Ana Prado;Centro;Linha Plus;Online;473;297;1
+2026-09-08;Carla Dias;Sul;Linha Essencial;Online;157;86;0
+2026-09-08;Gabi Torres;Oeste;Linha Pro;Telefone;903;550;0
+2026-09-08;Bruno Leal;Sul;Linha Essencial;Loja;193;122;1
+2026-09-08;Ana Prado;Centro;Linha Plus;Loja;569;297;0
+2026-09-08;Hugo Pires;Oeste;Linha Essencial;Online;189;93;1
+2026-09-08;Hugo Pires;Oeste;Linha Essencial;Telefone;189;106;1
+2026-09-08;Elisa Rocha;Centro;Linha Essencial;Representante;161;96;0
+2026-09-08;Hugo Pires;Norte;Serviço de Instalação;Online;281;144;0
+2026-09-08;Bruno Leal;Sul;Serviço de Instalação;Loja;292;163;0
+2026-09-08;Ana Prado;Leste;Linha Pro;Representante;1070;657;0
+2026-09-08;Ana Prado;Leste;Linha Essencial;Loja;210;130;0
+2026-09-08;Bruno Leal;Leste;Linha Plus;Loja;514;297;1
+2026-09-08;Ana Prado;Centro;Linha Essencial;Online;232;151;1
+2026-09-08;Hugo Pires;Sul;Linha Plus;Telefone;377;189;0
+2026-09-08;Ana Prado;Norte;Linha Essencial;Loja;214;120;0
+2026-09-09;Fábio Nunes;Centro;Linha Plus;Loja;561;311;0
+2026-09-09;Bruno Leal;Sul;Linha Pro;Online;1165;733;1
+2026-09-09;Bruno Leal;Oeste;Linha Essencial;Representante;163;100;1
+2026-09-09;Bruno Leal;Centro;Linha Essencial;Loja;186;105;0
+2026-09-09;Diego Faria;Leste;Linha Pro;Online;960;618;0
+2026-09-09;Ana Prado;Oeste;Linha Essencial;Online;210;106;0
+2026-09-09;Elisa Rocha;Norte;Linha Essencial;Loja;181;111;0
+2026-09-09;Fábio Nunes;Sul;Assinatura Anual;Online;1014;472;0
+2026-09-09;Diego Faria;Sul;Linha Pro;Online;1000;529;1
+2026-09-09;Bruno Leal;Leste;Serviço de Instalação;Loja;298;157;0
+2026-09-09;Diego Faria;Sul;Linha Essencial;Loja;164;81;0
+2026-09-09;Fábio Nunes;Leste;Linha Plus;Online;446;209;0
+2026-09-09;Fábio Nunes;Sul;Linha Pro;Loja;1168;593;0
+2026-09-09;Ana Prado;Centro;Serviço de Instalação;Telefone;308;159;0
+2026-09-09;Ana Prado;Sul;Assinatura Anual;Loja;1531;883;1
+2026-09-09;Carla Dias;Centro;Assinatura Anual;Telefone;1038;525;0
+2026-09-09;Ana Prado;Norte;Linha Essencial;Online;204;132;1
+2026-09-09;Ana Prado;Sul;Linha Plus;Representante;442;280;1
+2026-09-09;Gabi Torres;Centro;Linha Essencial;Online;234;118;0
+2026-09-09;Elisa Rocha;Leste;Assinatura Anual;Telefone;1090;619;0
+2026-09-09;Fábio Nunes;Norte;Linha Essencial;Loja;162;104;1
+2026-09-10;Elisa Rocha;Sul;Serviço de Instalação;Online;305;188;1
+2026-09-10;Gabi Torres;Leste;Linha Plus;Telefone;565;259;0
+2026-09-10;Ana Prado;Centro;Linha Plus;Loja;412;220;0
+2026-09-10;Elisa Rocha;Sul;Linha Essencial;Representante;159;75;1
+2026-09-10;Hugo Pires;Norte;Linha Plus;Online;455;208;1
+2026-09-10;Diego Faria;Oeste;Serviço de Instalação;Online;232;136;0
+2026-09-10;Fábio Nunes;Oeste;Linha Essencial;Telefone;180;106;1
+2026-09-10;Hugo Pires;Norte;Assinatura Anual;Loja;1082;623;0
+2026-09-10;Fábio Nunes;Sul;Linha Plus;Online;568;349;1
+2026-09-10;Diego Faria;Sul;Linha Plus;Telefone;379;197;1
+2026-09-10;Bruno Leal;Centro;Linha Essencial;Representante;243;140;0
+2026-09-10;Diego Faria;Leste;Linha Essencial;Loja;200;127;0
+2026-09-10;Ana Prado;Oeste;Linha Essencial;Online;154;74;1
+2026-09-10;Gabi Torres;Norte;Linha Pro;Telefone;1191;755;1
+2026-09-10;Gabi Torres;Sul;Linha Essencial;Online;213;130;0
+2026-09-10;Carla Dias;Centro;Linha Essencial;Representante;164;88;0
+2026-09-10;Hugo Pires;Leste;Linha Essencial;Loja;195;126;0
+2026-09-10;Hugo Pires;Norte;Linha Essencial;Loja;187;102;0
+2026-09-10;Gabi Torres;Sul;Linha Essencial;Online;217;98;1
+2026-09-10;Diego Faria;Sul;Linha Essencial;Representante;188;93;1
+2026-09-10;Carla Dias;Leste;Linha Essencial;Online;192;104;1
+2026-09-11;Carla Dias;Norte;Linha Essencial;Telefone;231;116;0
+2026-09-11;Elisa Rocha;Norte;Serviço de Instalação;Loja;273;128;0
+2026-09-11;Diego Faria;Centro;Linha Pro;Online;841;458;0
+2026-09-11;Fábio Nunes;Sul;Linha Plus;Loja;388;182;1
+2026-09-11;Bruno Leal;Oeste;Linha Pro;Loja;1183;557;0
+2026-09-11;Ana Prado;Centro;Linha Essencial;Loja;237;134;0
+2026-09-11;Elisa Rocha;Sul;Linha Plus;Online;390;193;1
+2026-09-11;Fábio Nunes;Sul;Linha Plus;Telefone;473;218;0
+2026-09-11;Ana Prado;Centro;Linha Pro;Representante;834;526;1
+2026-09-11;Bruno Leal;Leste;Linha Essencial;Telefone;229;139;1
+2026-09-11;Bruno Leal;Centro;Linha Plus;Online;433;209;1
+2026-09-11;Ana Prado;Norte;Serviço de Instalação;Representante;345;187;0
+2026-09-11;Diego Faria;Sul;Serviço de Instalação;Online;354;189;1
+2026-09-11;Gabi Torres;Leste;Serviço de Instalação;Telefone;286;155;0
+2026-09-11;Ana Prado;Leste;Assinatura Anual;Representante;1350;767;1
+2026-09-11;Diego Faria;Norte;Linha Plus;Representante;384;217;0
+2026-09-11;Diego Faria;Norte;Serviço de Instalação;Loja;278;132;0
+2026-09-11;Gabi Torres;Oeste;Linha Plus;Loja;497;276;1
+2026-09-11;Ana Prado;Centro;Linha Essencial;Representante;226;129;0
+2026-09-11;Elisa Rocha;Norte;Linha Pro;Online;1033;623;0
+2026-09-11;Elisa Rocha;Sul;Linha Plus;Online;546;262;0
+2026-09-11;Carla Dias;Centro;Serviço de Instalação;Loja;310;152;1
+2026-09-12;Bruno Leal;Oeste;Linha Plus;Telefone;446;234;1
+2026-09-12;Ana Prado;Centro;Linha Plus;Representante;480;243;0
+2026-09-12;Gabi Torres;Norte;Assinatura Anual;Telefone;1485;722;0
+2026-09-12;Diego Faria;Sul;Linha Plus;Loja;508;260;0
+2026-09-12;Ana Prado;Norte;Linha Plus;Representante;371;231;0
+2026-09-12;Elisa Rocha;Sul;Linha Essencial;Representante;244;112;1
+2026-09-12;Hugo Pires;Sul;Linha Essencial;Online;238;139;0
+2026-09-12;Ana Prado;Leste;Linha Plus;Telefone;416;235;1
+2026-09-12;Ana Prado;Leste;Linha Plus;Online;555;258;1
+2026-09-12;Fábio Nunes;Sul;Linha Essencial;Online;155;78;1
+2026-09-12;Hugo Pires;Sul;Linha Plus;Telefone;567;338;1
+2026-09-12;Fábio Nunes;Leste;Linha Plus;Loja;468;273;0
+2026-09-12;Gabi Torres;Norte;Assinatura Anual;Online;1148;697;1
+2026-09-12;Elisa Rocha;Sul;Linha Essencial;Online;228;126;0
+2026-09-12;Carla Dias;Leste;Linha Essencial;Representante;160;76;0
+2026-09-12;Elisa Rocha;Leste;Assinatura Anual;Representante;1435;694;0
+2026-09-12;Diego Faria;Centro;Linha Pro;Loja;1055;657;0
+2026-09-12;Carla Dias;Centro;Linha Essencial;Telefone;183;96;0
+2026-09-12;Ana Prado;Sul;Serviço de Instalação;Loja;261;153;0
+2026-09-12;Gabi Torres;Leste;Serviço de Instalação;Loja;327;158;0
+2026-09-12;Elisa Rocha;Centro;Linha Essencial;Telefone;219;106;1
+2026-09-13;Elisa Rocha;Norte;Linha Essencial;Loja;189;109;1
+2026-09-13;Carla Dias;Oeste;Linha Plus;Loja;475;268;0
+2026-09-13;Fábio Nunes;Sul;Serviço de Instalação;Representante;231;145;0
+2026-09-13;Bruno Leal;Leste;Linha Essencial;Representante;240;114;0
+2026-09-13;Hugo Pires;Sul;Serviço de Instalação;Representante;261;146;1
+2026-09-13;Hugo Pires;Sul;Assinatura Anual;Loja;1138;683;0
+2026-09-13;Ana Prado;Centro;Assinatura Anual;Telefone;1407;656;0
+2026-09-13;Elisa Rocha;Centro;Linha Essencial;Representante;169;109;0
+2026-09-13;Bruno Leal;Norte;Linha Essencial;Loja;153;76;1
+2026-09-13;Fábio Nunes;Norte;Linha Essencial;Representante;241;154;1
+2026-09-13;Bruno Leal;Oeste;Linha Essencial;Telefone;162;75;0
+2026-09-13;Ana Prado;Sul;Serviço de Instalação;Loja;254;136;0
+2026-09-13;Gabi Torres;Centro;Linha Essencial;Loja;164;101;0
+2026-09-13;Bruno Leal;Centro;Linha Essencial;Online;172;86;1
+2026-09-13;Hugo Pires;Sul;Linha Plus;Representante;356;172;0
+2026-09-13;Fábio Nunes;Centro;Linha Pro;Telefone;863;523;0
+2026-09-13;Ana Prado;Centro;Linha Essencial;Online;243;156;1
+2026-09-13;Diego Faria;Sul;Linha Plus;Representante;436;210;0
+2026-09-13;Carla Dias;Sul;Linha Essencial;Loja;184;115;0
+2026-09-13;Ana Prado;Centro;Linha Plus;Representante;444;247;1
+2026-09-13;Ana Prado;Leste;Serviço de Instalação;Loja;277;159;0
+2026-09-14;Bruno Leal;Sul;Serviço de Instalação;Online;239;110;0
+2026-09-14;Gabi Torres;Norte;Linha Plus;Loja;486;292;0
+2026-09-14;Diego Faria;Oeste;Linha Essencial;Representante;171;89;1
+2026-09-14;Carla Dias;Sul;Assinatura Anual;Online;1172;700;1
+2026-09-14;Hugo Pires;Norte;Linha Pro;Loja;834;472;1
+2026-09-14;Carla Dias;Norte;Linha Plus;Representante;513;263;0
+2026-09-14;Bruno Leal;Centro;Assinatura Anual;Loja;1297;615;0
+2026-09-14;Gabi Torres;Norte;Linha Pro;Loja;803;429;0
+2026-09-14;Carla Dias;Sul;Linha Essencial;Loja;236;142;1
+2026-09-14;Hugo Pires;Leste;Linha Pro;Online;927;467;0
+2026-09-14;Gabi Torres;Centro;Linha Pro;Loja;1188;551;0
+2026-09-14;Fábio Nunes;Norte;Linha Plus;Telefone;452;277;0
+2026-09-14;Ana Prado;Centro;Serviço de Instalação;Telefone;249;146;0
+2026-09-14;Fábio Nunes;Centro;Linha Essencial;Telefone;191;101;0
+2026-09-14;Hugo Pires;Oeste;Linha Pro;Telefone;1061;619;0
+2026-09-14;Ana Prado;Centro;Linha Essencial;Representante;239;129;1
+2026-09-14;Fábio Nunes;Norte;Linha Plus;Online;563;288;0
+2026-09-14;Diego Faria;Leste;Serviço de Instalação;Online;237;108;0
+2026-09-14;Fábio Nunes;Sul;Serviço de Instalação;Loja;305;140;0
+2026-09-14;Fábio Nunes;Sul;Linha Essencial;Telefone;226;130;1
+2026-09-14;Diego Faria;Leste;Linha Essencial;Online;219;134;0
+2026-09-14;Hugo Pires;Sul;Linha Plus;Representante;387;220;0
+2026-09-15;Gabi Torres;Leste;Linha Plus;Loja;570;297;0
+2026-09-15;Diego Faria;Norte;Linha Pro;Online;1179;663;1
+2026-09-15;Ana Prado;Centro;Linha Essencial;Online;243;123;1
+2026-09-15;Diego Faria;Oeste;Serviço de Instalação;Online;238;139;1
+2026-09-15;Diego Faria;Norte;Linha Essencial;Online;238;152;0
+2026-09-15;Ana Prado;Norte;Linha Essencial;Telefone;204;120;1
+2026-09-15;Ana Prado;Norte;Linha Plus;Loja;572;318;0
+2026-09-15;Carla Dias;Leste;Linha Essencial;Representante;200;103;0
+2026-09-15;Hugo Pires;Norte;Serviço de Instalação;Loja;266;140;1
+2026-09-15;Ana Prado;Sul;Serviço de Instalação;Loja;341;164;1
+2026-09-15;Carla Dias;Sul;Linha Essencial;Representante;184;96;0
+2026-09-15;Carla Dias;Leste;Linha Essencial;Loja;237;107;0
+2026-09-15;Carla Dias;Norte;Linha Essencial;Online;242;127;1
+2026-09-15;Diego Faria;Leste;Linha Essencial;Telefone;221;116;0
+2026-09-15;Bruno Leal;Leste;Serviço de Instalação;Online;232;126;0
+2026-09-15;Diego Faria;Sul;Linha Pro;Loja;1014;637;0
+2026-09-15;Gabi Torres;Centro;Linha Plus;Representante;489;262;0
+2026-09-15;Hugo Pires;Sul;Linha Essencial;Telefone;184;93;0
+2026-09-15;Hugo Pires;Sul;Linha Plus;Telefone;522;240;0
+2026-09-15;Hugo Pires;Leste;Linha Essencial;Loja;155;94;1
+2026-09-15;Fábio Nunes;Norte;Assinatura Anual;Representante;1025;616;1
+2026-09-16;Gabi Torres;Leste;Linha Pro;Loja;1050;526;0
+2026-09-16;Bruno Leal;Norte;Serviço de Instalação;Online;258;159;1
+2026-09-16;Gabi Torres;Norte;Linha Essencial;Telefone;161;93;0
+2026-09-16;Hugo Pires;Centro;Linha Pro;Online;1060;636;0
+2026-09-16;Carla Dias;Leste;Linha Pro;Representante;931;501;0
+2026-09-16;Carla Dias;Leste;Linha Essencial;Online;202;124;1
+2026-09-16;Gabi Torres;Centro;Linha Pro;Online;1172;564;0
+2026-09-16;Elisa Rocha;Centro;Linha Essencial;Representante;173;80;0
+2026-09-16;Bruno Leal;Sul;Serviço de Instalação;Loja;234;143;0
+2026-09-16;Ana Prado;Centro;Serviço de Instalação;Representante;330;192;0
+2026-09-16;Diego Faria;Sul;Linha Plus;Representante;519;336;0
+2026-09-16;Bruno Leal;Oeste;Linha Plus;Loja;522;308;0
+2026-09-16;Elisa Rocha;Centro;Linha Pro;Loja;782;506;0
+2026-09-16;Gabi Torres;Oeste;Assinatura Anual;Loja;1257;736;1
+2026-09-16;Bruno Leal;Norte;Linha Essencial;Online;176;80;0
+2026-09-16;Carla Dias;Leste;Linha Pro;Telefone;1094;556;0
+2026-09-16;Gabi Torres;Oeste;Linha Essencial;Online;231;127;0
+2026-09-16;Diego Faria;Sul;Linha Pro;Loja;840;544;0
+2026-09-16;Diego Faria;Norte;Linha Pro;Loja;771;462;1
+2026-09-16;Carla Dias;Norte;Serviço de Instalação;Telefone;263;157;1
+2026-09-16;Carla Dias;Oeste;Assinatura Anual;Online;1358;861;1
+2026-09-17;Bruno Leal;Norte;Linha Essencial;Loja;182;85;1
+2026-09-17;Diego Faria;Sul;Linha Pro;Online;905;438;0
+2026-09-17;Carla Dias;Centro;Linha Pro;Representante;1074;645;0
+2026-09-17;Diego Faria;Leste;Linha Essencial;Representante;239;117;0
+2026-09-17;Carla Dias;Sul;Linha Plus;Loja;362;205;0
+2026-09-17;Elisa Rocha;Norte;Linha Pro;Online;753;386;0
+2026-09-17;Elisa Rocha;Norte;Linha Plus;Loja;413;194;1
+2026-09-17;Carla Dias;Oeste;Linha Plus;Loja;376;197;0
+2026-09-17;Carla Dias;Norte;Linha Essencial;Loja;176;84;0
+2026-09-17;Carla Dias;Leste;Assinatura Anual;Loja;1236;649;1
+2026-09-17;Bruno Leal;Leste;Linha Pro;Online;1044;493;0
+2026-09-17;Gabi Torres;Sul;Linha Essencial;Representante;213;107;1
+2026-09-17;Ana Prado;Oeste;Linha Essencial;Loja;247;122;1
+2026-09-17;Diego Faria;Sul;Linha Essencial;Loja;175;104;0
+2026-09-17;Gabi Torres;Oeste;Assinatura Anual;Loja;1544;904;0
+2026-09-17;Bruno Leal;Leste;Linha Essencial;Loja;193;113;0
+2026-09-17;Bruno Leal;Sul;Linha Plus;Loja;459;232;0
+2026-09-17;Bruno Leal;Centro;Linha Essencial;Online;191;117;0
+2026-09-17;Carla Dias;Centro;Linha Essencial;Loja;199;104;0
+2026-09-17;Fábio Nunes;Oeste;Linha Pro;Online;1196;680;1
+2026-09-17;Ana Prado;Sul;Linha Essencial;Telefone;172;96;0
+2026-09-18;Ana Prado;Leste;Serviço de Instalação;Loja;269;134;0
+2026-09-18;Ana Prado;Norte;Assinatura Anual;Telefone;1255;620;0
+2026-09-18;Carla Dias;Sul;Linha Plus;Telefone;409;252;0
+2026-09-18;Diego Faria;Leste;Serviço de Instalação;Loja;313;149;0
+2026-09-18;Ana Prado;Leste;Linha Pro;Online;1197;573;0
+2026-09-18;Diego Faria;Sul;Linha Pro;Loja;1053;668;0
+2026-09-18;Ana Prado;Centro;Assinatura Anual;Loja;1554;731;1
+2026-09-18;Carla Dias;Oeste;Linha Pro;Online;919;571;0
+2026-09-18;Hugo Pires;Centro;Assinatura Anual;Online;1120;661;1
+2026-09-18;Ana Prado;Oeste;Linha Essencial;Representante;219;100;0
+2026-09-18;Hugo Pires;Centro;Serviço de Instalação;Loja;267;153;0
+2026-09-18;Carla Dias;Sul;Linha Essencial;Online;231;140;0
+2026-09-18;Diego Faria;Oeste;Assinatura Anual;Representante;1460;727;0
+2026-09-18;Ana Prado;Leste;Linha Pro;Representante;836;389;1
+2026-09-18;Diego Faria;Sul;Linha Plus;Online;369;185;1
+2026-09-18;Fábio Nunes;Oeste;Linha Essencial;Loja;189;95;0
+2026-09-18;Elisa Rocha;Centro;Linha Essencial;Online;175;93;0
+2026-09-18;Diego Faria;Leste;Serviço de Instalação;Telefone;345;158;0
+2026-09-18;Bruno Leal;Oeste;Linha Essencial;Online;234;114;0
+2026-09-18;Ana Prado;Norte;Linha Pro;Loja;976;504;0
+2026-09-18;Bruno Leal;Oeste;Linha Pro;Online;819;397;1
+2026-09-18;Carla Dias;Centro;Linha Plus;Loja;409;240;1
+2026-09-19;Bruno Leal;Leste;Linha Plus;Loja;435;222;0
+2026-09-19;Fábio Nunes;Sul;Linha Pro;Loja;1179;592;0
+2026-09-19;Fábio Nunes;Sul;Serviço de Instalação;Loja;271;123;1
+2026-09-19;Gabi Torres;Norte;Linha Plus;Online;450;233;0
+2026-09-19;Gabi Torres;Leste;Linha Essencial;Representante;155;96;0
+2026-09-19;Hugo Pires;Leste;Linha Essencial;Loja;171;99;1
+2026-09-19;Gabi Torres;Leste;Linha Essencial;Online;213;131;0
+2026-09-19;Diego Faria;Norte;Linha Plus;Loja;413;219;0
+2026-09-19;Carla Dias;Oeste;Linha Essencial;Telefone;194;114;1
+2026-09-19;Bruno Leal;Sul;Linha Essencial;Representante;218;109;1
+2026-09-19;Ana Prado;Sul;Serviço de Instalação;Representante;337;190;0
+2026-09-19;Carla Dias;Centro;Linha Essencial;Loja;167;82;0
+2026-09-19;Gabi Torres;Sul;Linha Pro;Loja;1127;516;0
+2026-09-19;Bruno Leal;Sul;Linha Plus;Loja;424;214;0
+2026-09-19;Ana Prado;Sul;Linha Plus;Loja;558;297;0
+2026-09-19;Carla Dias;Norte;Linha Essencial;Online;199;102;0
+2026-09-19;Elisa Rocha;Centro;Assinatura Anual;Online;1284;761;1
+2026-09-19;Fábio Nunes;Leste;Serviço de Instalação;Telefone;301;180;0
+2026-09-19;Elisa Rocha;Centro;Linha Essencial;Online;204;124;1
+2026-09-19;Hugo Pires;Norte;Serviço de Instalação;Online;354;215;0
+2026-09-19;Diego Faria;Sul;Linha Essencial;Loja;203;111;0
+2026-09-20;Hugo Pires;Norte;Linha Essencial;Online;239;109;0
+2026-09-20;Carla Dias;Leste;Linha Pro;Loja;812;506;0
+2026-09-20;Hugo Pires;Sul;Linha Essencial;Representante;244;152;0
+2026-09-20;Carla Dias;Leste;Serviço de Instalação;Online;313;158;0
+2026-09-20;Diego Faria;Sul;Linha Plus;Loja;408;234;1
+2026-09-20;Ana Prado;Leste;Linha Pro;Representante;956;450;0
+2026-09-20;Fábio Nunes;Sul;Linha Essencial;Loja;172;105;0
+2026-09-20;Hugo Pires;Sul;Linha Essencial;Loja;240;137;0
+2026-09-20;Hugo Pires;Norte;Linha Essencial;Online;226;121;0
+2026-09-20;Ana Prado;Leste;Linha Pro;Online;989;599;0
+2026-09-20;Diego Faria;Sul;Linha Essencial;Representante;206;104;0
+2026-09-20;Gabi Torres;Sul;Linha Plus;Online;557;259;0
+2026-09-20;Hugo Pires;Oeste;Linha Pro;Loja;1072;597;1
+2026-09-20;Elisa Rocha;Centro;Linha Essencial;Online;168;87;0
+2026-09-20;Hugo Pires;Leste;Assinatura Anual;Loja;1038;494;0
+2026-09-20;Ana Prado;Centro;Linha Pro;Telefone;883;535;0
+2026-09-20;Gabi Torres;Sul;Linha Plus;Telefone;474;252;1
+2026-09-20;Diego Faria;Oeste;Linha Essencial;Telefone;247;156;0
+2026-09-20;Gabi Torres;Sul;Linha Essencial;Telefone;182;99;0
+2026-09-20;Bruno Leal;Leste;Linha Pro;Loja;1163;571;1
+2026-09-20;Diego Faria;Centro;Linha Pro;Online;1127;617;0
+2026-09-21;Bruno Leal;Sul;Linha Essencial;Loja;163;81;0
+2026-09-21;Ana Prado;Centro;Linha Essencial;Telefone;194;101;0
+2026-09-21;Gabi Torres;Centro;Linha Plus;Online;545;260;1
+2026-09-21;Diego Faria;Leste;Linha Plus;Online;426;219;0
+2026-09-21;Bruno Leal;Sul;Serviço de Instalação;Loja;294;164;1
+2026-09-21;Ana Prado;Sul;Assinatura Anual;Loja;1222;716;1
+2026-09-21;Diego Faria;Centro;Linha Essencial;Online;162;91;0
+2026-09-21;Carla Dias;Norte;Assinatura Anual;Representante;1290;741;0
+2026-09-21;Fábio Nunes;Leste;Linha Plus;Loja;422;251;0
+2026-09-21;Bruno Leal;Leste;Linha Essencial;Loja;247;149;0
+2026-09-21;Ana Prado;Sul;Linha Essencial;Online;215;123;1
+2026-09-21;Fábio Nunes;Centro;Linha Essencial;Online;232;113;0
+2026-09-21;Diego Faria;Sul;Linha Essencial;Online;168;106;1
+2026-09-21;Bruno Leal;Sul;Linha Pro;Online;1031;478;1
+2026-09-21;Bruno Leal;Oeste;Linha Essencial;Telefone;159;97;0
+2026-09-21;Fábio Nunes;Centro;Linha Pro;Representante;928;576;0
+2026-09-21;Diego Faria;Norte;Linha Essencial;Telefone;153;84;0
+2026-09-21;Bruno Leal;Oeste;Linha Plus;Telefone;471;288;1
+2026-09-21;Diego Faria;Oeste;Linha Pro;Loja;849;410;0
+2026-09-21;Diego Faria;Norte;Linha Pro;Representante;954;441;0
+2026-09-21;Ana Prado;Oeste;Linha Essencial;Representante;226;111;0
+2026-09-21;Bruno Leal;Centro;Linha Pro;Telefone;1041;591;0
+2026-09-22;Diego Faria;Leste;Serviço de Instalação;Loja;249;130;0
+2026-09-22;Bruno Leal;Sul;Assinatura Anual;Telefone;1207;681;0
+2026-09-22;Bruno Leal;Sul;Serviço de Instalação;Representante;357;208;0
+2026-09-22;Diego Faria;Sul;Linha Essencial;Loja;239;128;1
+2026-09-22;Elisa Rocha;Centro;Linha Pro;Representante;856;423;1
+2026-09-22;Hugo Pires;Sul;Linha Essencial;Representante;232;123;0
+2026-09-22;Carla Dias;Norte;Linha Essencial;Telefone;194;123;1
+2026-09-22;Fábio Nunes;Leste;Serviço de Instalação;Online;238;144;0
+2026-09-22;Hugo Pires;Sul;Linha Plus;Online;451;275;0
+2026-09-22;Fábio Nunes;Oeste;Linha Plus;Online;362;210;1
+2026-09-22;Elisa Rocha;Sul;Linha Plus;Representante;386;209;1
+2026-09-22;Fábio Nunes;Centro;Serviço de Instalação;Online;230;137;0
+2026-09-22;Bruno Leal;Sul;Serviço de Instalação;Online;230;134;0
+2026-09-22;Carla Dias;Centro;Serviço de Instalação;Loja;272;124;0
+2026-09-22;Fábio Nunes;Sul;Linha Pro;Representante;1001;527;0
+2026-09-22;Elisa Rocha;Norte;Linha Plus;Telefone;388;204;1
+2026-09-22;Elisa Rocha;Leste;Linha Plus;Telefone;472;280;0
+2026-09-22;Hugo Pires;Sul;Linha Pro;Online;974;521;1
+2026-09-22;Elisa Rocha;Sul;Linha Pro;Representante;956;535;1
+2026-09-22;Fábio Nunes;Sul;Linha Essencial;Loja;200;119;0
+2026-09-22;Gabi Torres;Sul;Linha Plus;Online;410;229;1
+2026-09-23;Gabi Torres;Oeste;Linha Plus;Representante;445;204;1
+2026-09-23;Elisa Rocha;Leste;Serviço de Instalação;Online;317;158;0
+2026-09-23;Ana Prado;Centro;Linha Pro;Representante;853;469;0
+2026-09-23;Carla Dias;Sul;Linha Essencial;Online;217;118;0
+2026-09-23;Fábio Nunes;Centro;Linha Plus;Telefone;460;298;0
+2026-09-23;Hugo Pires;Leste;Linha Plus;Representante;447;206;0
+2026-09-23;Carla Dias;Leste;Linha Plus;Loja;373;223;1
+2026-09-23;Fábio Nunes;Sul;Serviço de Instalação;Telefone;307;197;0
+2026-09-23;Elisa Rocha;Oeste;Linha Plus;Representante;455;260;0
+2026-09-23;Elisa Rocha;Norte;Linha Pro;Loja;1231;731;0
+2026-09-23;Elisa Rocha;Leste;Assinatura Anual;Loja;1117;530;0
+2026-09-23;Diego Faria;Norte;Serviço de Instalação;Telefone;358;229;0
+2026-09-23;Ana Prado;Norte;Serviço de Instalação;Loja;271;169;1
+2026-09-23;Fábio Nunes;Centro;Linha Pro;Loja;972;539;0
+2026-09-23;Bruno Leal;Norte;Assinatura Anual;Representante;1308;806;0
+2026-09-23;Bruno Leal;Sul;Linha Pro;Representante;1038;598;0
+2026-09-23;Elisa Rocha;Sul;Linha Essencial;Telefone;195;97;1
+2026-09-23;Fábio Nunes;Sul;Linha Pro;Online;823;521;0
+2026-09-23;Fábio Nunes;Oeste;Linha Essencial;Loja;163;82;1
+2026-09-23;Diego Faria;Centro;Linha Pro;Representante;769;381;0
+2026-09-23;Bruno Leal;Sul;Linha Pro;Telefone;915;501;0
+2026-09-24;Hugo Pires;Norte;Linha Pro;Representante;1016;607;0
+2026-09-24;Ana Prado;Centro;Linha Essencial;Representante;191;98;1
+2026-09-24;Elisa Rocha;Oeste;Serviço de Instalação;Representante;277;160;0
+2026-09-24;Fábio Nunes;Norte;Linha Plus;Loja;362;212;0
+2026-09-24;Diego Faria;Norte;Serviço de Instalação;Telefone;302;186;0
+2026-09-24;Diego Faria;Leste;Linha Plus;Loja;576;337;0
+2026-09-24;Hugo Pires;Sul;Linha Plus;Telefone;542;321;0
+2026-09-24;Diego Faria;Sul;Serviço de Instalação;Loja;268;167;0
+2026-09-24;Bruno Leal;Oeste;Linha Pro;Loja;1040;635;0
+2026-09-24;Carla Dias;Oeste;Linha Essencial;Loja;198;122;1
+2026-09-24;Bruno Leal;Norte;Serviço de Instalação;Loja;359;226;0
+2026-09-24;Bruno Leal;Norte;Serviço de Instalação;Online;256;140;1
+2026-09-24;Diego Faria;Centro;Linha Essencial;Representante;211;106;0
+2026-09-24;Elisa Rocha;Centro;Linha Essencial;Online;182;113;1
+2026-09-24;Gabi Torres;Sul;Linha Plus;Telefone;554;347;0
+2026-09-24;Elisa Rocha;Centro;Linha Plus;Online;475;233;1
+2026-09-24;Hugo Pires;Sul;Serviço de Instalação;Online;341;197;1
+2026-09-24;Elisa Rocha;Centro;Linha Pro;Loja;908;557;1
+2026-09-24;Carla Dias;Sul;Linha Essencial;Loja;189;97;0
+2026-09-24;Hugo Pires;Sul;Linha Plus;Representante;519;294;0
+2026-09-24;Carla Dias;Leste;Linha Essencial;Loja;213;127;1
+2026-09-24;Gabi Torres;Centro;Serviço de Instalação;Loja;312;143;0
+2026-09-25;Gabi Torres;Leste;Assinatura Anual;Representante;1422;711;0
+2026-09-25;Hugo Pires;Norte;Assinatura Anual;Telefone;1358;841;0
+2026-09-25;Bruno Leal;Centro;Linha Plus;Representante;424;274;0
+2026-09-25;Carla Dias;Norte;Assinatura Anual;Loja;1523;745;0
+2026-09-25;Fábio Nunes;Centro;Linha Plus;Representante;371;226;0
+2026-09-25;Hugo Pires;Sul;Linha Plus;Telefone;554;286;0
+2026-09-25;Carla Dias;Leste;Linha Essencial;Representante;222;134;0
+2026-09-25;Bruno Leal;Sul;Linha Essencial;Loja;239;134;0
+2026-09-25;Diego Faria;Leste;Linha Pro;Loja;906;425;1
+2026-09-25;Hugo Pires;Centro;Linha Essencial;Representante;158;81;0
+2026-09-25;Carla Dias;Sul;Linha Pro;Online;1072;548;0
+2026-09-25;Gabi Torres;Sul;Linha Essencial;Online;204;132;0
+2026-09-25;Ana Prado;Sul;Assinatura Anual;Telefone;1605;985;0
+2026-09-25;Carla Dias;Leste;Serviço de Instalação;Loja;223;106;1
+2026-09-25;Ana Prado;Centro;Linha Essencial;Representante;202;115;0
+2026-09-25;Fábio Nunes;Norte;Linha Essencial;Loja;222;126;1
+2026-09-25;Diego Faria;Centro;Linha Plus;Online;405;213;0
+2026-09-25;Hugo Pires;Leste;Linha Essencial;Loja;184;83;0
+2026-09-25;Carla Dias;Sul;Serviço de Instalação;Loja;305;167;1
+2026-09-25;Ana Prado;Leste;Linha Essencial;Online;227;110;1
+2026-09-25;Ana Prado;Sul;Linha Essencial;Representante;227;128;0
+2026-09-26;Fábio Nunes;Centro;Linha Essencial;Loja;243;123;0
+2026-09-26;Ana Prado;Leste;Serviço de Instalação;Loja;261;161;1
+2026-09-26;Fábio Nunes;Leste;Linha Essencial;Telefone;226;123;0
+2026-09-26;Diego Faria;Oeste;Linha Essencial;Loja;190;100;0
+2026-09-26;Hugo Pires;Centro;Linha Essencial;Loja;168;85;0
+2026-09-26;Bruno Leal;Leste;Linha Pro;Online;1030;467;0
+2026-09-26;Hugo Pires;Centro;Linha Plus;Telefone;471;296;0
+2026-09-26;Ana Prado;Leste;Linha Pro;Online;810;394;0
+2026-09-26;Ana Prado;Leste;Linha Essencial;Loja;173;108;0
+2026-09-26;Elisa Rocha;Norte;Linha Pro;Online;819;473;1
+2026-09-26;Fábio Nunes;Oeste;Linha Plus;Online;522;333;0
+2026-09-26;Elisa Rocha;Oeste;Serviço de Instalação;Representante;237;129;0
+2026-09-26;Diego Faria;Centro;Linha Plus;Online;401;252;1
+2026-09-26;Bruno Leal;Norte;Linha Plus;Telefone;474;216;0
+2026-09-26;Fábio Nunes;Sul;Linha Plus;Loja;486;224;1
+2026-09-26;Hugo Pires;Sul;Linha Plus;Representante;427;232;0
+2026-09-26;Ana Prado;Norte;Linha Plus;Loja;437;229;0
+2026-09-26;Gabi Torres;Leste;Linha Plus;Representante;442;276;0
+2026-09-26;Elisa Rocha;Leste;Linha Essencial;Loja;235;122;0
+2026-09-26;Hugo Pires;Sul;Linha Pro;Telefone;1067;608;0
+2026-09-26;Bruno Leal;Centro;Serviço de Instalação;Representante;335;216;1
+2026-09-27;Ana Prado;Centro;Linha Pro;Representante;1010;551;0
+2026-09-27;Carla Dias;Norte;Linha Pro;Representante;978;549;0
+2026-09-27;Bruno Leal;Centro;Linha Pro;Online;1175;759;0
+2026-09-27;Ana Prado;Centro;Linha Essencial;Loja;195;101;0
+2026-09-27;Carla Dias;Leste;Linha Plus;Telefone;379;185;0
+2026-09-27;Elisa Rocha;Leste;Assinatura Anual;Online;1390;675;0
+2026-09-27;Carla Dias;Leste;Assinatura Anual;Online;1611;907;0
+2026-09-27;Carla Dias;Leste;Linha Plus;Online;570;299;1
+2026-09-27;Hugo Pires;Norte;Linha Essencial;Telefone;181;91;0
+2026-09-27;Diego Faria;Sul;Linha Plus;Online;456;290;0
+2026-09-27;Hugo Pires;Centro;Linha Essencial;Representante;190;96;0
+2026-09-27;Diego Faria;Norte;Linha Essencial;Loja;225;136;0
+2026-09-27;Diego Faria;Centro;Linha Plus;Loja;490;310;0
+2026-09-27;Elisa Rocha;Sul;Serviço de Instalação;Representante;254;118;1
+2026-09-27;Elisa Rocha;Norte;Linha Pro;Loja;827;521;0
+2026-09-27;Carla Dias;Leste;Linha Pro;Telefone;1238;734;0
+2026-09-27;Carla Dias;Sul;Linha Plus;Loja;539;348;1
+2026-09-27;Ana Prado;Norte;Linha Essencial;Representante;227;116;0
+2026-09-27;Elisa Rocha;Sul;Assinatura Anual;Loja;1204;658;1
+2026-09-27;Elisa Rocha;Sul;Linha Pro;Online;1230;759;1
+2026-09-27;Diego Faria;Leste;Linha Pro;Loja;1043;657;0
+2026-09-27;Gabi Torres;Oeste;Linha Pro;Loja;935;565;0
+2026-09-28;Ana Prado;Leste;Serviço de Instalação;Online;248;131;0
+2026-09-28;Hugo Pires;Leste;Linha Essencial;Representante;193;116;1
+2026-09-28;Hugo Pires;Sul;Assinatura Anual;Loja;1569;727;0
+2026-09-28;Hugo Pires;Leste;Linha Essencial;Loja;198;96;0
+2026-09-28;Fábio Nunes;Sul;Serviço de Instalação;Online;318;186;1
+2026-09-28;Fábio Nunes;Norte;Linha Plus;Loja;513;244;0
+2026-09-28;Diego Faria;Sul;Serviço de Instalação;Representante;227;103;0
+2026-09-28;Fábio Nunes;Leste;Linha Pro;Online;952;473;0
+2026-09-28;Fábio Nunes;Centro;Linha Essencial;Telefone;157;74;1
+2026-09-28;Carla Dias;Sul;Serviço de Instalação;Representante;345;211;0
+2026-09-28;Gabi Torres;Norte;Linha Essencial;Representante;208;105;0
+2026-09-28;Carla Dias;Sul;Serviço de Instalação;Loja;287;168;0
+2026-09-28;Hugo Pires;Leste;Serviço de Instalação;Representante;359;178;1
+2026-09-28;Diego Faria;Centro;Linha Plus;Telefone;466;274;0
+2026-09-28;Ana Prado;Sul;Linha Pro;Representante;771;379;0
+2026-09-28;Hugo Pires;Centro;Assinatura Anual;Online;1070;612;0
+2026-09-28;Diego Faria;Centro;Linha Essencial;Loja;217;105;0
+2026-09-28;Gabi Torres;Leste;Serviço de Instalação;Representante;355;163;0
+2026-09-28;Elisa Rocha;Leste;Linha Essencial;Loja;168;95;0
+2026-09-28;Ana Prado;Norte;Linha Plus;Loja;365;185;0
+2026-09-28;Ana Prado;Norte;Linha Essencial;Representante;235;152;1
+2026-09-29;Gabi Torres;Oeste;Linha Plus;Loja;531;341;1
+2026-09-29;Bruno Leal;Centro;Linha Plus;Loja;411;252;0
+2026-09-29;Fábio Nunes;Oeste;Linha Plus;Loja;367;193;1
+2026-09-29;Ana Prado;Norte;Linha Pro;Telefone;803;486;1
+2026-09-29;Ana Prado;Sul;Linha Essencial;Online;237;124;0
+2026-09-29;Carla Dias;Leste;Linha Plus;Online;457;235;0
+2026-09-29;Hugo Pires;Leste;Linha Plus;Loja;550;248;0
+2026-09-29;Hugo Pires;Oeste;Assinatura Anual;Online;1191;595;1
+2026-09-29;Hugo Pires;Leste;Linha Essencial;Online;244;130;0
+2026-09-29;Carla Dias;Oeste;Linha Plus;Online;433;270;0
+2026-09-29;Diego Faria;Leste;Linha Pro;Telefone;1003;617;0
+2026-09-29;Ana Prado;Sul;Linha Essencial;Loja;196;119;0
+2026-09-29;Hugo Pires;Oeste;Linha Essencial;Online;237;117;1
+2026-09-29;Bruno Leal;Centro;Linha Plus;Online;366;173;1
+2026-09-29;Carla Dias;Sul;Assinatura Anual;Representante;1171;747;1
+2026-09-29;Bruno Leal;Leste;Linha Plus;Loja;515;289;1
+2026-09-29;Gabi Torres;Leste;Linha Plus;Telefone;560;341;0
+2026-09-29;Ana Prado;Norte;Linha Plus;Representante;385;200;0
+2026-09-29;Bruno Leal;Norte;Linha Essencial;Online;163;82;0
+2026-09-29;Hugo Pires;Sul;Linha Plus;Telefone;456;253;0
+2026-09-29;Ana Prado;Sul;Linha Pro;Loja;837;476;1
+2026-09-30;Bruno Leal;Oeste;Assinatura Anual;Representante;1303;793;0
+2026-09-30;Ana Prado;Centro;Linha Essencial;Loja;240;142;1
+2026-09-30;Hugo Pires;Sul;Linha Essencial;Loja;170;107;0
+2026-09-30;Ana Prado;Sul;Linha Plus;Online;371;220;1
+2026-09-30;Gabi Torres;Leste;Linha Plus;Loja;415;261;0
+2026-09-30;Carla Dias;Oeste;Linha Plus;Representante;430;246;1
+2026-09-30;Bruno Leal;Norte;Serviço de Instalação;Online;300;138;0
+2026-09-30;Ana Prado;Sul;Linha Essencial;Representante;228;103;0
+2026-09-30;Diego Faria;Norte;Linha Plus;Representante;419;258;0
+2026-09-30;Carla Dias;Leste;Linha Essencial;Loja;158;97;1
+2026-09-30;Ana Prado;Centro;Linha Pro;Representante;1238;658;0
+2026-09-30;Fábio Nunes;Oeste;Linha Plus;Loja;562;315;1
+2026-09-30;Bruno Leal;Norte;Linha Essencial;Online;195;89;0
+2026-09-30;Elisa Rocha;Norte;Linha Plus;Representante;507;241;1
+2026-09-30;Ana Prado;Sul;Linha Plus;Online;487;237;1
+2026-09-30;Hugo Pires;Leste;Linha Plus;Online;508;329;0
+2026-09-30;Elisa Rocha;Sul;Assinatura Anual;Telefone;1440;912;1
+2026-09-30;Hugo Pires;Sul;Linha Essencial;Loja;242;114;1
+2026-09-30;Diego Faria;Sul;Linha Pro;Telefone;950;585;0
+2026-09-30;Diego Faria;Norte;Linha Plus;Loja;415;189;0
+2026-09-30;Ana Prado;Leste;Linha Pro;Representante;766;484;0
+2026-10-01;Elisa Rocha;Oeste;Linha Plus;Loja;487;252;1
+2026-10-01;Elisa Rocha;Centro;Linha Plus;Representante;585;376;1
+2026-10-01;Diego Faria;Oeste;Serviço de Instalação;Loja;356;169;1
+2026-10-01;Fábio Nunes;Sul;Linha Essencial;Online;207;134;1
+2026-10-01;Bruno Leal;Oeste;Serviço de Instalação;Representante;283;139;0
+2026-10-01;Fábio Nunes;Centro;Linha Essencial;Telefone;200;105;1
+2026-10-01;Carla Dias;Centro;Linha Essencial;Loja;190;111;0
+2026-10-01;Bruno Leal;Leste;Linha Essencial;Loja;175;94;0
+2026-10-01;Bruno Leal;Centro;Linha Pro;Online;879;441;0
+2026-10-01;Elisa Rocha;Centro;Serviço de Instalação;Loja;269;171;0
+2026-10-01;Fábio Nunes;Sul;Linha Essencial;Telefone;198;110;1
+2026-10-01;Bruno Leal;Oeste;Linha Plus;Telefone;507;283;0
+2026-10-01;Bruno Leal;Norte;Assinatura Anual;Online;1598;981;1
+2026-10-01;Fábio Nunes;Centro;Linha Essencial;Telefone;189;97;0
+2026-10-01;Diego Faria;Sul;Linha Plus;Online;394;202;0
+2026-10-01;Ana Prado;Leste;Linha Essencial;Loja;194;106;0
+2026-10-01;Bruno Leal;Sul;Assinatura Anual;Online;1329;790;0
+2026-10-01;Bruno Leal;Oeste;Linha Plus;Loja;469;267;0
+2026-10-01;Fábio Nunes;Centro;Linha Plus;Representante;387;209;0
+2026-10-01;Hugo Pires;Norte;Linha Essencial;Online;159;88;0
+2026-10-01;Bruno Leal;Centro;Serviço de Instalação;Online;278;170;0
+2026-10-01;Diego Faria;Norte;Serviço de Instalação;Loja;226;122;0
+2026-10-02;Elisa Rocha;Centro;Linha Essencial;Online;161;97;0
+2026-10-02;Ana Prado;Oeste;Linha Plus;Telefone;510;291;1
+2026-10-02;Hugo Pires;Norte;Assinatura Anual;Online;1675;821;0
+2026-10-02;Hugo Pires;Norte;Linha Essencial;Loja;238;142;0
+2026-10-02;Bruno Leal;Leste;Linha Essencial;Online;243;144;1
+2026-10-02;Hugo Pires;Norte;Linha Pro;Telefone;836;481;0
+2026-10-02;Ana Prado;Centro;Linha Essencial;Online;167;90;0
+2026-10-02;Fábio Nunes;Oeste;Linha Essencial;Representante;181;83;0
+2026-10-02;Fábio Nunes;Oeste;Linha Essencial;Loja;157;72;1
+2026-10-02;Fábio Nunes;Centro;Serviço de Instalação;Online;293;185;0
+2026-10-02;Bruno Leal;Sul;Linha Essencial;Online;215;134;0
+2026-10-02;Hugo Pires;Sul;Linha Essencial;Loja;207;117;0
+2026-10-02;Diego Faria;Centro;Serviço de Instalação;Loja;260;161;1
+2026-10-02;Bruno Leal;Centro;Linha Essencial;Representante;207;111;0
+2026-10-02;Gabi Torres;Centro;Linha Essencial;Telefone;188;91;0
+2026-10-02;Bruno Leal;Oeste;Assinatura Anual;Loja;1153;672;1
+2026-10-02;Bruno Leal;Sul;Serviço de Instalação;Loja;359;202;0
+2026-10-02;Ana Prado;Sul;Linha Plus;Representante;409;243;0
+2026-10-02;Gabi Torres;Norte;Linha Essencial;Loja;174;102;0
+2026-10-02;Carla Dias;Leste;Linha Plus;Representante;400;201;0
+2026-10-02;Hugo Pires;Leste;Assinatura Anual;Loja;1539;795;0
+2026-10-03;Ana Prado;Oeste;Serviço de Instalação;Online;336;217;1
+2026-10-03;Elisa Rocha;Leste;Linha Essencial;Telefone;171;79;0
+2026-10-03;Elisa Rocha;Centro;Linha Pro;Loja;1157;605;0
+2026-10-03;Ana Prado;Oeste;Linha Plus;Telefone;531;248;0
+2026-10-03;Bruno Leal;Leste;Serviço de Instalação;Online;275;143;0
+2026-10-03;Elisa Rocha;Centro;Serviço de Instalação;Loja;337;204;1
+2026-10-03;Ana Prado;Centro;Serviço de Instalação;Telefone;294;161;0
+2026-10-03;Ana Prado;Oeste;Linha Pro;Representante;1178;688;1
+2026-10-03;Bruno Leal;Oeste;Linha Plus;Representante;489;276;1
+2026-10-03;Fábio Nunes;Centro;Serviço de Instalação;Loja;226;131;0
+2026-10-03;Ana Prado;Sul;Linha Essencial;Telefone;220;100;0
+2026-10-03;Gabi Torres;Centro;Linha Essencial;Online;212;116;0
+2026-10-03;Elisa Rocha;Norte;Linha Plus;Loja;586;376;0
+2026-10-03;Gabi Torres;Leste;Linha Essencial;Loja;173;109;0
+2026-10-03;Gabi Torres;Sul;Linha Essencial;Loja;187;99;1
+2026-10-03;Hugo Pires;Leste;Linha Essencial;Online;206;127;1
+2026-10-03;Ana Prado;Centro;Linha Pro;Online;861;502;0
+2026-10-03;Bruno Leal;Leste;Linha Essencial;Loja;193;89;0
+2026-10-03;Fábio Nunes;Leste;Linha Essencial;Online;232;132;0
+2026-10-03;Hugo Pires;Oeste;Linha Essencial;Telefone;175;104;1
+2026-10-03;Carla Dias;Leste;Linha Essencial;Telefone;202;110;0
+2026-10-04;Gabi Torres;Leste;Serviço de Instalação;Representante;304;168;0
+2026-10-04;Hugo Pires;Oeste;Linha Essencial;Representante;203;110;0
+2026-10-04;Fábio Nunes;Sul;Serviço de Instalação;Loja;227;139;0
+2026-10-04;Elisa Rocha;Leste;Linha Essencial;Telefone;214;98;1
+2026-10-04;Fábio Nunes;Norte;Linha Essencial;Online;233;113;0
+2026-10-04;Bruno Leal;Centro;Linha Pro;Online;1232;670;1
+2026-10-04;Diego Faria;Oeste;Serviço de Instalação;Online;337;209;1
+2026-10-04;Elisa Rocha;Centro;Linha Essencial;Telefone;182;89;0
+2026-10-04;Ana Prado;Centro;Linha Essencial;Loja;164;80;1
+2026-10-04;Gabi Torres;Norte;Linha Essencial;Online;198;104;1
+2026-10-04;Gabi Torres;Sul;Linha Plus;Representante;553;263;0
+2026-10-04;Bruno Leal;Norte;Linha Pro;Loja;1086;648;0
+2026-10-04;Ana Prado;Oeste;Serviço de Instalação;Representante;339;202;0
+2026-10-04;Diego Faria;Sul;Serviço de Instalação;Online;285;143;0
+2026-10-04;Ana Prado;Leste;Linha Pro;Online;1189;536;1
+2026-10-04;Ana Prado;Leste;Linha Pro;Representante;780;506;0
+2026-10-04;Bruno Leal;Centro;Linha Pro;Loja;816;495;0
+2026-10-04;Ana Prado;Sul;Serviço de Instalação;Loja;348;192;0
+2026-10-04;Fábio Nunes;Leste;Assinatura Anual;Loja;1051;509;1
+2026-10-04;Bruno Leal;Leste;Linha Pro;Online;828;473;1
+2026-10-04;Bruno Leal;Centro;Linha Plus;Online;536;305;0
+2026-10-04;Ana Prado;Norte;Serviço de Instalação;Loja;319;157;0
+2026-10-05;Fábio Nunes;Centro;Linha Essencial;Online;198;102;0
+2026-10-05;Carla Dias;Sul;Linha Pro;Telefone;972;564;1
+2026-10-05;Gabi Torres;Sul;Linha Essencial;Online;171;77;0
+2026-10-05;Ana Prado;Sul;Linha Essencial;Loja;204;110;0
+2026-10-05;Bruno Leal;Centro;Serviço de Instalação;Telefone;295;170;0
+2026-10-05;Hugo Pires;Norte;Linha Essencial;Telefone;209;134;0
+2026-10-05;Gabi Torres;Centro;Linha Essencial;Loja;240;118;0
+2026-10-05;Ana Prado;Centro;Linha Pro;Online;1016;488;0
+2026-10-05;Gabi Torres;Oeste;Serviço de Instalação;Online;248;157;1
+2026-10-05;Fábio Nunes;Leste;Linha Essencial;Online;218;123;0
+2026-10-05;Gabi Torres;Oeste;Linha Pro;Online;984;471;1
+2026-10-05;Fábio Nunes;Leste;Linha Plus;Loja;558;321;1
+2026-10-05;Gabi Torres;Oeste;Linha Plus;Representante;463;248;0
+2026-10-05;Hugo Pires;Oeste;Linha Essencial;Online;245;113;0
+2026-10-05;Bruno Leal;Leste;Linha Plus;Telefone;443;218;0
+2026-10-05;Carla Dias;Leste;Linha Essencial;Representante;205;106;0
+2026-10-05;Carla Dias;Sul;Linha Plus;Loja;439;242;0
+2026-10-05;Bruno Leal;Leste;Linha Essencial;Telefone;224;132;0
+2026-10-05;Ana Prado;Centro;Linha Pro;Online;1015;476;0
+2026-10-05;Hugo Pires;Norte;Linha Essencial;Online;157;72;0
+2026-10-05;Gabi Torres;Oeste;Linha Pro;Loja;1069;606;0
+2026-10-06;Hugo Pires;Oeste;Linha Plus;Representante;473;304;0
+2026-10-06;Carla Dias;Norte;Serviço de Instalação;Telefone;285;151;0
+2026-10-06;Fábio Nunes;Sul;Linha Plus;Online;476;289;1
+2026-10-06;Carla Dias;Sul;Linha Essencial;Online;179;89;0
+2026-10-06;Ana Prado;Centro;Linha Pro;Online;940;580;1
+2026-10-06;Carla Dias;Centro;Linha Pro;Online;891;555;0
+2026-10-06;Gabi Torres;Centro;Linha Pro;Online;1040;471;0
+2026-10-06;Gabi Torres;Sul;Linha Essencial;Loja;165;88;0
+2026-10-06;Hugo Pires;Centro;Linha Plus;Loja;423;192;0
+2026-10-06;Ana Prado;Centro;Assinatura Anual;Loja;1162;623;0
+2026-10-06;Gabi Torres;Leste;Assinatura Anual;Representante;1396;787;0
+2026-10-06;Ana Prado;Norte;Linha Essencial;Loja;190;105;0
+2026-10-06;Ana Prado;Norte;Linha Essencial;Representante;199;95;0
+2026-10-06;Elisa Rocha;Leste;Linha Pro;Online;1064;604;0
+2026-10-06;Elisa Rocha;Sul;Linha Essencial;Online;243;121;1
+2026-10-06;Carla Dias;Norte;Linha Essencial;Telefone;188;119;0
+2026-10-06;Gabi Torres;Sul;Linha Plus;Loja;584;287;0
+2026-10-06;Diego Faria;Sul;Linha Plus;Online;514;237;1
+2026-10-06;Ana Prado;Centro;Linha Plus;Representante;581;327;0
+2026-10-06;Bruno Leal;Sul;Linha Plus;Loja;536;289;0
+2026-10-06;Hugo Pires;Centro;Linha Pro;Online;787;412;1
+2026-10-07;Gabi Torres;Centro;Linha Plus;Online;412;249;0
+2026-10-07;Fábio Nunes;Leste;Linha Pro;Telefone;1005;510;1
+2026-10-07;Diego Faria;Leste;Linha Essencial;Loja;214;117;0
+2026-10-07;Hugo Pires;Centro;Linha Pro;Representante;1186;740;1
+2026-10-07;Bruno Leal;Norte;Linha Plus;Loja;495;291;0
+2026-10-07;Fábio Nunes;Sul;Linha Essencial;Loja;221;141;0
+2026-10-07;Bruno Leal;Sul;Assinatura Anual;Online;1329;722;0
+2026-10-07;Elisa Rocha;Centro;Linha Essencial;Online;239;132;1
+2026-10-07;Gabi Torres;Norte;Assinatura Anual;Loja;1596;819;0
+2026-10-07;Elisa Rocha;Leste;Linha Essencial;Loja;221;136;0
+2026-10-07;Elisa Rocha;Leste;Linha Essencial;Loja;170;102;0
+2026-10-07;Carla Dias;Norte;Linha Plus;Telefone;521;250;0
+2026-10-07;Bruno Leal;Sul;Linha Plus;Telefone;411;222;0
+2026-10-07;Ana Prado;Oeste;Linha Pro;Online;814;417;1
+2026-10-07;Diego Faria;Norte;Linha Pro;Online;1047;496;1
+2026-10-07;Gabi Torres;Sul;Linha Plus;Telefone;379;200;0
+2026-10-07;Ana Prado;Centro;Linha Essencial;Loja;178;96;0
+2026-10-07;Ana Prado;Leste;Linha Essencial;Representante;229;105;1
+2026-10-07;Diego Faria;Sul;Assinatura Anual;Loja;1618;998;1
+2026-10-07;Fábio Nunes;Norte;Serviço de Instalação;Telefone;330;150;0
+2026-10-07;Ana Prado;Sul;Assinatura Anual;Online;1165;683;0
+2026-10-07;Carla Dias;Oeste;Linha Essencial;Online;163;77;1
+2026-10-08;Bruno Leal;Leste;Assinatura Anual;Telefone;1316;715;0
+2026-10-08;Carla Dias;Norte;Serviço de Instalação;Online;310;156;0
+2026-10-08;Diego Faria;Leste;Serviço de Instalação;Representante;347;198;1
+2026-10-08;Gabi Torres;Leste;Linha Pro;Telefone;1157;549;1
+2026-10-08;Carla Dias;Sul;Serviço de Instalação;Loja;348;202;1
+2026-10-08;Diego Faria;Sul;Serviço de Instalação;Online;334;164;0
+2026-10-08;Diego Faria;Leste;Linha Essencial;Loja;225;139;1
+2026-10-08;Hugo Pires;Sul;Serviço de Instalação;Representante;234;111;0
+2026-10-08;Carla Dias;Leste;Linha Plus;Online;544;344;0
+2026-10-08;Fábio Nunes;Leste;Linha Essencial;Online;205;116;0
+2026-10-08;Fábio Nunes;Oeste;Serviço de Instalação;Representante;343;181;0
+2026-10-08;Bruno Leal;Sul;Linha Essencial;Online;254;124;1
+2026-10-08;Gabi Torres;Sul;Linha Essencial;Loja;226;110;1
+2026-10-08;Gabi Torres;Centro;Linha Essencial;Representante;164;94;0
+2026-10-08;Elisa Rocha;Leste;Linha Pro;Representante;847;505;1
+2026-10-08;Gabi Torres;Leste;Assinatura Anual;Representante;1367;871;0
+2026-10-08;Hugo Pires;Sul;Linha Pro;Online;1110;509;1
+2026-10-08;Ana Prado;Centro;Serviço de Instalação;Telefone;310;154;0
+2026-10-08;Elisa Rocha;Sul;Linha Essencial;Telefone;177;105;1
+2026-10-08;Elisa Rocha;Leste;Linha Plus;Online;374;237;1
+2026-10-08;Ana Prado;Leste;Linha Plus;Loja;538;267;0
+2026-10-09;Diego Faria;Leste;Serviço de Instalação;Loja;291;181;0
+2026-10-09;Fábio Nunes;Leste;Linha Plus;Loja;488;266;0
+2026-10-09;Elisa Rocha;Sul;Linha Plus;Telefone;399;213;0
+2026-10-09;Fábio Nunes;Centro;Serviço de Instalação;Loja;308;147;0
+2026-10-09;Bruno Leal;Sul;Linha Plus;Telefone;545;334;0
+2026-10-09;Hugo Pires;Sul;Linha Pro;Representante;957;550;1
+2026-10-09;Bruno Leal;Sul;Linha Plus;Representante;449;277;0
+2026-10-09;Carla Dias;Sul;Linha Essencial;Telefone;249;140;0
+2026-10-09;Ana Prado;Sul;Assinatura Anual;Online;1602;724;0
+2026-10-09;Elisa Rocha;Oeste;Linha Plus;Telefone;473;278;1
+2026-10-09;Gabi Torres;Leste;Linha Plus;Online;583;283;0
+2026-10-09;Carla Dias;Leste;Linha Plus;Representante;530;300;0
+2026-10-09;Gabi Torres;Sul;Linha Essencial;Loja;217;123;1
+2026-10-09;Ana Prado;Centro;Linha Plus;Loja;411;207;0
+2026-10-09;Hugo Pires;Sul;Serviço de Instalação;Loja;247;114;0
+2026-10-09;Bruno Leal;Sul;Linha Plus;Loja;520;286;1
+2026-10-09;Fábio Nunes;Sul;Serviço de Instalação;Online;258;135;0
+2026-10-09;Carla Dias;Leste;Linha Essencial;Representante;187;97;0
+2026-10-09;Elisa Rocha;Norte;Serviço de Instalação;Representante;273;140;0
+2026-10-09;Hugo Pires;Sul;Linha Pro;Telefone;937;513;1
+2026-10-09;Fábio Nunes;Oeste;Assinatura Anual;Loja;1130;717;1
+2026-10-10;Diego Faria;Sul;Linha Plus;Loja;395;243;0
+2026-10-10;Diego Faria;Leste;Linha Pro;Telefone;958;607;0
+2026-10-10;Elisa Rocha;Leste;Serviço de Instalação;Loja;279;153;1
+2026-10-10;Bruno Leal;Norte;Linha Pro;Online;864;413;0
+2026-10-10;Ana Prado;Norte;Linha Essencial;Telefone;212;112;0
+2026-10-10;Hugo Pires;Centro;Linha Pro;Loja;996;527;0
+2026-10-10;Bruno Leal;Oeste;Linha Essencial;Online;177;111;0
+2026-10-10;Bruno Leal;Norte;Linha Pro;Representante;784;472;1
+2026-10-10;Gabi Torres;Norte;Linha Essencial;Online;191;94;0
+2026-10-10;Elisa Rocha;Centro;Linha Plus;Online;416;203;1
+2026-10-10;Carla Dias;Leste;Serviço de Instalação;Online;247;149;0
+2026-10-10;Diego Faria;Sul;Serviço de Instalação;Telefone;241;134;0
+2026-10-10;Diego Faria;Norte;Linha Essencial;Loja;229;104;0
+2026-10-10;Bruno Leal;Leste;Serviço de Instalação;Online;239;150;0
+2026-10-10;Gabi Torres;Leste;Linha Essencial;Telefone;197;107;1
+2026-10-10;Bruno Leal;Sul;Linha Essencial;Representante;177;103;1
+2026-10-10;Carla Dias;Norte;Serviço de Instalação;Telefone;281;129;0
+2026-10-10;Bruno Leal;Sul;Linha Pro;Representante;1253;667;0
+2026-10-10;Fábio Nunes;Sul;Serviço de Instalação;Online;227;109;0
+2026-10-10;Ana Prado;Centro;Linha Essencial;Loja;227;127;0
+2026-10-10;Carla Dias;Sul;Serviço de Instalação;Telefone;347;167;1
+2026-10-10;Ana Prado;Oeste;Linha Plus;Loja;456;220;0
+2026-10-11;Carla Dias;Norte;Linha Pro;Online;1237;705;0
+2026-10-11;Ana Prado;Leste;Linha Plus;Online;379;181;0
+2026-10-11;Elisa Rocha;Oeste;Assinatura Anual;Representante;1111;623;1
+2026-10-11;Carla Dias;Sul;Linha Essencial;Telefone;233;133;0
+2026-10-11;Fábio Nunes;Centro;Linha Pro;Online;1178;685;0
+2026-10-11;Hugo Pires;Oeste;Linha Essencial;Online;181;99;0
+2026-10-11;Bruno Leal;Sul;Linha Essencial;Loja;221;110;1
+2026-10-11;Bruno Leal;Leste;Linha Essencial;Online;252;120;0
+2026-10-11;Hugo Pires;Oeste;Linha Pro;Online;890;538;0
+2026-10-11;Fábio Nunes;Oeste;Linha Pro;Telefone;858;454;0
+2026-10-11;Diego Faria;Leste;Linha Pro;Telefone;907;458;0
+2026-10-11;Ana Prado;Sul;Assinatura Anual;Loja;1273;628;0
+2026-10-11;Carla Dias;Sul;Linha Plus;Loja;585;269;0
+2026-10-11;Gabi Torres;Norte;Linha Essencial;Online;187;91;1
+2026-10-11;Gabi Torres;Centro;Linha Essencial;Loja;199;121;0
+2026-10-11;Ana Prado;Norte;Linha Essencial;Loja;190;103;0
+2026-10-11;Bruno Leal;Sul;Linha Essencial;Representante;201;127;1
+2026-10-11;Hugo Pires;Leste;Serviço de Instalação;Online;310;167;0
+2026-10-11;Bruno Leal;Centro;Linha Essencial;Online;220;124;0
+2026-10-11;Ana Prado;Leste;Linha Plus;Representante;376;208;0
+2026-10-11;Diego Faria;Sul;Linha Plus;Loja;383;183;1
+2026-10-12;Gabi Torres;Leste;Linha Plus;Telefone;391;229;0
+2026-10-12;Carla Dias;Centro;Linha Pro;Telefone;930;590;1
+2026-10-12;Diego Faria;Centro;Serviço de Instalação;Representante;331;203;0
+2026-10-12;Ana Prado;Sul;Linha Essencial;Loja;196;118;0
+2026-10-12;Diego Faria;Sul;Serviço de Instalação;Online;276;178;1
+2026-10-12;Diego Faria;Sul;Linha Pro;Representante;1060;545;1
+2026-10-12;Gabi Torres;Oeste;Linha Pro;Representante;964;616;0
+2026-10-12;Hugo Pires;Oeste;Linha Plus;Online;483;238;0
+2026-10-12;Bruno Leal;Centro;Serviço de Instalação;Telefone;343;175;0
+2026-10-12;Ana Prado;Norte;Linha Plus;Online;480;302;1
+2026-10-12;Bruno Leal;Sul;Assinatura Anual;Loja;1677;892;0
+2026-10-12;Bruno Leal;Leste;Assinatura Anual;Online;1292;823;0
+2026-10-12;Hugo Pires;Norte;Linha Plus;Loja;407;217;0
+2026-10-12;Hugo Pires;Sul;Linha Essencial;Online;185;116;1
+2026-10-12;Fábio Nunes;Norte;Assinatura Anual;Loja;1242;710;0
+2026-10-12;Carla Dias;Leste;Serviço de Instalação;Online;246;144;0
+2026-10-12;Ana Prado;Centro;Linha Essencial;Loja;254;130;0
+2026-10-12;Elisa Rocha;Centro;Linha Plus;Loja;563;297;1
+2026-10-12;Fábio Nunes;Centro;Linha Pro;Telefone;1241;641;1
+2026-10-12;Diego Faria;Norte;Serviço de Instalação;Online;321;205;0
+2026-10-12;Diego Faria;Leste;Assinatura Anual;Representante;1452;813;0
+2026-10-13;Bruno Leal;Sul;Linha Plus;Telefone;402;251;0
+2026-10-13;Diego Faria;Norte;Linha Pro;Representante;848;550;0
+2026-10-13;Elisa Rocha;Norte;Linha Plus;Loja;379;171;0
+2026-10-13;Fábio Nunes;Norte;Linha Essencial;Online;243;121;1
+2026-10-13;Bruno Leal;Norte;Linha Plus;Representante;473;228;0
+2026-10-13;Bruno Leal;Centro;Assinatura Anual;Online;1317;855;0
+2026-10-13;Carla Dias;Sul;Linha Essencial;Online;212;127;0
+2026-10-13;Ana Prado;Leste;Linha Plus;Loja;538;336;0
+2026-10-13;Ana Prado;Centro;Linha Plus;Loja;411;204;0
+2026-10-13;Bruno Leal;Sul;Linha Plus;Loja;496;274;1
+2026-10-13;Carla Dias;Oeste;Linha Essencial;Online;247;158;1
+2026-10-13;Ana Prado;Oeste;Linha Pro;Loja;1195;774;0
+2026-10-13;Gabi Torres;Oeste;Serviço de Instalação;Representante;350;174;0
+2026-10-13;Hugo Pires;Sul;Linha Essencial;Representante;214;109;0
+2026-10-13;Gabi Torres;Leste;Linha Plus;Online;435;206;0
+2026-10-13;Elisa Rocha;Sul;Linha Plus;Representante;467;215;0
+2026-10-13;Hugo Pires;Centro;Serviço de Instalação;Online;352;205;1
+2026-10-13;Ana Prado;Sul;Linha Essencial;Online;208;129;1
+2026-10-13;Elisa Rocha;Leste;Linha Pro;Online;1178;544;1
+2026-10-13;Fábio Nunes;Oeste;Linha Plus;Representante;510;262;1
+2026-10-13;Gabi Torres;Sul;Assinatura Anual;Representante;1143;704;0
+2026-10-13;Elisa Rocha;Leste;Assinatura Anual;Telefone;1555;727;1
+2026-10-14;Gabi Torres;Sul;Linha Pro;Online;1140;584;1
+2026-10-14;Fábio Nunes;Norte;Assinatura Anual;Representante;1458;662;0
+2026-10-14;Bruno Leal;Sul;Serviço de Instalação;Loja;312;198;0
+2026-10-14;Elisa Rocha;Centro;Serviço de Instalação;Representante;306;166;0
+2026-10-14;Elisa Rocha;Sul;Linha Essencial;Loja;208;113;1
+2026-10-14;Ana Prado;Sul;Linha Essencial;Representante;160;91;0
+2026-10-14;Ana Prado;Oeste;Linha Essencial;Online;225;135;0
+2026-10-14;Diego Faria;Norte;Linha Plus;Loja;565;360;0
+2026-10-14;Bruno Leal;Oeste;Linha Essencial;Representante;207;132;1
+2026-10-14;Diego Faria;Sul;Assinatura Anual;Loja;1210;623;1
+2026-10-14;Bruno Leal;Sul;Linha Essencial;Loja;185;115;0
+2026-10-14;Elisa Rocha;Sul;Linha Plus;Online;461;280;1
+2026-10-14;Diego Faria;Sul;Linha Pro;Loja;802;470;1
+2026-10-14;Bruno Leal;Norte;Linha Essencial;Loja;221;127;0
+2026-10-14;Gabi Torres;Oeste;Linha Essencial;Representante;238;114;0
+2026-10-14;Diego Faria;Sul;Linha Pro;Online;1105;506;0
+2026-10-14;Elisa Rocha;Centro;Linha Essencial;Loja;198;99;0
+2026-10-14;Diego Faria;Sul;Linha Plus;Loja;588;276;1
+2026-10-14;Bruno Leal;Sul;Linha Pro;Online;948;450;1
+2026-10-14;Ana Prado;Leste;Linha Essencial;Telefone;250;161;1
+2026-10-14;Ana Prado;Sul;Linha Plus;Loja;420;258;1
+2026-10-15;Bruno Leal;Centro;Serviço de Instalação;Online;229;134;0
+2026-10-15;Diego Faria;Leste;Linha Pro;Loja;1028;581;0
+2026-10-15;Gabi Torres;Centro;Assinatura Anual;Representante;1385;757;0
+2026-10-15;Bruno Leal;Leste;Serviço de Instalação;Loja;344;177;0
+2026-10-15;Hugo Pires;Oeste;Serviço de Instalação;Loja;261;140;0
+2026-10-15;Diego Faria;Norte;Linha Plus;Loja;501;276;1
+2026-10-15;Diego Faria;Centro;Linha Plus;Loja;399;231;0
+2026-10-15;Ana Prado;Centro;Linha Essencial;Loja;214;128;0
+2026-10-15;Carla Dias;Centro;Linha Essencial;Representante;167;82;0
+2026-10-15;Elisa Rocha;Norte;Linha Essencial;Representante;191;106;1
+2026-10-15;Carla Dias;Oeste;Linha Essencial;Telefone;252;158;0
+2026-10-15;Fábio Nunes;Sul;Serviço de Instalação;Online;250;149;1
+2026-10-15;Diego Faria;Sul;Linha Plus;Representante;404;263;0
+2026-10-15;Carla Dias;Sul;Serviço de Instalação;Online;227;104;0
+2026-10-15;Gabi Torres;Norte;Linha Pro;Online;1202;721;1
+2026-10-15;Bruno Leal;Leste;Serviço de Instalação;Loja;245;119;0
+2026-10-15;Gabi Torres;Leste;Linha Pro;Loja;1013;500;1
+2026-10-15;Elisa Rocha;Centro;Assinatura Anual;Loja;1338;861;0
+2026-10-15;Hugo Pires;Sul;Linha Plus;Telefone;445;251;0
+2026-10-15;Diego Faria;Centro;Linha Plus;Representante;387;181;1
+2026-10-15;Ana Prado;Oeste;Assinatura Anual;Representante;1204;578;0
+2026-10-16;Gabi Torres;Leste;Linha Pro;Online;917;591;0
+2026-10-16;Elisa Rocha;Centro;Linha Essencial;Telefone;192;123;0
+2026-10-16;Bruno Leal;Sul;Linha Plus;Loja;493;255;0
+2026-10-16;Ana Prado;Sul;Linha Essencial;Telefone;192;88;0
+2026-10-16;Ana Prado;Leste;Linha Essencial;Loja;217;140;0
+2026-10-16;Ana Prado;Leste;Linha Plus;Loja;565;350;1
+2026-10-16;Gabi Torres;Sul;Linha Essencial;Online;253;131;0
+2026-10-16;Elisa Rocha;Leste;Serviço de Instalação;Telefone;261;152;0
+2026-10-16;Gabi Torres;Sul;Linha Plus;Online;402;195;0
+2026-10-16;Ana Prado;Leste;Linha Plus;Loja;527;266;0
+2026-10-16;Elisa Rocha;Oeste;Linha Plus;Online;418;227;0
+2026-10-16;Fábio Nunes;Centro;Linha Plus;Loja;399;222;0
+2026-10-16;Bruno Leal;Centro;Linha Essencial;Loja;179;110;0
+2026-10-16;Gabi Torres;Centro;Assinatura Anual;Loja;1240;726;0
+2026-10-16;Elisa Rocha;Sul;Linha Plus;Loja;557;314;0
+2026-10-16;Hugo Pires;Centro;Assinatura Anual;Loja;1186;534;0
+2026-10-16;Carla Dias;Centro;Linha Plus;Representante;456;246;0
+2026-10-16;Hugo Pires;Norte;Linha Plus;Loja;490;272;1
+2026-10-16;Diego Faria;Leste;Serviço de Instalação;Loja;297;136;0
+2026-10-16;Ana Prado;Centro;Serviço de Instalação;Loja;348;160;0
+2026-10-16;Elisa Rocha;Sul;Linha Pro;Representante;1174;656;1
+2026-10-17;Gabi Torres;Sul;Serviço de Instalação;Online;288;139;1
+2026-10-17;Carla Dias;Oeste;Linha Essencial;Loja;215;100;0
+2026-10-17;Hugo Pires;Centro;Serviço de Instalação;Representante;306;188;1
+2026-10-17;Gabi Torres;Sul;Linha Essencial;Online;246;137;0
+2026-10-17;Gabi Torres;Sul;Linha Essencial;Online;253;121;1
+2026-10-17;Bruno Leal;Oeste;Assinatura Anual;Telefone;1665;778;0
+2026-10-17;Gabi Torres;Sul;Linha Essencial;Loja;226;127;0
+2026-10-17;Bruno Leal;Oeste;Serviço de Instalação;Representante;312;177;1
+2026-10-17;Ana Prado;Leste;Linha Plus;Representante;574;296;1
+2026-10-17;Hugo Pires;Norte;Linha Pro;Online;871;434;0
+2026-10-17;Hugo Pires;Sul;Linha Plus;Loja;396;199;0
+2026-10-17;Carla Dias;Centro;Linha Plus;Online;460;249;0
+2026-10-17;Ana Prado;Oeste;Linha Pro;Online;1055;598;0
+2026-10-17;Elisa Rocha;Sul;Assinatura Anual;Online;1144;623;1
+2026-10-17;Bruno Leal;Centro;Linha Plus;Representante;495;309;0
+2026-10-17;Diego Faria;Norte;Linha Essencial;Telefone;175;99;1
+2026-10-17;Fábio Nunes;Centro;Linha Plus;Online;469;287;0
+2026-10-17;Gabi Torres;Oeste;Linha Plus;Online;523;241;0
+2026-10-17;Carla Dias;Sul;Linha Essencial;Loja;201;110;0
+2026-10-17;Elisa Rocha;Norte;Linha Essencial;Loja;227;109;0
+2026-10-17;Carla Dias;Sul;Linha Plus;Loja;372;207;0
+2026-10-17;Carla Dias;Oeste;Linha Essencial;Telefone;231;138;0
+2026-10-18;Fábio Nunes;Norte;Linha Essencial;Online;171;106;0
+2026-10-18;Carla Dias;Centro;Linha Pro;Online;949;467;0
+2026-10-18;Gabi Torres;Leste;Linha Plus;Loja;417;247;0
+2026-10-18;Ana Prado;Leste;Linha Pro;Online;1089;608;1
+2026-10-18;Ana Prado;Centro;Linha Plus;Representante;533;252;0
+2026-10-18;Carla Dias;Sul;Linha Plus;Loja;493;304;1
+2026-10-18;Fábio Nunes;Leste;Linha Pro;Loja;1151;615;1
+2026-10-18;Bruno Leal;Leste;Linha Essencial;Loja;224;126;0
+2026-10-18;Bruno Leal;Sul;Linha Plus;Online;450;250;1
+2026-10-18;Diego Faria;Leste;Linha Essencial;Telefone;165;106;1
+2026-10-18;Bruno Leal;Centro;Linha Plus;Online;507;289;1
+2026-10-18;Hugo Pires;Centro;Linha Pro;Representante;1111;516;1
+2026-10-18;Carla Dias;Sul;Serviço de Instalação;Loja;234;139;0
+2026-10-18;Ana Prado;Leste;Linha Plus;Representante;394;217;0
+2026-10-18;Carla Dias;Sul;Assinatura Anual;Online;1068;668;0
+2026-10-18;Elisa Rocha;Norte;Linha Essencial;Telefone;216;134;0
+2026-10-18;Fábio Nunes;Oeste;Serviço de Instalação;Representante;249;114;0
+2026-10-18;Gabi Torres;Sul;Linha Pro;Representante;1195;736;1
+2026-10-18;Elisa Rocha;Leste;Linha Plus;Telefone;478;287;1
+2026-10-18;Ana Prado;Norte;Assinatura Anual;Online;1578;803;1
+2026-10-18;Ana Prado;Sul;Linha Plus;Loja;523;237;0
+2026-10-19;Fábio Nunes;Oeste;Linha Essencial;Online;163;99;0
+2026-10-19;Hugo Pires;Leste;Serviço de Instalação;Loja;261;127;0
+2026-10-19;Diego Faria;Centro;Serviço de Instalação;Telefone;255;161;0
+2026-10-19;Bruno Leal;Norte;Linha Pro;Loja;982;637;1
+2026-10-19;Gabi Torres;Leste;Linha Plus;Online;442;232;0
+2026-10-19;Hugo Pires;Centro;Linha Plus;Loja;420;197;1
+2026-10-19;Ana Prado;Norte;Serviço de Instalação;Telefone;290;153;0
+2026-10-19;Bruno Leal;Oeste;Serviço de Instalação;Loja;257;130;0
+2026-10-19;Bruno Leal;Centro;Serviço de Instalação;Online;356;208;1
+2026-10-19;Bruno Leal;Sul;Serviço de Instalação;Representante;285;151;1
+2026-10-19;Elisa Rocha;Norte;Linha Essencial;Loja;195;112;0
+2026-10-19;Elisa Rocha;Norte;Serviço de Instalação;Online;248;125;0
+2026-10-19;Hugo Pires;Centro;Linha Essencial;Representante;159;87;1
+2026-10-19;Elisa Rocha;Sul;Linha Essencial;Telefone;188;114;1
+2026-10-19;Carla Dias;Centro;Linha Essencial;Representante;208;123;0
+2026-10-19;Diego Faria;Centro;Linha Essencial;Telefone;191;86;1
+2026-10-19;Carla Dias;Norte;Serviço de Instalação;Loja;245;142;0
+2026-10-19;Ana Prado;Oeste;Linha Pro;Representante;823;519;0
+2026-10-19;Bruno Leal;Centro;Serviço de Instalação;Representante;287;166;0
+2026-10-19;Gabi Torres;Sul;Linha Essencial;Loja;179;106;0
+2026-10-19;Fábio Nunes;Oeste;Linha Plus;Loja;451;279;0
+2026-10-20;Gabi Torres;Centro;Serviço de Instalação;Online;251;152;0
+2026-10-20;Bruno Leal;Oeste;Serviço de Instalação;Online;266;166;0
+2026-10-20;Elisa Rocha;Leste;Linha Essencial;Loja;184;104;0
+2026-10-20;Gabi Torres;Norte;Linha Plus;Online;428;238;0
+2026-10-20;Ana Prado;Leste;Linha Plus;Loja;369;206;0
+2026-10-20;Diego Faria;Oeste;Linha Essencial;Telefone;241;132;0
+2026-10-20;Gabi Torres;Leste;Serviço de Instalação;Telefone;266;171;1
+2026-10-20;Ana Prado;Centro;Serviço de Instalação;Representante;237;110;0
+2026-10-20;Hugo Pires;Norte;Linha Pro;Representante;869;412;0
+2026-10-20;Elisa Rocha;Sul;Linha Essencial;Representante;199;115;0
+2026-10-20;Carla Dias;Oeste;Linha Essencial;Loja;189;101;0
+2026-10-20;Ana Prado;Sul;Assinatura Anual;Representante;1506;693;0
+2026-10-20;Ana Prado;Sul;Serviço de Instalação;Loja;292;150;0
+2026-10-20;Elisa Rocha;Oeste;Linha Essencial;Loja;174;102;1
+2026-10-20;Gabi Torres;Leste;Linha Plus;Loja;455;294;1
+2026-10-20;Bruno Leal;Oeste;Linha Essencial;Loja;228;147;0
+2026-10-20;Ana Prado;Leste;Serviço de Instalação;Representante;307;193;0
+2026-10-20;Ana Prado;Leste;Linha Essencial;Loja;173;106;0
+2026-10-20;Gabi Torres;Leste;Linha Essencial;Telefone;239;141;1
+2026-10-20;Gabi Torres;Sul;Serviço de Instalação;Online;351;163;0
+2026-10-20;Ana Prado;Sul;Linha Plus;Online;429;204;1
+2026-10-20;Carla Dias;Centro;Serviço de Instalação;Loja;357;214;0
+2026-10-21;Diego Faria;Centro;Serviço de Instalação;Loja;353;184;1
+2026-10-21;Elisa Rocha;Oeste;Linha Pro;Telefone;1223;722;0
+2026-10-21;Carla Dias;Oeste;Assinatura Anual;Telefone;1508;724;0
+2026-10-21;Ana Prado;Sul;Linha Plus;Online;577;330;0
+2026-10-21;Gabi Torres;Leste;Linha Essencial;Loja;172;103;0
+2026-10-21;Fábio Nunes;Leste;Linha Essencial;Loja;228;143;0
+2026-10-21;Fábio Nunes;Leste;Linha Essencial;Loja;189;100;1
+2026-10-21;Carla Dias;Centro;Linha Plus;Representante;558;301;1
+2026-10-21;Elisa Rocha;Centro;Linha Essencial;Loja;248;135;0
+2026-10-21;Gabi Torres;Centro;Linha Essencial;Online;236;109;1
+2026-10-21;Ana Prado;Oeste;Linha Plus;Loja;497;276;0
+2026-10-21;Elisa Rocha;Sul;Linha Essencial;Online;233;123;0
+2026-10-21;Elisa Rocha;Oeste;Linha Essencial;Online;174;103;1
+2026-10-21;Carla Dias;Leste;Linha Pro;Representante;1142;521;0
+2026-10-21;Bruno Leal;Norte;Serviço de Instalação;Loja;295;172;0
+2026-10-21;Hugo Pires;Centro;Linha Essencial;Loja;251;122;0
+2026-10-21;Diego Faria;Leste;Linha Essencial;Loja;233;106;1
+2026-10-21;Fábio Nunes;Sul;Linha Plus;Representante;417;258;0
+2026-10-21;Carla Dias;Leste;Linha Pro;Telefone;1079;553;0
+2026-10-21;Carla Dias;Leste;Serviço de Instalação;Loja;237;130;0
+2026-10-21;Diego Faria;Oeste;Linha Essencial;Loja;216;99;1
+2026-10-22;Elisa Rocha;Leste;Linha Essencial;Representante;204;125;0
+2026-10-22;Ana Prado;Oeste;Serviço de Instalação;Representante;320;179;1
+2026-10-22;Carla Dias;Centro;Linha Essencial;Loja;207;109;0
+2026-10-22;Hugo Pires;Centro;Assinatura Anual;Representante;1357;800;0
+2026-10-22;Carla Dias;Centro;Linha Plus;Loja;425;239;0
+2026-10-22;Elisa Rocha;Sul;Linha Plus;Online;419;230;0
+2026-10-22;Hugo Pires;Oeste;Linha Pro;Loja;1053;625;0
+2026-10-22;Elisa Rocha;Sul;Assinatura Anual;Loja;1361;745;1
+2026-10-22;Hugo Pires;Sul;Linha Essencial;Telefone;174;95;1
+2026-10-22;Fábio Nunes;Sul;Linha Essencial;Online;225;116;0
+2026-10-22;Elisa Rocha;Sul;Linha Pro;Online;861;555;0
+2026-10-22;Hugo Pires;Sul;Linha Plus;Loja;577;343;0
+2026-10-22;Fábio Nunes;Centro;Serviço de Instalação;Telefone;300;154;1
+2026-10-22;Diego Faria;Leste;Linha Plus;Telefone;441;243;0
+2026-10-22;Ana Prado;Norte;Serviço de Instalação;Online;246;114;1
+2026-10-22;Bruno Leal;Leste;Assinatura Anual;Telefone;1339;813;0
+2026-10-22;Elisa Rocha;Leste;Serviço de Instalação;Online;262;147;0
+2026-10-22;Ana Prado;Centro;Serviço de Instalação;Loja;285;159;1
+2026-10-22;Bruno Leal;Leste;Linha Pro;Online;1217;600;1
+2026-10-22;Bruno Leal;Sul;Linha Plus;Loja;531;290;0
+2026-10-22;Diego Faria;Sul;Linha Essencial;Representante;256;140;0
+2026-10-23;Bruno Leal;Norte;Assinatura Anual;Telefone;1366;689;1
+2026-10-23;Elisa Rocha;Sul;Linha Pro;Loja;894;452;0
+2026-10-23;Hugo Pires;Sul;Linha Essencial;Online;180;116;1
+2026-10-23;Gabi Torres;Leste;Linha Essencial;Representante;223;103;0
+2026-10-23;Hugo Pires;Sul;Linha Pro;Loja;1032;557;1
+2026-10-23;Hugo Pires;Leste;Linha Essencial;Representante;205;119;0
+2026-10-23;Bruno Leal;Leste;Serviço de Instalação;Online;246;150;1
+2026-10-23;Elisa Rocha;Centro;Linha Plus;Loja;535;306;1
+2026-10-23;Diego Faria;Leste;Linha Pro;Loja;1166;607;0
+2026-10-23;Fábio Nunes;Oeste;Serviço de Instalação;Representante;284;143;0
+2026-10-23;Gabi Torres;Leste;Linha Essencial;Loja;161;73;0
+2026-10-23;Bruno Leal;Centro;Linha Plus;Loja;483;254;0
+2026-10-23;Ana Prado;Leste;Linha Essencial;Loja;258;158;1
+2026-10-23;Ana Prado;Sul;Assinatura Anual;Online;1347;847;1
+2026-10-23;Fábio Nunes;Leste;Linha Pro;Loja;1220;768;0
+2026-10-23;Carla Dias;Sul;Linha Pro;Online;870;514;1
+2026-10-23;Bruno Leal;Centro;Serviço de Instalação;Online;292;163;0
+2026-10-23;Diego Faria;Oeste;Linha Essencial;Telefone;235;151;1
+2026-10-23;Hugo Pires;Sul;Linha Pro;Online;1213;622;0
+2026-10-23;Bruno Leal;Oeste;Assinatura Anual;Online;1271;674;0
+2026-10-23;Elisa Rocha;Centro;Linha Plus;Online;446;236;0
+2026-10-23;Elisa Rocha;Sul;Linha Plus;Online;483;253;0
+2026-10-24;Hugo Pires;Norte;Linha Plus;Loja;485;291;0
+2026-10-24;Gabi Torres;Norte;Linha Plus;Online;437;258;0
+2026-10-24;Elisa Rocha;Sul;Assinatura Anual;Online;1066;544;0
+2026-10-24;Hugo Pires;Sul;Linha Pro;Online;1173;702;0
+2026-10-24;Elisa Rocha;Oeste;Linha Essencial;Loja;225;122;1
+2026-10-24;Elisa Rocha;Leste;Linha Pro;Telefone;886;563;1
+2026-10-24;Bruno Leal;Centro;Linha Essencial;Loja;243;132;1
+2026-10-24;Hugo Pires;Norte;Linha Essencial;Online;214;109;1
+2026-10-24;Hugo Pires;Centro;Linha Pro;Telefone;792;388;1
+2026-10-24;Carla Dias;Sul;Linha Essencial;Loja;210;97;1
+2026-10-24;Carla Dias;Oeste;Serviço de Instalação;Loja;250;158;1
+2026-10-24;Carla Dias;Oeste;Linha Pro;Loja;889;461;0
+2026-10-24;Diego Faria;Norte;Serviço de Instalação;Loja;355;223;0
+2026-10-24;Diego Faria;Centro;Serviço de Instalação;Representante;307;168;1
+2026-10-24;Carla Dias;Sul;Linha Essencial;Loja;202;129;1
+2026-10-24;Diego Faria;Leste;Linha Essencial;Loja;191;86;0
+2026-10-24;Ana Prado;Leste;Linha Pro;Representante;1034;560;0
+2026-10-24;Hugo Pires;Leste;Linha Essencial;Loja;248;135;0
+2026-10-24;Hugo Pires;Norte;Serviço de Instalação;Loja;333;156;0
+2026-10-24;Ana Prado;Oeste;Linha Pro;Telefone;790;395;1
+2026-10-24;Bruno Leal;Centro;Linha Essencial;Loja;227;142;0
+2026-10-25;Hugo Pires;Centro;Serviço de Instalação;Online;271;147;0
+2026-10-25;Diego Faria;Sul;Linha Pro;Online;963;445;0
+2026-10-25;Bruno Leal;Leste;Linha Essencial;Loja;256;156;1
+2026-10-25;Hugo Pires;Sul;Assinatura Anual;Loja;1292;773;0
+2026-10-25;Carla Dias;Leste;Linha Essencial;Online;175;114;0
+2026-10-25;Carla Dias;Leste;Linha Essencial;Online;197;109;0
+2026-10-25;Hugo Pires;Centro;Linha Essencial;Representante;229;142;0
+2026-10-25;Bruno Leal;Norte;Linha Pro;Telefone;1272;704;1
+2026-10-25;Hugo Pires;Sul;Assinatura Anual;Loja;1644;763;0
+2026-10-25;Carla Dias;Leste;Linha Pro;Loja;1237;655;0
+2026-10-25;Hugo Pires;Centro;Serviço de Instalação;Loja;313;147;1
+2026-10-25;Hugo Pires;Oeste;Linha Essencial;Representante;202;102;0
+2026-10-25;Bruno Leal;Sul;Linha Essencial;Loja;200;119;0
+2026-10-25;Carla Dias;Leste;Serviço de Instalação;Online;243;158;0
+2026-10-25;Elisa Rocha;Norte;Linha Pro;Loja;1033;562;0
+2026-10-25;Bruno Leal;Centro;Linha Pro;Online;1134;625;1
+2026-10-25;Bruno Leal;Norte;Linha Essencial;Loja;173;112;1
+2026-10-25;Elisa Rocha;Centro;Linha Plus;Online;593;312;0
+2026-10-25;Fábio Nunes;Sul;Assinatura Anual;Loja;1693;948;0
+2026-10-25;Bruno Leal;Sul;Linha Essencial;Loja;161;77;0
+2026-10-25;Bruno Leal;Centro;Linha Essencial;Online;165;97;0
+2026-10-26;Diego Faria;Leste;Serviço de Instalação;Online;338;208;0
+2026-10-26;Elisa Rocha;Sul;Linha Essencial;Loja;228;148;0
+2026-10-26;Diego Faria;Leste;Linha Plus;Loja;601;357;1
+2026-10-26;Diego Faria;Leste;Linha Essencial;Telefone;254;133;0
+2026-10-26;Gabi Torres;Sul;Linha Essencial;Online;235;133;1
+2026-10-26;Fábio Nunes;Sul;Linha Essencial;Telefone;240;118;0
+2026-10-26;Carla Dias;Centro;Linha Pro;Representante;977;536;0
+2026-10-26;Carla Dias;Sul;Linha Plus;Representante;426;244;0
+2026-10-26;Gabi Torres;Oeste;Linha Pro;Online;1167;539;1
+2026-10-26;Bruno Leal;Leste;Linha Essencial;Loja;209;121;0
+2026-10-26;Ana Prado;Oeste;Serviço de Instalação;Online;241;150;1
+2026-10-26;Ana Prado;Norte;Serviço de Instalação;Loja;373;189;0
+2026-10-26;Bruno Leal;Centro;Linha Essencial;Loja;196;113;0
+2026-10-26;Hugo Pires;Centro;Linha Plus;Representante;391;248;0
+2026-10-26;Gabi Torres;Leste;Serviço de Instalação;Online;347;173;0
+2026-10-26;Bruno Leal;Leste;Linha Essencial;Loja;256;145;0
+2026-10-26;Hugo Pires;Sul;Linha Essencial;Online;214;108;0
+2026-10-26;Bruno Leal;Norte;Linha Plus;Loja;553;267;0
+2026-10-26;Fábio Nunes;Sul;Linha Essencial;Telefone;171;100;0
+2026-10-26;Bruno Leal;Sul;Linha Plus;Representante;436;217;1
+2026-10-26;Gabi Torres;Oeste;Linha Essencial;Loja;177;93;0
+2026-10-26;Gabi Torres;Oeste;Linha Plus;Loja;562;316;0
+2026-10-27;Bruno Leal;Sul;Linha Plus;Loja;413;209;0
+2026-10-27;Fábio Nunes;Centro;Linha Essencial;Loja;185;96;0
+2026-10-27;Hugo Pires;Oeste;Linha Plus;Loja;602;302;0
+2026-10-27;Carla Dias;Centro;Linha Essencial;Online;255;163;1
+2026-10-27;Gabi Torres;Leste;Linha Essencial;Telefone;257;158;0
+2026-10-27;Ana Prado;Sul;Linha Essencial;Representante;200;95;1
+2026-10-27;Hugo Pires;Sul;Serviço de Instalação;Online;323;159;0
+2026-10-27;Gabi Torres;Norte;Linha Plus;Online;466;256;0
+2026-10-27;Hugo Pires;Oeste;Serviço de Instalação;Online;331;150;0
+2026-10-27;Diego Faria;Norte;Serviço de Instalação;Telefone;372;176;0
+2026-10-27;Fábio Nunes;Oeste;Linha Essencial;Online;255;120;0
+2026-10-27;Ana Prado;Centro;Linha Pro;Online;1243;767;1
+2026-10-27;Fábio Nunes;Oeste;Linha Plus;Online;417;245;1
+2026-10-27;Diego Faria;Norte;Assinatura Anual;Loja;1151;561;0
+2026-10-27;Gabi Torres;Centro;Assinatura Anual;Online;1673;1041;0
+2026-10-27;Hugo Pires;Leste;Linha Plus;Online;571;281;1
+2026-10-27;Ana Prado;Oeste;Linha Plus;Representante;571;331;1
+2026-10-27;Ana Prado;Sul;Linha Plus;Loja;442;233;0
+2026-10-27;Ana Prado;Centro;Serviço de Instalação;Online;312;155;1
+2026-10-27;Hugo Pires;Norte;Assinatura Anual;Representante;1157;734;0
+2026-10-27;Fábio Nunes;Norte;Linha Plus;Telefone;465;285;0
+2026-10-28;Hugo Pires;Norte;Serviço de Instalação;Telefone;299;182;0
+2026-10-28;Elisa Rocha;Oeste;Linha Plus;Loja;487;221;1
+2026-10-28;Gabi Torres;Leste;Linha Pro;Representante;815;422;0
+2026-10-28;Hugo Pires;Leste;Linha Essencial;Online;160;79;1
+2026-10-28;Gabi Torres;Norte;Serviço de Instalação;Loja;367;228;1
+2026-10-28;Elisa Rocha;Leste;Assinatura Anual;Loja;1675;1040;0
+2026-10-28;Fábio Nunes;Oeste;Linha Pro;Loja;1078;653;0
+2026-10-28;Carla Dias;Leste;Serviço de Instalação;Representante;289;180;1
+2026-10-28;Diego Faria;Leste;Linha Plus;Loja;462;249;1
+2026-10-28;Ana Prado;Centro;Linha Essencial;Representante;239;139;0
+2026-10-28;Ana Prado;Centro;Linha Plus;Loja;442;276;1
+2026-10-28;Ana Prado;Leste;Linha Essencial;Loja;219;141;0
+2026-10-28;Gabi Torres;Oeste;Linha Essencial;Online;207;116;0
+2026-10-28;Fábio Nunes;Leste;Assinatura Anual;Online;1467;834;0
+2026-10-28;Fábio Nunes;Centro;Linha Pro;Loja;815;392;0
+2026-10-28;Bruno Leal;Sul;Linha Plus;Telefone;466;283;0
+2026-10-28;Elisa Rocha;Sul;Linha Essencial;Online;246;117;0
+2026-10-28;Bruno Leal;Leste;Linha Pro;Online;921;496;0
+2026-10-28;Diego Faria;Centro;Serviço de Instalação;Representante;365;176;0
+2026-10-28;Gabi Torres;Sul;Linha Essencial;Telefone;215;111;0
+2026-10-28;Diego Faria;Sul;Serviço de Instalação;Online;359;210;0
+2026-10-29;Elisa Rocha;Leste;Linha Plus;Online;552;275;1
+2026-10-29;Gabi Torres;Sul;Serviço de Instalação;Loja;232;150;1
+2026-10-29;Diego Faria;Leste;Linha Essencial;Online;219;123;0
+2026-10-29;Fábio Nunes;Norte;Assinatura Anual;Online;1632;753;0
+2026-10-29;Carla Dias;Sul;Serviço de Instalação;Loja;302;163;0
+2026-10-29;Fábio Nunes;Sul;Assinatura Anual;Loja;1648;930;0
+2026-10-29;Elisa Rocha;Norte;Linha Essencial;Loja;176;114;0
+2026-10-29;Elisa Rocha;Norte;Linha Plus;Loja;516;321;1
+2026-10-29;Diego Faria;Sul;Serviço de Instalação;Loja;336;154;1
+2026-10-29;Ana Prado;Centro;Linha Plus;Loja;442;210;1
+2026-10-29;Elisa Rocha;Centro;Serviço de Instalação;Online;334;207;0
+2026-10-29;Gabi Torres;Norte;Linha Plus;Representante;540;327;0
+2026-10-29;Gabi Torres;Norte;Linha Essencial;Loja;247;144;1
+2026-10-29;Diego Faria;Centro;Linha Essencial;Loja;220;104;0
+2026-10-29;Diego Faria;Leste;Assinatura Anual;Loja;1259;776;1
+2026-10-29;Gabi Torres;Sul;Assinatura Anual;Loja;1132;717;1
+2026-10-29;Gabi Torres;Norte;Linha Plus;Telefone;537;319;1
+2026-10-29;Diego Faria;Leste;Assinatura Anual;Loja;1286;796;0
+2026-10-29;Diego Faria;Leste;Assinatura Anual;Representante;1484;668;0
+2026-10-29;Gabi Torres;Leste;Linha Pro;Representante;1186;609;0
+2026-10-29;Bruno Leal;Oeste;Linha Essencial;Loja;236;124;0
+2026-10-29;Bruno Leal;Leste;Serviço de Instalação;Representante;288;168;0
+2026-10-30;Fábio Nunes;Sul;Linha Pro;Representante;1110;613;0
+2026-10-30;Hugo Pires;Norte;Linha Essencial;Online;259;117;1
+2026-10-30;Ana Prado;Norte;Serviço de Instalação;Loja;336;187;1
+2026-10-30;Bruno Leal;Oeste;Serviço de Instalação;Telefone;293;144;0
+2026-10-30;Carla Dias;Norte;Linha Plus;Online;562;254;0
+2026-10-30;Ana Prado;Norte;Linha Pro;Loja;951;543;1
+2026-10-30;Gabi Torres;Centro;Serviço de Instalação;Telefone;356;222;1
+2026-10-30;Ana Prado;Leste;Assinatura Anual;Online;1451;734;0
+2026-10-30;Diego Faria;Centro;Linha Essencial;Loja;182;112;0
+2026-10-30;Hugo Pires;Centro;Serviço de Instalação;Representante;346;217;0
+2026-10-30;Hugo Pires;Sul;Linha Essencial;Representante;200;93;0
+2026-10-30;Elisa Rocha;Centro;Linha Pro;Online;984;625;0
+2026-10-30;Diego Faria;Leste;Linha Plus;Loja;605;324;0
+2026-10-30;Bruno Leal;Sul;Linha Essencial;Telefone;182;100;0
+2026-10-30;Bruno Leal;Norte;Linha Pro;Loja;1252;753;1
+2026-10-30;Carla Dias;Leste;Serviço de Instalação;Loja;305;163;0
+2026-10-30;Ana Prado;Norte;Linha Essencial;Loja;218;137;1
+2026-10-30;Hugo Pires;Leste;Linha Plus;Telefone;424;270;0
+2026-10-30;Gabi Torres;Norte;Linha Essencial;Loja;183;100;0
+2026-10-30;Fábio Nunes;Leste;Linha Essencial;Representante;232;139;0
+2026-10-30;Bruno Leal;Oeste;Serviço de Instalação;Telefone;310;150;0
+2026-10-31;Bruno Leal;Centro;Linha Essencial;Representante;251;116;0
+2026-10-31;Diego Faria;Norte;Linha Essencial;Representante;257;121;0
+2026-10-31;Ana Prado;Leste;Linha Essencial;Online;176;108;0
+2026-10-31;Hugo Pires;Centro;Linha Plus;Telefone;586;295;1
+2026-10-31;Gabi Torres;Sul;Linha Essencial;Online;226;139;0
+2026-10-31;Ana Prado;Sul;Linha Essencial;Loja;241;143;0
+2026-10-31;Carla Dias;Norte;Linha Plus;Telefone;509;245;1
+2026-10-31;Hugo Pires;Leste;Linha Plus;Telefone;589;316;0
+2026-10-31;Carla Dias;Centro;Serviço de Instalação;Telefone;285;144;0
+2026-10-31;Ana Prado;Norte;Linha Pro;Online;856;528;1
+2026-10-31;Hugo Pires;Oeste;Linha Plus;Loja;399;215;0
+2026-10-31;Fábio Nunes;Centro;Linha Pro;Online;1176;560;0
+2026-10-31;Ana Prado;Norte;Linha Essencial;Online;250;142;0
+2026-10-31;Carla Dias;Sul;Linha Essencial;Representante;230;142;0
+2026-10-31;Hugo Pires;Sul;Linha Pro;Loja;802;457;0
+2026-10-31;Bruno Leal;Sul;Linha Plus;Online;585;334;0
+2026-10-31;Fábio Nunes;Leste;Serviço de Instalação;Telefone;302;154;0
+2026-10-31;Ana Prado;Oeste;Linha Essencial;Loja;205;123;0
+2026-10-31;Fábio Nunes;Centro;Linha Pro;Online;1147;623;0
+2026-10-31;Carla Dias;Oeste;Linha Plus;Loja;565;307;1
+2026-10-31;Gabi Torres;Centro;Linha Pro;Telefone;1120;604;0
+2026-11-01;Bruno Leal;Leste;Linha Plus;Online;433;234;1
+2026-11-01;Ana Prado;Leste;Linha Essencial;Online;215;112;0
+2026-11-01;Gabi Torres;Centro;Linha Essencial;Online;216;113;0
+2026-11-01;Bruno Leal;Sul;Assinatura Anual;Online;1091;550;1
+2026-11-01;Elisa Rocha;Norte;Linha Essencial;Loja;181;88;1
+2026-11-01;Bruno Leal;Sul;Linha Essencial;Online;253;119;1
+2026-11-01;Elisa Rocha;Sul;Linha Pro;Loja;1019;535;0
+2026-11-01;Carla Dias;Leste;Linha Pro;Online;1039;538;0
+2026-11-01;Hugo Pires;Oeste;Assinatura Anual;Online;1100;500;0
+2026-11-01;Carla Dias;Centro;Serviço de Instalação;Loja;247;140;0
+2026-11-01;Diego Faria;Sul;Linha Plus;Telefone;523;240;0
+2026-11-01;Fábio Nunes;Sul;Linha Essencial;Representante;242;111;0
+2026-11-01;Gabi Torres;Centro;Linha Plus;Loja;445;283;0
+2026-11-01;Gabi Torres;Sul;Linha Pro;Representante;1025;553;1
+2026-11-01;Diego Faria;Sul;Linha Essencial;Telefone;167;99;1
+2026-11-01;Diego Faria;Centro;Linha Essencial;Telefone;212;109;1
+2026-11-01;Elisa Rocha;Sul;Linha Essencial;Online;229;138;0
+2026-11-01;Elisa Rocha;Leste;Serviço de Instalação;Representante;314;162;0
+2026-11-01;Gabi Torres;Centro;Serviço de Instalação;Loja;352;199;1
+2026-11-01;Bruno Leal;Leste;Linha Plus;Online;382;213;1
+2026-11-01;Carla Dias;Oeste;Linha Plus;Telefone;456;268;1
+2026-11-02;Ana Prado;Centro;Assinatura Anual;Online;1393;794;1
+2026-11-02;Elisa Rocha;Norte;Serviço de Instalação;Loja;327;200;1
+2026-11-02;Elisa Rocha;Centro;Assinatura Anual;Telefone;1107;639;1
+2026-11-02;Carla Dias;Norte;Linha Plus;Loja;393;202;1
+2026-11-02;Fábio Nunes;Oeste;Linha Essencial;Loja;182;113;0
+2026-11-02;Ana Prado;Leste;Serviço de Instalação;Telefone;266;157;1
+2026-11-02;Hugo Pires;Centro;Linha Plus;Loja;479;236;0
+2026-11-02;Diego Faria;Leste;Linha Essencial;Representante;230;130;0
+2026-11-02;Elisa Rocha;Oeste;Serviço de Instalação;Online;348;217;0
+2026-11-02;Gabi Torres;Norte;Linha Essencial;Loja;169;81;0
+2026-11-02;Hugo Pires;Sul;Serviço de Instalação;Online;315;188;1
+2026-11-02;Bruno Leal;Sul;Linha Essencial;Telefone;200;113;0
+2026-11-02;Bruno Leal;Oeste;Linha Essencial;Online;195;126;0
+2026-11-02;Diego Faria;Sul;Linha Essencial;Loja;238;123;1
+2026-11-02;Carla Dias;Oeste;Linha Pro;Online;926;422;1
+2026-11-02;Elisa Rocha;Centro;Linha Essencial;Telefone;255;155;0
+2026-11-02;Ana Prado;Oeste;Serviço de Instalação;Loja;255;157;0
+2026-11-02;Ana Prado;Leste;Assinatura Anual;Representante;1425;843;0
+2026-11-02;Diego Faria;Centro;Linha Essencial;Loja;240;143;0
+2026-11-02;Elisa Rocha;Sul;Serviço de Instalação;Online;316;148;1
+2026-11-02;Carla Dias;Leste;Assinatura Anual;Representante;1546;893;1
+2026-11-02;Fábio Nunes;Leste;Linha Plus;Representante;498;314;1
+2026-11-03;Elisa Rocha;Norte;Linha Plus;Online;576;271;0
+2026-11-03;Gabi Torres;Norte;Linha Essencial;Telefone;214;103;0
+2026-11-03;Carla Dias;Centro;Linha Essencial;Representante;250;135;1
+2026-11-03;Fábio Nunes;Norte;Linha Essencial;Telefone;185;119;0
+2026-11-03;Carla Dias;Sul;Assinatura Anual;Online;1268;604;0
+2026-11-03;Elisa Rocha;Sul;Linha Essencial;Telefone;161;104;0
+2026-11-03;Hugo Pires;Sul;Linha Plus;Loja;483;265;0
+2026-11-03;Ana Prado;Oeste;Linha Plus;Telefone;559;278;0
+2026-11-03;Diego Faria;Leste;Serviço de Instalação;Loja;311;182;1
+2026-11-03;Carla Dias;Sul;Assinatura Anual;Loja;1599;1026;0
+2026-11-03;Ana Prado;Sul;Assinatura Anual;Loja;1540;922;1
+2026-11-03;Ana Prado;Norte;Linha Essencial;Online;204;110;0
+2026-11-03;Ana Prado;Centro;Linha Plus;Online;422;266;1
+2026-11-03;Fábio Nunes;Centro;Linha Essencial;Loja;224;137;0
+2026-11-03;Carla Dias;Sul;Linha Pro;Representante;876;458;0
+2026-11-03;Fábio Nunes;Leste;Assinatura Anual;Loja;1089;620;0
+2026-11-03;Elisa Rocha;Leste;Linha Essencial;Loja;176;103;1
+2026-11-03;Ana Prado;Norte;Linha Pro;Online;1190;579;0
+2026-11-03;Fábio Nunes;Sul;Linha Essencial;Telefone;169;106;1
+2026-11-03;Bruno Leal;Sul;Assinatura Anual;Loja;1389;816;0
+2026-11-03;Ana Prado;Sul;Serviço de Instalação;Loja;303;153;0
+2026-11-04;Diego Faria;Norte;Linha Essencial;Online;229;137;0
+2026-11-04;Bruno Leal;Centro;Linha Essencial;Telefone;181;110;1
+2026-11-04;Ana Prado;Norte;Serviço de Instalação;Telefone;299;160;0
+2026-11-04;Elisa Rocha;Leste;Linha Essencial;Online;242;144;0
+2026-11-04;Ana Prado;Centro;Linha Plus;Representante;606;326;0
+2026-11-04;Gabi Torres;Oeste;Linha Plus;Loja;387;193;0
+2026-11-04;Ana Prado;Centro;Assinatura Anual;Telefone;1182;557;0
+2026-11-04;Elisa Rocha;Centro;Linha Plus;Loja;421;239;0
+2026-11-04;Elisa Rocha;Leste;Linha Essencial;Loja;241;136;0
+2026-11-04;Fábio Nunes;Centro;Linha Pro;Loja;1030;511;1
+2026-11-04;Carla Dias;Leste;Linha Essencial;Online;180;85;1
+2026-11-04;Gabi Torres;Leste;Linha Pro;Representante;816;414;1
+2026-11-04;Diego Faria;Sul;Linha Essencial;Representante;208;107;1
+2026-11-04;Ana Prado;Sul;Assinatura Anual;Telefone;1678;892;0
+2026-11-04;Fábio Nunes;Centro;Linha Plus;Telefone;404;195;0
+2026-11-04;Hugo Pires;Centro;Linha Essencial;Online;199;116;0
+2026-11-04;Ana Prado;Norte;Linha Essencial;Representante;215;100;1
+2026-11-04;Carla Dias;Norte;Linha Essencial;Telefone;201;93;0
+2026-11-04;Fábio Nunes;Sul;Linha Essencial;Online;192;102;1
+2026-11-04;Ana Prado;Sul;Linha Plus;Online;541;254;1
+2026-11-04;Diego Faria;Sul;Serviço de Instalação;Online;323;176;1
+2026-11-05;Carla Dias;Centro;Linha Plus;Representante;424;267;0
+2026-11-05;Carla Dias;Oeste;Linha Pro;Loja;1077;666;0
+2026-11-05;Elisa Rocha;Oeste;Linha Pro;Telefone;1209;743;0
+2026-11-05;Bruno Leal;Leste;Linha Plus;Loja;413;204;0
+2026-11-05;Fábio Nunes;Norte;Linha Essencial;Online;198;102;0
+2026-11-05;Gabi Torres;Centro;Linha Essencial;Telefone;171;106;0
+2026-11-05;Carla Dias;Norte;Serviço de Instalação;Online;246;135;1
+2026-11-05;Carla Dias;Sul;Serviço de Instalação;Telefone;310;155;1
+2026-11-05;Gabi Torres;Sul;Serviço de Instalação;Online;364;174;1
+2026-11-05;Hugo Pires;Centro;Linha Essencial;Online;173;109;0
+2026-11-05;Ana Prado;Leste;Linha Plus;Online;582;265;0
+2026-11-05;Fábio Nunes;Centro;Linha Essencial;Representante;236;113;0
+2026-11-05;Ana Prado;Leste;Linha Plus;Loja;584;377;0
+2026-11-05;Gabi Torres;Centro;Linha Plus;Telefone;578;273;0
+2026-11-05;Bruno Leal;Norte;Linha Pro;Loja;884;412;0
+2026-11-05;Bruno Leal;Norte;Serviço de Instalação;Loja;340;193;1
+2026-11-05;Diego Faria;Centro;Linha Essencial;Loja;193;121;0
+2026-11-05;Carla Dias;Centro;Serviço de Instalação;Telefone;365;236;1
+2026-11-05;Fábio Nunes;Centro;Serviço de Instalação;Telefone;323;166;0
+2026-11-05;Gabi Torres;Sul;Assinatura Anual;Online;1578;899;0
+2026-11-05;Bruno Leal;Norte;Linha Plus;Online;592;320;1
+2026-11-05;Elisa Rocha;Centro;Assinatura Anual;Telefone;1252;564;0
+2026-11-06;Bruno Leal;Norte;Linha Plus;Online;599;286;0
+2026-11-06;Elisa Rocha;Sul;Serviço de Instalação;Telefone;274;125;1
+2026-11-06;Gabi Torres;Centro;Serviço de Instalação;Loja;375;243;0
+2026-11-06;Gabi Torres;Leste;Serviço de Instalação;Loja;274;171;0
+2026-11-06;Fábio Nunes;Leste;Linha Essencial;Representante;226;112;1
+2026-11-06;Diego Faria;Norte;Linha Plus;Representante;420;247;0
+2026-11-06;Carla Dias;Oeste;Linha Essencial;Telefone;242;143;1
+2026-11-06;Gabi Torres;Norte;Linha Plus;Online;600;320;0
+2026-11-06;Diego Faria;Centro;Linha Essencial;Loja;201;129;0
+2026-11-06;Gabi Torres;Oeste;Linha Plus;Representante;405;248;1
+2026-11-06;Ana Prado;Centro;Linha Plus;Online;598;281;0
+2026-11-06;Elisa Rocha;Sul;Linha Essencial;Telefone;230;140;0
+2026-11-06;Bruno Leal;Leste;Linha Plus;Telefone;421;232;0
+2026-11-06;Diego Faria;Norte;Linha Plus;Loja;539;338;1
+2026-11-06;Bruno Leal;Leste;Assinatura Anual;Telefone;1431;721;0
+2026-11-06;Diego Faria;Leste;Linha Essencial;Representante;237;143;0
+2026-11-06;Diego Faria;Centro;Linha Essencial;Loja;219;135;1
+2026-11-06;Carla Dias;Norte;Linha Pro;Loja;1116;534;0
+2026-11-06;Gabi Torres;Leste;Linha Essencial;Representante;223;113;0
+2026-11-06;Diego Faria;Norte;Linha Essencial;Online;229;119;0
+2026-11-06;Elisa Rocha;Leste;Linha Pro;Representante;922;470;0
+2026-11-07;Ana Prado;Sul;Serviço de Instalação;Loja;270;164;1
+2026-11-07;Elisa Rocha;Oeste;Linha Essencial;Loja;181;86;1
+2026-11-07;Hugo Pires;Sul;Linha Pro;Online;1216;550;1
+2026-11-07;Carla Dias;Leste;Linha Essencial;Telefone;174;98;0
+2026-11-07;Ana Prado;Sul;Linha Plus;Representante;576;263;0
+2026-11-07;Hugo Pires;Centro;Assinatura Anual;Representante;1185;568;0
+2026-11-07;Bruno Leal;Sul;Assinatura Anual;Online;1518;946;0
+2026-11-07;Ana Prado;Leste;Linha Essencial;Online;239;119;1
+2026-11-07;Carla Dias;Leste;Serviço de Instalação;Online;361;199;0
+2026-11-07;Ana Prado;Centro;Linha Plus;Online;540;270;1
+2026-11-07;Elisa Rocha;Sul;Linha Plus;Telefone;403;206;1
+2026-11-07;Diego Faria;Norte;Linha Pro;Representante;1270;805;1
+2026-11-07;Gabi Torres;Norte;Linha Pro;Loja;1203;649;1
+2026-11-07;Carla Dias;Sul;Linha Plus;Telefone;601;325;0
+2026-11-07;Bruno Leal;Sul;Serviço de Instalação;Loja;297;152;0
+2026-11-07;Gabi Torres;Leste;Linha Essencial;Online;234;110;1
+2026-11-07;Bruno Leal;Norte;Linha Essencial;Loja;188;106;0
+2026-11-07;Diego Faria;Leste;Assinatura Anual;Online;1458;841;0
+2026-11-07;Elisa Rocha;Sul;Serviço de Instalação;Loja;348;225;0
+2026-11-07;Ana Prado;Centro;Linha Essencial;Online;235;114;1
+2026-11-07;Carla Dias;Leste;Linha Plus;Online;397;180;0
+2026-11-08;Ana Prado;Norte;Linha Plus;Loja;475;233;1
+2026-11-08;Fábio Nunes;Centro;Assinatura Anual;Representante;1452;940;1
+2026-11-08;Diego Faria;Oeste;Serviço de Instalação;Online;308;192;0
+2026-11-08;Hugo Pires;Norte;Linha Essencial;Online;196;114;1
+2026-11-08;Bruno Leal;Sul;Linha Essencial;Online;181;103;1
+2026-11-08;Hugo Pires;Leste;Linha Essencial;Loja;170;106;0
+2026-11-08;Carla Dias;Norte;Linha Essencial;Loja;224;111;1
+2026-11-08;Gabi Torres;Norte;Linha Pro;Online;899;472;1
+2026-11-08;Bruno Leal;Norte;Linha Essencial;Online;246;124;0
+2026-11-08;Ana Prado;Sul;Assinatura Anual;Loja;1462;668;0
+2026-11-08;Fábio Nunes;Norte;Linha Plus;Loja;521;334;0
+2026-11-08;Carla Dias;Sul;Linha Pro;Loja;1232;717;1
+2026-11-08;Gabi Torres;Sul;Linha Plus;Telefone;499;281;0
+2026-11-08;Elisa Rocha;Norte;Linha Essencial;Loja;240;146;1
+2026-11-08;Fábio Nunes;Norte;Linha Essencial;Representante;261;118;0
+2026-11-08;Hugo Pires;Leste;Linha Essencial;Telefone;245;145;0
+2026-11-08;Gabi Torres;Centro;Linha Essencial;Telefone;253;155;1
+2026-11-08;Elisa Rocha;Leste;Linha Pro;Telefone;1199;566;1
+2026-11-08;Hugo Pires;Leste;Linha Pro;Telefone;1177;572;0
+2026-11-08;Fábio Nunes;Sul;Linha Plus;Online;439;262;0
+2026-11-08;Bruno Leal;Norte;Linha Plus;Online;483;298;1
+2026-11-08;Bruno Leal;Leste;Assinatura Anual;Loja;1608;788;0
+2026-11-09;Fábio Nunes;Centro;Linha Essencial;Loja;191;102;1
+2026-11-09;Diego Faria;Centro;Serviço de Instalação;Representante;243;140;1
+2026-11-09;Elisa Rocha;Centro;Serviço de Instalação;Loja;305;176;1
+2026-11-09;Bruno Leal;Leste;Linha Pro;Online;1094;548;0
+2026-11-09;Elisa Rocha;Oeste;Linha Pro;Representante;1251;634;0
+2026-11-09;Diego Faria;Sul;Linha Essencial;Online;204;104;0
+2026-11-09;Hugo Pires;Centro;Serviço de Instalação;Online;263;150;0
+2026-11-09;Hugo Pires;Sul;Linha Pro;Loja;1066;590;0
+2026-11-09;Fábio Nunes;Sul;Serviço de Instalação;Loja;375;206;1
+2026-11-09;Diego Faria;Leste;Serviço de Instalação;Online;250;149;0
+2026-11-09;Carla Dias;Centro;Linha Essencial;Online;249;117;1
+2026-11-09;Diego Faria;Sul;Assinatura Anual;Representante;1694;1051;0
+2026-11-09;Ana Prado;Sul;Linha Essencial;Online;170;106;1
+2026-11-09;Bruno Leal;Centro;Linha Essencial;Online;200;110;1
+2026-11-09;Carla Dias;Sul;Linha Essencial;Telefone;247;133;0
+2026-11-09;Fábio Nunes;Leste;Linha Essencial;Representante;204;117;1
+2026-11-09;Ana Prado;Centro;Linha Essencial;Loja;170;89;0
+2026-11-09;Bruno Leal;Centro;Linha Pro;Loja;914;421;0
+2026-11-09;Bruno Leal;Sul;Linha Plus;Telefone;435;234;0
+2026-11-09;Bruno Leal;Leste;Linha Pro;Representante;976;467;0
+2026-11-09;Diego Faria;Oeste;Linha Pro;Representante;909;464;1
+2026-11-10;Diego Faria;Sul;Serviço de Instalação;Loja;258;144;0
+2026-11-10;Ana Prado;Leste;Linha Pro;Online;828;495;0
+2026-11-10;Ana Prado;Centro;Linha Essencial;Loja;243;119;0
+2026-11-10;Fábio Nunes;Centro;Linha Plus;Online;484;269;0
+2026-11-10;Ana Prado;Sul;Linha Plus;Online;421;262;0
+2026-11-10;Fábio Nunes;Centro;Linha Essencial;Online;196;125;0
+2026-11-10;Ana Prado;Oeste;Linha Plus;Online;596;368;0
+2026-11-10;Gabi Torres;Leste;Linha Plus;Loja;486;240;0
+2026-11-10;Gabi Torres;Norte;Linha Pro;Online;1024;621;0
+2026-11-10;Hugo Pires;Oeste;Linha Essencial;Online;164;96;0
+2026-11-10;Carla Dias;Sul;Linha Essencial;Telefone;220;120;1
+2026-11-10;Carla Dias;Oeste;Linha Essencial;Representante;197;110;0
+2026-11-10;Bruno Leal;Oeste;Linha Pro;Online;941;548;1
+2026-11-10;Diego Faria;Sul;Linha Plus;Online;405;186;0
+2026-11-10;Ana Prado;Norte;Linha Pro;Online;828;430;1
+2026-11-10;Hugo Pires;Norte;Serviço de Instalação;Representante;282;150;0
+2026-11-10;Elisa Rocha;Oeste;Linha Plus;Online;486;254;0
+2026-11-10;Elisa Rocha;Leste;Linha Essencial;Online;214;119;0
+2026-11-10;Bruno Leal;Sul;Linha Essencial;Loja;207;114;1
+2026-11-10;Elisa Rocha;Oeste;Linha Essencial;Loja;212;96;0
+2026-11-10;Carla Dias;Leste;Linha Pro;Telefone;878;454;0
+2026-11-11;Hugo Pires;Leste;Serviço de Instalação;Online;342;182;0
+2026-11-11;Hugo Pires;Centro;Serviço de Instalação;Online;380;195;1
+2026-11-11;Bruno Leal;Sul;Assinatura Anual;Online;1241;604;0
+2026-11-11;Ana Prado;Centro;Linha Essencial;Representante;211;117;0
+2026-11-11;Carla Dias;Oeste;Linha Pro;Online;843;454;0
+2026-11-11;Ana Prado;Centro;Linha Essencial;Telefone;246;147;1
+2026-11-11;Carla Dias;Sul;Linha Pro;Online;1227;622;1
+2026-11-11;Fábio Nunes;Centro;Linha Essencial;Loja;229;104;0
+2026-11-11;Elisa Rocha;Centro;Linha Essencial;Representante;166;105;0
+2026-11-11;Elisa Rocha;Leste;Linha Pro;Loja;1099;571;0
+2026-11-11;Carla Dias;Oeste;Serviço de Instalação;Loja;320;163;0
+2026-11-11;Elisa Rocha;Centro;Assinatura Anual;Representante;1257;656;0
+2026-11-11;Bruno Leal;Sul;Linha Pro;Loja;1128;714;1
+2026-11-11;Elisa Rocha;Sul;Assinatura Anual;Telefone;1441;848;0
+2026-11-11;Carla Dias;Norte;Linha Essencial;Telefone;235;141;1
+2026-11-11;Hugo Pires;Norte;Linha Pro;Loja;1040;662;1
+2026-11-11;Ana Prado;Norte;Serviço de Instalação;Representante;266;128;0
+2026-11-11;Hugo Pires;Sul;Serviço de Instalação;Telefone;369;231;0
+2026-11-11;Ana Prado;Sul;Linha Essencial;Telefone;215;107;1
+2026-11-11;Fábio Nunes;Sul;Serviço de Instalação;Loja;273;129;0
+2026-11-11;Ana Prado;Sul;Linha Pro;Online;1121;545;0
+2026-11-11;Diego Faria;Leste;Assinatura Anual;Online;1397;758;0
+2026-11-12;Bruno Leal;Leste;Assinatura Anual;Loja;1109;616;0
+2026-11-12;Ana Prado;Norte;Linha Pro;Loja;1018;619;1
+2026-11-12;Fábio Nunes;Sul;Linha Essencial;Loja;236;142;0
+2026-11-12;Elisa Rocha;Sul;Linha Essencial;Online;175;90;0
+2026-11-12;Bruno Leal;Leste;Linha Essencial;Online;233;149;0
+2026-11-12;Ana Prado;Oeste;Assinatura Anual;Online;1713;1052;0
+2026-11-12;Bruno Leal;Centro;Serviço de Instalação;Loja;280;173;0
+2026-11-12;Ana Prado;Sul;Serviço de Instalação;Loja;362;210;0
+2026-11-12;Carla Dias;Leste;Linha Pro;Representante;1168;731;0
+2026-11-12;Carla Dias;Norte;Serviço de Instalação;Loja;249;135;0
+2026-11-12;Fábio Nunes;Leste;Assinatura Anual;Telefone;1626;937;0
+2026-11-12;Elisa Rocha;Oeste;Linha Plus;Loja;534;344;1
+2026-11-12;Fábio Nunes;Centro;Linha Essencial;Loja;251;138;0
+2026-11-12;Hugo Pires;Sul;Linha Essencial;Loja;212;130;0
+2026-11-12;Hugo Pires;Centro;Linha Plus;Representante;396;217;1
+2026-11-12;Diego Faria;Centro;Linha Pro;Online;1004;530;0
+2026-11-12;Elisa Rocha;Leste;Linha Plus;Representante;614;298;1
+2026-11-12;Carla Dias;Oeste;Linha Essencial;Loja;215;136;1
+2026-11-12;Bruno Leal;Sul;Linha Essencial;Online;221;112;0
+2026-11-12;Ana Prado;Norte;Linha Plus;Telefone;418;246;1
+2026-11-12;Bruno Leal;Oeste;Assinatura Anual;Representante;1312;837;0
+2026-11-13;Bruno Leal;Centro;Linha Plus;Loja;509;259;1
+2026-11-13;Gabi Torres;Sul;Linha Essencial;Telefone;202;106;0
+2026-11-13;Gabi Torres;Norte;Linha Essencial;Online;235;136;0
+2026-11-13;Carla Dias;Oeste;Linha Essencial;Loja;263;149;0
+2026-11-13;Elisa Rocha;Leste;Linha Plus;Telefone;573;332;0
+2026-11-13;Elisa Rocha;Norte;Assinatura Anual;Loja;1611;1043;0
+2026-11-13;Gabi Torres;Sul;Linha Essencial;Loja;231;115;0
+2026-11-13;Elisa Rocha;Norte;Serviço de Instalação;Telefone;369;218;1
+2026-11-13;Gabi Torres;Leste;Linha Essencial;Loja;168;83;0
+2026-11-13;Carla Dias;Leste;Linha Plus;Loja;613;360;1
+2026-11-13;Elisa Rocha;Centro;Serviço de Instalação;Online;360;217;1
+2026-11-13;Diego Faria;Leste;Serviço de Instalação;Representante;290;148;0
+2026-11-13;Diego Faria;Oeste;Linha Pro;Loja;877;523;0
+2026-11-13;Ana Prado;Norte;Linha Plus;Representante;549;273;0
+2026-11-13;Diego Faria;Norte;Linha Essencial;Loja;245;144;1
+2026-11-13;Ana Prado;Oeste;Linha Essencial;Representante;169;86;0
+2026-11-13;Elisa Rocha;Sul;Linha Essencial;Telefone;164;86;1
+2026-11-13;Bruno Leal;Sul;Linha Plus;Loja;593;306;0
+2026-11-13;Elisa Rocha;Sul;Linha Essencial;Loja;248;122;0
+2026-11-13;Carla Dias;Oeste;Linha Plus;Loja;493;273;1
+2026-11-13;Bruno Leal;Centro;Linha Pro;Telefone;976;507;1
+2026-11-14;Diego Faria;Norte;Linha Plus;Loja;466;247;0
+2026-11-14;Hugo Pires;Sul;Linha Pro;Online;1280;691;0
+2026-11-14;Ana Prado;Centro;Linha Essencial;Telefone;243;158;0
+2026-11-14;Diego Faria;Leste;Linha Essencial;Loja;167;92;0
+2026-11-14;Carla Dias;Sul;Linha Plus;Representante;445;223;1
+2026-11-14;Diego Faria;Oeste;Assinatura Anual;Loja;1565;831;0
+2026-11-14;Diego Faria;Centro;Serviço de Instalação;Representante;359;187;0
+2026-11-14;Carla Dias;Centro;Linha Plus;Representante;583;278;0
+2026-11-14;Hugo Pires;Oeste;Linha Pro;Representante;905;546;1
+2026-11-14;Carla Dias;Norte;Assinatura Anual;Loja;1707;778;0
+2026-11-14;Diego Faria;Leste;Linha Plus;Representante;560;327;1
+2026-11-14;Diego Faria;Norte;Linha Pro;Loja;958;507;1
+2026-11-14;Fábio Nunes;Sul;Serviço de Instalação;Telefone;290;184;0
+2026-11-14;Ana Prado;Oeste;Linha Pro;Representante;1204;720;1
+2026-11-14;Bruno Leal;Norte;Linha Plus;Online;492;309;1
+2026-11-14;Gabi Torres;Norte;Linha Plus;Loja;470;235;0
+2026-11-14;Elisa Rocha;Oeste;Linha Pro;Online;899;445;0
+2026-11-14;Bruno Leal;Centro;Linha Plus;Representante;464;268;0
+2026-11-14;Diego Faria;Sul;Assinatura Anual;Telefone;1700;997;0
+2026-11-14;Ana Prado;Leste;Linha Pro;Telefone;935;447;0
+2026-11-14;Carla Dias;Oeste;Linha Pro;Online;897;489;0
+2026-11-14;Elisa Rocha;Sul;Serviço de Instalação;Online;261;154;1
+2026-11-15;Diego Faria;Sul;Serviço de Instalação;Representante;382;214;0
+2026-11-15;Elisa Rocha;Sul;Linha Plus;Online;608;344;0
+2026-11-15;Fábio Nunes;Leste;Linha Essencial;Representante;167;88;0
+2026-11-15;Hugo Pires;Sul;Serviço de Instalação;Online;260;167;1
+2026-11-15;Bruno Leal;Sul;Linha Plus;Loja;459;290;0
+2026-11-15;Carla Dias;Sul;Linha Essencial;Loja;180;86;0
+2026-11-15;Hugo Pires;Centro;Linha Pro;Representante;921;427;1
+2026-11-15;Ana Prado;Sul;Serviço de Instalação;Loja;267;126;0
+2026-11-15;Fábio Nunes;Norte;Linha Essencial;Online;217;109;1
+2026-11-15;Carla Dias;Sul;Linha Essencial;Representante;190;119;1
+2026-11-15;Bruno Leal;Sul;Linha Pro;Online;1109;579;1
+2026-11-15;Diego Faria;Leste;Linha Essencial;Online;183;100;0
+2026-11-15;Diego Faria;Leste;Linha Essencial;Telefone;228;130;0
+2026-11-15;Carla Dias;Sul;Linha Pro;Loja;1293;811;1
+2026-11-15;Carla Dias;Sul;Linha Plus;Online;471;304;0
+2026-11-15;Hugo Pires;Leste;Assinatura Anual;Loja;1170;528;0
+2026-11-15;Fábio Nunes;Sul;Assinatura Anual;Loja;1291;817;0
+2026-11-15;Gabi Torres;Oeste;Serviço de Instalação;Online;295;184;0
+2026-11-15;Hugo Pires;Oeste;Linha Plus;Loja;513;244;0
+2026-11-15;Carla Dias;Leste;Serviço de Instalação;Online;244;117;0
+2026-11-15;Ana Prado;Oeste;Linha Plus;Loja;506;245;1
+2026-11-16;Elisa Rocha;Centro;Serviço de Instalação;Representante;310;162;0
+2026-11-16;Hugo Pires;Centro;Serviço de Instalação;Online;257;122;0
+2026-11-16;Hugo Pires;Leste;Serviço de Instalação;Loja;365;228;0
+2026-11-16;Ana Prado;Oeste;Linha Plus;Online;412;219;0
+2026-11-16;Carla Dias;Leste;Linha Plus;Representante;563;327;0
+2026-11-16;Elisa Rocha;Centro;Linha Essencial;Online;206;106;0
+2026-11-16;Fábio Nunes;Centro;Linha Pro;Online;970;547;1
+2026-11-16;Bruno Leal;Oeste;Linha Pro;Loja;1170;631;0
+2026-11-16;Fábio Nunes;Sul;Linha Essencial;Online;250;113;0
+2026-11-16;Ana Prado;Sul;Linha Plus;Loja;384;207;0
+2026-11-16;Ana Prado;Norte;Serviço de Instalação;Representante;323;207;0
+2026-11-16;Carla Dias;Oeste;Linha Plus;Online;549;284;0
+2026-11-16;Diego Faria;Norte;Serviço de Instalação;Loja;282;180;0
+2026-11-16;Gabi Torres;Norte;Serviço de Instalação;Online;337;195;0
+2026-11-16;Ana Prado;Norte;Assinatura Anual;Online;1247;609;0
+2026-11-16;Ana Prado;Sul;Linha Essencial;Telefone;183;93;0
+2026-11-16;Carla Dias;Oeste;Linha Pro;Representante;1302;780;0
+2026-11-16;Bruno Leal;Leste;Assinatura Anual;Representante;1318;793;1
+2026-11-16;Ana Prado;Leste;Assinatura Anual;Loja;1366;845;0
+2026-11-16;Hugo Pires;Oeste;Serviço de Instalação;Representante;263;149;0
+2026-11-16;Hugo Pires;Sul;Linha Essencial;Telefone;261;165;1
+2026-11-17;Bruno Leal;Centro;Serviço de Instalação;Representante;347;200;0
+2026-11-17;Fábio Nunes;Centro;Linha Plus;Representante;601;312;0
+2026-11-17;Bruno Leal;Leste;Linha Essencial;Online;245;133;1
+2026-11-17;Bruno Leal;Leste;Linha Essencial;Telefone;229;114;1
+2026-11-17;Diego Faria;Centro;Linha Plus;Loja;507;228;0
+2026-11-17;Ana Prado;Sul;Linha Essencial;Loja;209;134;1
+2026-11-17;Hugo Pires;Sul;Linha Plus;Loja;532;261;0
+2026-11-17;Ana Prado;Centro;Linha Essencial;Online;187;85;1
+2026-11-17;Diego Faria;Norte;Linha Plus;Loja;476;226;1
+2026-11-17;Elisa Rocha;Norte;Linha Essencial;Telefone;213;122;0
+2026-11-17;Ana Prado;Sul;Linha Essencial;Loja;175;92;0
+2026-11-17;Carla Dias;Centro;Linha Plus;Representante;541;350;0
+2026-11-17;Diego Faria;Sul;Linha Plus;Loja;449;220;0
+2026-11-17;Hugo Pires;Norte;Linha Plus;Representante;493;244;0
+2026-11-17;Carla Dias;Centro;Linha Plus;Representante;400;227;1
+2026-11-17;Carla Dias;Centro;Linha Essencial;Representante;193;123;0
+2026-11-17;Ana Prado;Leste;Linha Essencial;Telefone;179;109;0
+2026-11-17;Diego Faria;Centro;Linha Pro;Loja;1174;671;1
+2026-11-17;Diego Faria;Sul;Linha Plus;Loja;548;271;0
+2026-11-17;Fábio Nunes;Norte;Linha Plus;Online;546;331;0
+2026-11-17;Elisa Rocha;Norte;Assinatura Anual;Online;1135;520;0
+2026-11-18;Fábio Nunes;Sul;Serviço de Instalação;Online;293;147;0
+2026-11-18;Gabi Torres;Norte;Linha Essencial;Telefone;183;97;0
+2026-11-18;Ana Prado;Centro;Linha Essencial;Loja;205;131;1
+2026-11-18;Elisa Rocha;Norte;Linha Pro;Loja;954;447;0
+2026-11-18;Hugo Pires;Oeste;Serviço de Instalação;Telefone;289;134;0
+2026-11-18;Hugo Pires;Sul;Linha Plus;Loja;533;299;0
+2026-11-18;Ana Prado;Sul;Linha Plus;Representante;428;251;0
+2026-11-18;Carla Dias;Sul;Linha Essencial;Telefone;185;85;0
+2026-11-18;Diego Faria;Leste;Linha Pro;Online;1139;640;0
+2026-11-18;Elisa Rocha;Norte;Serviço de Instalação;Representante;278;148;1
+2026-11-18;Carla Dias;Leste;Linha Plus;Loja;432;216;0
+2026-11-18;Ana Prado;Oeste;Assinatura Anual;Loja;1704;977;1
+2026-11-18;Diego Faria;Leste;Linha Pro;Loja;1125;652;0
+2026-11-18;Elisa Rocha;Norte;Linha Essencial;Online;239;109;0
+2026-11-18;Ana Prado;Leste;Linha Pro;Loja;872;409;1
+2026-11-18;Carla Dias;Oeste;Serviço de Instalação;Online;313;176;1
+2026-11-18;Hugo Pires;Oeste;Serviço de Instalação;Loja;321;155;1
+2026-11-18;Elisa Rocha;Norte;Serviço de Instalação;Telefone;353;227;0
+2026-11-18;Gabi Torres;Norte;Serviço de Instalação;Loja;383;176;0
+2026-11-18;Ana Prado;Sul;Linha Essencial;Representante;256;163;1
+2026-11-18;Elisa Rocha;Norte;Linha Plus;Loja;416;228;0
+2026-11-18;Carla Dias;Norte;Linha Essencial;Loja;205;122;0
+2026-11-19;Gabi Torres;Centro;Linha Essencial;Telefone;175;95;1
+2026-11-19;Ana Prado;Leste;Linha Plus;Online;598;381;0
+2026-11-19;Ana Prado;Oeste;Serviço de Instalação;Loja;261;126;0
+2026-11-19;Elisa Rocha;Leste;Linha Essencial;Loja;242;137;0
+2026-11-19;Hugo Pires;Centro;Linha Essencial;Online;202;125;1
+2026-11-19;Bruno Leal;Norte;Linha Pro;Telefone;1055;476;0
+2026-11-19;Ana Prado;Leste;Linha Pro;Online;940;556;1
+2026-11-19;Diego Faria;Centro;Linha Essencial;Loja;219;125;1
+2026-11-19;Ana Prado;Leste;Linha Plus;Representante;571;318;0
+2026-11-19;Carla Dias;Oeste;Serviço de Instalação;Representante;245;154;0
+2026-11-19;Ana Prado;Centro;Linha Essencial;Loja;263;120;0
+2026-11-19;Hugo Pires;Oeste;Assinatura Anual;Loja;1450;789;0
+2026-11-19;Ana Prado;Leste;Linha Essencial;Online;196;124;0
+2026-11-19;Hugo Pires;Sul;Linha Essencial;Telefone;178;105;0
+2026-11-19;Diego Faria;Leste;Linha Pro;Online;865;409;0
+2026-11-19;Ana Prado;Norte;Assinatura Anual;Representante;1222;651;1
+2026-11-19;Hugo Pires;Centro;Linha Plus;Loja;525;326;0
+2026-11-19;Elisa Rocha;Centro;Linha Essencial;Loja;174;100;0
+2026-11-19;Ana Prado;Sul;Linha Pro;Representante;909;551;0
+2026-11-19;Diego Faria;Centro;Linha Plus;Online;420;217;0
+2026-11-19;Carla Dias;Centro;Serviço de Instalação;Loja;267;136;0
+2026-11-20;Fábio Nunes;Oeste;Assinatura Anual;Online;1099;623;1
+2026-11-20;Carla Dias;Leste;Linha Essencial;Loja;185;113;1
+2026-11-20;Diego Faria;Sul;Linha Essencial;Online;186;103;0
+2026-11-20;Gabi Torres;Sul;Linha Essencial;Loja;177;114;1
+2026-11-20;Carla Dias;Oeste;Linha Plus;Loja;573;281;1
+2026-11-20;Bruno Leal;Leste;Serviço de Instalação;Representante;339;182;0
+2026-11-20;Ana Prado;Oeste;Assinatura Anual;Loja;1298;635;1
+2026-11-20;Hugo Pires;Norte;Linha Essencial;Representante;234;113;1
+2026-11-20;Hugo Pires;Norte;Linha Plus;Telefone;442;211;0
+2026-11-20;Bruno Leal;Leste;Linha Plus;Online;479;258;1
+2026-11-20;Diego Faria;Oeste;Linha Plus;Loja;501;321;1
+2026-11-20;Bruno Leal;Norte;Assinatura Anual;Telefone;1538;896;0
+2026-11-20;Gabi Torres;Norte;Linha Essencial;Online;192;122;0
+2026-11-20;Carla Dias;Sul;Linha Essencial;Representante;210;113;1
+2026-11-20;Hugo Pires;Norte;Linha Essencial;Loja;244;145;0
+2026-11-20;Hugo Pires;Leste;Linha Plus;Loja;585;331;0
+2026-11-20;Diego Faria;Centro;Linha Essencial;Online;253;160;0
+2026-11-20;Diego Faria;Norte;Serviço de Instalação;Online;368;222;0
+2026-11-20;Ana Prado;Leste;Linha Essencial;Loja;197;120;0
+2026-11-20;Diego Faria;Leste;Linha Plus;Loja;550;286;1
+2026-11-20;Elisa Rocha;Oeste;Serviço de Instalação;Representante;306;140;0
+2026-11-21;Gabi Torres;Norte;Linha Essencial;Telefone;192;116;0
+2026-11-21;Elisa Rocha;Leste;Serviço de Instalação;Loja;323;175;0
+2026-11-21;Gabi Torres;Leste;Linha Plus;Loja;505;268;1
+2026-11-21;Elisa Rocha;Sul;Assinatura Anual;Telefone;1647;808;1
+2026-11-21;Carla Dias;Sul;Linha Essencial;Representante;219;138;0
+2026-11-21;Elisa Rocha;Norte;Linha Essencial;Representante;212;125;1
+2026-11-21;Fábio Nunes;Oeste;Linha Pro;Loja;1307;841;1
+2026-11-21;Fábio Nunes;Leste;Linha Pro;Loja;999;494;1
+2026-11-21;Ana Prado;Norte;Linha Pro;Loja;1002;586;0
+2026-11-21;Hugo Pires;Leste;Serviço de Instalação;Online;255;157;1
+2026-11-21;Hugo Pires;Centro;Linha Essencial;Loja;194;110;0
+2026-11-21;Bruno Leal;Norte;Linha Plus;Online;465;297;0
+2026-11-21;Hugo Pires;Norte;Linha Essencial;Online;197;108;1
+2026-11-21;Ana Prado;Oeste;Linha Essencial;Loja;193;111;1
+2026-11-21;Hugo Pires;Centro;Linha Essencial;Loja;213;135;0
+2026-11-21;Diego Faria;Oeste;Linha Essencial;Representante;202;96;0
+2026-11-21;Bruno Leal;Centro;Linha Plus;Loja;609;336;0
+2026-11-21;Gabi Torres;Leste;Linha Essencial;Loja;173;93;0
+2026-11-21;Ana Prado;Sul;Serviço de Instalação;Online;242;141;1
+2026-11-21;Fábio Nunes;Leste;Linha Plus;Online;609;356;1
+2026-11-21;Elisa Rocha;Leste;Linha Pro;Telefone;1112;533;0
+2026-11-21;Carla Dias;Sul;Linha Pro;Telefone;873;556;0
+2026-11-22;Carla Dias;Norte;Serviço de Instalação;Online;345;174;0
+2026-11-22;Gabi Torres;Oeste;Serviço de Instalação;Online;352;165;1
+2026-11-22;Fábio Nunes;Leste;Serviço de Instalação;Telefone;249;161;1
+2026-11-22;Carla Dias;Leste;Linha Essencial;Loja;188;98;0
+2026-11-22;Diego Faria;Sul;Linha Essencial;Representante;215;98;0
+2026-11-22;Ana Prado;Oeste;Assinatura Anual;Online;1577;963;0
+2026-11-22;Hugo Pires;Sul;Linha Plus;Online;406;244;1
+2026-11-22;Carla Dias;Centro;Linha Plus;Online;593;350;0
+2026-11-22;Bruno Leal;Centro;Linha Essencial;Loja;260;122;0
+2026-11-22;Elisa Rocha;Norte;Serviço de Instalação;Representante;371;235;1
+2026-11-22;Bruno Leal;Leste;Assinatura Anual;Telefone;1125;680;0
+2026-11-22;Ana Prado;Sul;Linha Pro;Loja;892;413;1
+2026-11-22;Hugo Pires;Oeste;Linha Essencial;Loja;184;113;0
+2026-11-22;Ana Prado;Sul;Linha Essencial;Representante;171;109;1
+2026-11-22;Bruno Leal;Norte;Linha Plus;Loja;585;282;0
+2026-11-22;Ana Prado;Centro;Linha Pro;Telefone;961;438;0
+2026-11-22;Bruno Leal;Sul;Linha Plus;Telefone;390;223;1
+2026-11-22;Ana Prado;Centro;Linha Essencial;Loja;199;118;1
+2026-11-22;Bruno Leal;Oeste;Assinatura Anual;Telefone;1535;983;0
+2026-11-22;Hugo Pires;Norte;Assinatura Anual;Telefone;1118;619;0
+2026-11-22;Carla Dias;Leste;Linha Essencial;Loja;200;122;1
+2026-11-23;Carla Dias;Sul;Linha Pro;Loja;924;468;0
+2026-11-23;Carla Dias;Norte;Assinatura Anual;Representante;1398;830;0
+2026-11-23;Carla Dias;Norte;Linha Essencial;Online;250;128;0
+2026-11-23;Ana Prado;Sul;Serviço de Instalação;Loja;347;197;1
+2026-11-23;Elisa Rocha;Centro;Assinatura Anual;Loja;1442;652;0
+2026-11-23;Bruno Leal;Leste;Linha Pro;Representante;875;515;0
+2026-11-23;Bruno Leal;Sul;Linha Essencial;Loja;260;144;0
+2026-11-23;Bruno Leal;Centro;Linha Essencial;Loja;233;116;0
+2026-11-23;Fábio Nunes;Sul;Linha Essencial;Loja;219;128;1
+2026-11-23;Diego Faria;Sul;Serviço de Instalação;Telefone;377;171;1
+2026-11-23;Ana Prado;Centro;Linha Plus;Loja;528;252;0
+2026-11-23;Gabi Torres;Sul;Assinatura Anual;Loja;1218;631;0
+2026-11-23;Carla Dias;Centro;Linha Essencial;Online;233;126;1
+2026-11-23;Hugo Pires;Centro;Assinatura Anual;Telefone;1492;715;1
+2026-11-23;Diego Faria;Oeste;Linha Plus;Loja;462;297;0
+2026-11-23;Bruno Leal;Norte;Serviço de Instalação;Telefone;365;228;0
+2026-11-23;Carla Dias;Oeste;Linha Plus;Telefone;399;259;0
+2026-11-23;Elisa Rocha;Centro;Linha Plus;Representante;540;341;0
+2026-11-23;Hugo Pires;Norte;Serviço de Instalação;Representante;241;143;0
+2026-11-23;Hugo Pires;Oeste;Linha Essencial;Loja;221;125;1
+2026-11-23;Ana Prado;Leste;Serviço de Instalação;Online;360;196;1
+2026-11-24;Elisa Rocha;Oeste;Assinatura Anual;Loja;1675;859;1
+2026-11-24;Gabi Torres;Oeste;Linha Plus;Online;412;266;0
+2026-11-24;Fábio Nunes;Leste;Linha Essencial;Online;172;90;0
+2026-11-24;Ana Prado;Centro;Linha Pro;Online;1034;634;0
+2026-11-24;Hugo Pires;Oeste;Assinatura Anual;Online;1424;692;0
+2026-11-24;Hugo Pires;Leste;Linha Plus;Loja;516;280;0
+2026-11-24;Hugo Pires;Norte;Linha Essencial;Telefone;176;98;1
+2026-11-24;Ana Prado;Leste;Linha Essencial;Representante;238;125;0
+2026-11-24;Hugo Pires;Leste;Linha Essencial;Loja;170;98;0
+2026-11-24;Diego Faria;Norte;Assinatura Anual;Loja;1244;791;0
+2026-11-24;Hugo Pires;Norte;Linha Plus;Loja;470;228;0
+2026-11-24;Diego Faria;Sul;Serviço de Instalação;Online;258;156;1
+2026-11-24;Carla Dias;Centro;Serviço de Instalação;Loja;361;177;0
+2026-11-24;Gabi Torres;Norte;Linha Essencial;Loja;238;116;1
+2026-11-24;Carla Dias;Sul;Linha Essencial;Loja;177;104;0
+2026-11-24;Gabi Torres;Sul;Serviço de Instalação;Online;260;117;1
+2026-11-24;Hugo Pires;Sul;Linha Pro;Loja;935;505;0
+2026-11-24;Fábio Nunes;Leste;Linha Essencial;Online;190;120;0
+2026-11-24;Ana Prado;Sul;Serviço de Instalação;Online;360;199;0
+2026-11-24;Elisa Rocha;Leste;Linha Plus;Online;538;269;0
+2026-11-24;Elisa Rocha;Centro;Linha Plus;Telefone;481;292;0
+2026-11-24;Carla Dias;Centro;Linha Plus;Loja;439;279;1
+2026-11-25;Fábio Nunes;Centro;Linha Plus;Online;493;309;1
+2026-11-25;Ana Prado;Centro;Assinatura Anual;Online;1239;622;0
+2026-11-25;Ana Prado;Oeste;Linha Essencial;Loja;256;153;0
+2026-11-25;Elisa Rocha;Centro;Linha Plus;Representante;550;285;1
+2026-11-25;Bruno Leal;Sul;Assinatura Anual;Loja;1696;925;0
+2026-11-25;Ana Prado;Centro;Linha Essencial;Loja;171;106;0
+2026-11-25;Elisa Rocha;Centro;Assinatura Anual;Telefone;1570;868;0
+2026-11-25;Carla Dias;Sul;Linha Pro;Online;1138;678;0
+2026-11-25;Diego Faria;Sul;Linha Plus;Online;444;249;0
+2026-11-25;Hugo Pires;Centro;Linha Essencial;Telefone;231;123;1
+2026-11-25;Bruno Leal;Leste;Linha Plus;Telefone;427;258;1
+2026-11-25;Ana Prado;Sul;Linha Pro;Loja;1259;626;0
+2026-11-25;Gabi Torres;Norte;Linha Pro;Representante;1182;688;0
+2026-11-25;Fábio Nunes;Leste;Linha Pro;Loja;980;605;0
+2026-11-25;Fábio Nunes;Norte;Serviço de Instalação;Representante;292;138;0
+2026-11-25;Ana Prado;Leste;Linha Pro;Telefone;1147;556;0
+2026-11-25;Carla Dias;Centro;Serviço de Instalação;Representante;383;182;0
+2026-11-25;Bruno Leal;Sul;Linha Essencial;Loja;176;100;1
+2026-11-25;Fábio Nunes;Sul;Linha Plus;Online;519;328;1
+2026-11-25;Gabi Torres;Centro;Serviço de Instalação;Representante;258;145;0
+2026-11-25;Bruno Leal;Leste;Serviço de Instalação;Online;324;168;0
+2026-11-26;Ana Prado;Leste;Assinatura Anual;Loja;1531;728;0
+2026-11-26;Carla Dias;Sul;Linha Essencial;Loja;244;151;0
+2026-11-26;Diego Faria;Sul;Linha Essencial;Representante;264;147;0
+2026-11-26;Carla Dias;Sul;Linha Essencial;Loja;181;93;1
+2026-11-26;Carla Dias;Leste;Linha Essencial;Online;222;125;1
+2026-11-26;Fábio Nunes;Sul;Serviço de Instalação;Telefone;336;195;0
+2026-11-26;Hugo Pires;Leste;Linha Plus;Online;432;258;1
+2026-11-26;Ana Prado;Sul;Linha Plus;Loja;479;244;0
+2026-11-26;Ana Prado;Leste;Linha Pro;Loja;1167;614;1
+2026-11-26;Bruno Leal;Leste;Assinatura Anual;Loja;1404;653;1
+2026-11-26;Ana Prado;Sul;Linha Essencial;Representante;207;98;0
+2026-11-26;Bruno Leal;Sul;Linha Plus;Loja;408;194;1
+2026-11-26;Carla Dias;Sul;Linha Plus;Online;602;288;0
+2026-11-26;Elisa Rocha;Sul;Linha Essencial;Online;230;132;1
+2026-11-26;Elisa Rocha;Centro;Assinatura Anual;Loja;1260;757;1
+2026-11-26;Hugo Pires;Norte;Linha Essencial;Representante;187;96;1
+2026-11-26;Bruno Leal;Leste;Linha Plus;Loja;407;211;0
+2026-11-26;Gabi Torres;Centro;Linha Pro;Representante;1298;648;0
+2026-11-26;Diego Faria;Sul;Linha Plus;Online;407;191;0
+2026-11-26;Diego Faria;Norte;Linha Plus;Loja;465;210;1
+2026-11-26;Carla Dias;Norte;Linha Plus;Telefone;398;229;0
+2026-11-27;Diego Faria;Sul;Linha Pro;Representante;843;386;0
+2026-11-27;Hugo Pires;Oeste;Serviço de Instalação;Representante;333;187;0
+2026-11-27;Bruno Leal;Norte;Linha Essencial;Loja;194;122;0
+2026-11-27;Carla Dias;Norte;Serviço de Instalação;Online;358;162;1
+2026-11-27;Carla Dias;Norte;Linha Plus;Loja;602;377;1
+2026-11-27;Bruno Leal;Sul;Assinatura Anual;Online;1358;851;0
+2026-11-27;Fábio Nunes;Leste;Linha Plus;Online;575;261;1
+2026-11-27;Hugo Pires;Norte;Assinatura Anual;Online;1511;863;1
+2026-11-27;Elisa Rocha;Leste;Linha Plus;Loja;540;249;0
+2026-11-27;Gabi Torres;Norte;Assinatura Anual;Representante;1766;799;1
+2026-11-27;Carla Dias;Sul;Linha Essencial;Representante;226;131;0
+2026-11-27;Bruno Leal;Centro;Serviço de Instalação;Representante;375;217;0
+2026-11-27;Fábio Nunes;Norte;Linha Essencial;Representante;170;99;1
+2026-11-27;Carla Dias;Centro;Linha Plus;Telefone;565;265;0
+2026-11-27;Gabi Torres;Sul;Linha Plus;Loja;386;213;0
+2026-11-27;Fábio Nunes;Leste;Linha Pro;Representante;1320;791;1
+2026-11-27;Bruno Leal;Norte;Linha Plus;Online;553;342;1
+2026-11-27;Ana Prado;Leste;Linha Essencial;Loja;196;108;1
+2026-11-27;Carla Dias;Oeste;Linha Essencial;Representante;171;82;1
+2026-11-27;Bruno Leal;Leste;Linha Plus;Telefone;395;209;0
+2026-11-27;Hugo Pires;Leste;Linha Plus;Online;573;367;1
+2026-11-27;Gabi Torres;Sul;Assinatura Anual;Representante;1166;612;1
+2026-11-28;Diego Faria;Norte;Linha Plus;Loja;523;257;0
+2026-11-28;Ana Prado;Sul;Linha Plus;Representante;544;298;1
+2026-11-28;Bruno Leal;Sul;Linha Essencial;Telefone;205;94;0
+2026-11-28;Carla Dias;Sul;Linha Essencial;Online;198;92;1
+2026-11-28;Hugo Pires;Oeste;Serviço de Instalação;Loja;327;164;1
+2026-11-28;Carla Dias;Oeste;Linha Plus;Loja;585;274;1
+2026-11-28;Carla Dias;Oeste;Linha Essencial;Loja;221;117;0
+2026-11-28;Ana Prado;Oeste;Serviço de Instalação;Online;241;147;0
+2026-11-28;Bruno Leal;Centro;Linha Plus;Online;403;203;0
+2026-11-28;Elisa Rocha;Centro;Linha Essencial;Online;194;102;0
+2026-11-28;Bruno Leal;Leste;Assinatura Anual;Loja;1370;635;0
+2026-11-28;Diego Faria;Sul;Linha Plus;Representante;416;259;0
+2026-11-28;Fábio Nunes;Sul;Linha Essencial;Loja;179;106;1
+2026-11-28;Gabi Torres;Norte;Linha Essencial;Loja;244;146;0
+2026-11-28;Ana Prado;Sul;Linha Plus;Representante;435;216;1
+2026-11-28;Gabi Torres;Oeste;Linha Pro;Online;1153;527;1
+2026-11-28;Carla Dias;Sul;Linha Pro;Online;1009;508;1
+2026-11-28;Hugo Pires;Norte;Serviço de Instalação;Loja;294;149;0
+2026-11-28;Diego Faria;Sul;Linha Pro;Loja;937;506;1
+2026-11-28;Carla Dias;Leste;Serviço de Instalação;Telefone;382;219;0
+2026-11-28;Elisa Rocha;Oeste;Linha Plus;Online;582;361;0
+2026-11-29;Diego Faria;Leste;Linha Plus;Telefone;399;212;0
+2026-11-29;Hugo Pires;Centro;Linha Essencial;Loja;249;144;0
+2026-11-29;Diego Faria;Leste;Linha Plus;Online;419;215;0
+2026-11-29;Hugo Pires;Centro;Serviço de Instalação;Loja;256;147;1
+2026-11-29;Ana Prado;Sul;Assinatura Anual;Online;1530;715;0
+2026-11-29;Hugo Pires;Centro;Linha Plus;Loja;437;266;0
+2026-11-29;Elisa Rocha;Sul;Serviço de Instalação;Online;348;186;1
+2026-11-29;Bruno Leal;Leste;Linha Plus;Loja;486;249;0
+2026-11-29;Carla Dias;Norte;Linha Essencial;Online;233;142;1
+2026-11-29;Bruno Leal;Oeste;Linha Pro;Loja;904;410;0
+2026-11-29;Hugo Pires;Centro;Linha Plus;Online;457;211;0
+2026-11-29;Fábio Nunes;Centro;Linha Plus;Loja;398;216;0
+2026-11-29;Diego Faria;Norte;Assinatura Anual;Online;1566;872;0
+2026-11-29;Elisa Rocha;Leste;Serviço de Instalação;Online;242;147;1
+2026-11-29;Hugo Pires;Centro;Linha Pro;Loja;999;556;1
+2026-11-29;Elisa Rocha;Centro;Linha Plus;Representante;520;250;0
+2026-11-29;Ana Prado;Leste;Linha Essencial;Representante;169;88;0
+2026-11-29;Ana Prado;Centro;Assinatura Anual;Online;1768;918;1
+2026-11-29;Bruno Leal;Norte;Assinatura Anual;Representante;1530;992;0
+2026-11-29;Diego Faria;Centro;Linha Plus;Loja;493;313;0
+2026-11-29;Hugo Pires;Leste;Linha Essencial;Representante;171;110;0
+2026-11-30;Carla Dias;Oeste;Serviço de Instalação;Loja;275;171;0
+2026-11-30;Gabi Torres;Sul;Serviço de Instalação;Online;327;149;1
+2026-11-30;Gabi Torres;Leste;Linha Essencial;Representante;230;120;0
+2026-11-30;Ana Prado;Sul;Assinatura Anual;Online;1248;617;1
+2026-11-30;Diego Faria;Norte;Linha Plus;Telefone;402;256;0
+2026-11-30;Gabi Torres;Centro;Linha Plus;Telefone;510;284;1
+2026-11-30;Carla Dias;Leste;Linha Essencial;Online;220;117;0
+2026-11-30;Diego Faria;Norte;Linha Plus;Loja;572;282;0
+2026-11-30;Carla Dias;Norte;Linha Essencial;Loja;260;118;0
+2026-11-30;Ana Prado;Leste;Linha Essencial;Telefone;167;88;0
+2026-11-30;Carla Dias;Sul;Linha Plus;Loja;601;365;0
+2026-11-30;Bruno Leal;Oeste;Assinatura Anual;Online;1399;650;0
+2026-11-30;Hugo Pires;Norte;Linha Plus;Online;434;218;0
+2026-11-30;Elisa Rocha;Norte;Linha Pro;Online;859;470;0
+2026-11-30;Gabi Torres;Oeste;Linha Essencial;Telefone;181;102;1
+2026-11-30;Ana Prado;Leste;Linha Pro;Loja;906;485;0
+2026-11-30;Elisa Rocha;Sul;Linha Essencial;Online;225;117;1
+2026-11-30;Ana Prado;Sul;Linha Essencial;Representante;174;110;0
+2026-11-30;Carla Dias;Oeste;Linha Pro;Telefone;1125;663;0
+2026-11-30;Ana Prado;Leste;Linha Pro;Loja;940;585;0
+2026-11-30;Diego Faria;Sul;Assinatura Anual;Representante;1466;931;0

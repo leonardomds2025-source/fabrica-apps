@@ -36,6 +36,10 @@ jobs:
           node --check fabrica/status.mjs
           node --check fabrica/dashboard/gerar.mjs
           node --check fabrica/dashboard/gerar2.mjs
+          node --check fabrica/dashboard/novo.mjs
+          node --check fabrica/dashboard/biblioteca.mjs
+          node --check fabrica/dashboard/sintetico.mjs
+          node fabrica/dashboard/biblioteca.mjs --sem-previas
           node --check site/js/fabrica.js
           node --check site/js/movimento.js
           node fabrica/catalogo.mjs

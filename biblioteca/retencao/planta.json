@@ -1,0 +1,215 @@
+{
+  "versao_motor": 2,
+  "tier": "demo",
+  "tema": "lm",
+  "app": {
+    "pasta": "retencao",
+    "nome": "Painel de Retenção",
+    "subtitulo": "Motivos de cancelamento, alavancas e equipes",
+    "id": "br.com.leonardomiguel.retencao",
+    "versao": "1.0.0"
+  },
+  "dados": {
+    "arquivo": "dados-demo.csv",
+    "separador": ";"
+  },
+  "campos": {
+    "data": {
+      "tipo": "data",
+      "rotulo": "Data de fechamento",
+      "obrigatorio": true,
+      "sinonimos": [
+        "data fechamento",
+        "data"
+      ]
+    },
+    "retido": {
+      "tipo": "flag",
+      "rotulo": "Retido",
+      "obrigatorio": true,
+      "sinonimos": [
+        "retido ?",
+        "retido"
+      ]
+    },
+    "linha": {
+      "tipo": "texto",
+      "rotulo": "Linha de negócio",
+      "publico": true
+    },
+    "regional": {
+      "tipo": "texto",
+      "rotulo": "Regional"
+    },
+    "motivo": {
+      "tipo": "texto",
+      "rotulo": "Motivo de cancelamento",
+      "publico": true,
+      "sinonimos": [
+        "motivo cancelamento"
+      ]
+    },
+    "como": {
+      "tipo": "texto",
+      "rotulo": "Alavanca de retenção",
+      "publico": true,
+      "sinonimos": [
+        "motivo retencao"
+      ]
+    },
+    "supervisor": {
+      "tipo": "texto",
+      "rotulo": "Supervisor"
+    },
+    "operador": {
+      "tipo": "texto",
+      "rotulo": "Operador",
+      "sinonimos": [
+        "usuario",
+        "atendente"
+      ]
+    }
+  },
+  "periodo": {
+    "campo": "data",
+    "grao": "dia"
+  },
+  "filtros": [
+    "linha",
+    "supervisor"
+  ],
+  "blocos": [
+    {
+      "tipo": "kpi",
+      "titulo": "Pedidos",
+      "metrica": "contagem",
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Retidos",
+      "metrica": "soma:retido",
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Cancelados",
+      "metrica": "contagem - soma:retido",
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Taxa de retenção",
+      "metrica": "taxa:retido",
+      "formato": "percentual",
+      "destaque": true,
+      "largura": 3
+    },
+    {
+      "tipo": "espelho",
+      "titulo": "Motivos de cancelamento",
+      "nota_titulo": "% retido × % cancelado",
+      "dimensao": "motivo",
+      "taxa": "taxa:retido",
+      "rotulos": [
+        "Retidos",
+        "Cancelados"
+      ],
+      "minimo": 30,
+      "largura": 8
+    },
+    {
+      "tipo": "barras_h",
+      "titulo": "Como retivemos",
+      "dimensao": "como",
+      "metrica": "contagem",
+      "onde": "retido=1",
+      "top": 3,
+      "largura": 4
+    },
+    {
+      "tipo": "serie",
+      "titulo": "Ritmo diário",
+      "series": [
+        {
+          "nome": "Retidos",
+          "metrica": "soma:retido"
+        },
+        {
+          "nome": "Cancelados",
+          "metrica": "contagem - soma:retido"
+        }
+      ],
+      "largura": 8
+    },
+    {
+      "tipo": "rosca",
+      "titulo": "Pedidos por linha",
+      "dimensao": "linha",
+      "metrica": "contagem",
+      "largura": 4
+    },
+    {
+      "tipo": "tabela",
+      "titulo": "Supervisores",
+      "dimensao": "supervisor",
+      "colunas": [
+        {
+          "nome": "Pedidos",
+          "metrica": "contagem"
+        },
+        {
+          "nome": "Retenção",
+          "metrica": "taxa:retido",
+          "formato": "percentual"
+        },
+        {
+          "nome": "Cancelados",
+          "metrica": "contagem - soma:retido"
+        }
+      ],
+      "largura": 6
+    },
+    {
+      "tipo": "tabela",
+      "titulo": "Operadores com maior retenção",
+      "dimensao": "operador",
+      "minimo": 30,
+      "top": 5,
+      "colunas": [
+        {
+          "nome": "Retenção",
+          "metrica": "taxa:retido",
+          "formato": "percentual"
+        },
+        {
+          "nome": "Pedidos",
+          "metrica": "contagem"
+        }
+      ],
+      "largura": 6
+    },
+    {
+      "tipo": "barras_h",
+      "titulo": "Retenção por regional",
+      "dimensao": "regional",
+      "metrica": "soma:retido",
+      "mostrar": "valor",
+      "top": 8,
+      "largura": 6
+    },
+    {
+      "tipo": "leitura",
+      "titulo": "Leitura do período",
+      "largura": 6
+    }
+  ],
+  "modelo": {
+    "id": "retencao",
+    "nome": "Retenção · Motivos e alavancas",
+    "modo": "padrao-lm",
+    "segmento": "Telecom, assinaturas e serviços recorrentes",
+    "descricao": "Pedidos de cancelamento, taxa de retenção, motivos em espelho, alavancas, ritmo diário, equipes e operadores."
+  },
+  "demo_dados": true
+}

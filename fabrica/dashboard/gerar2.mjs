@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Laboratório Leonardo Miguel — Estúdio de Dashboards, gerador v2.
-// Uso: node fabrica/dashboard/gerar2.mjs <pasta-em-dashboards> [--sem-vitrine]
+// Uso: node fabrica/dashboard/gerar2.mjs <pasta-em-dashboards | biblioteca/<modelo>> [--sem-vitrine] [--previa]
+//   --previa: grava só <pasta>/previa.html (tema e tier da planta), sem app e sem vitrine.
 // Lê dashboards/<pasta>/planta.json (versao_motor: 2) + dados (CSV, XLSX ou JSON compacto) e gera:
 //   apps/<app.pasta>/            painel oficial (tier demo ou premium, tema da planta)
 //   apps/<app.pasta>-vitrine/    versão vitrine: marca Leonardo Miguel, tier demo, dados descaracterizados
@@ -16,7 +17,7 @@ const XLSX = require(path.join(BIB, "vendor", "xlsx.full.min.js"));
 
 const [, , nome, ...flags] = process.argv;
 if (!nome) { console.error("Uso: gerar2.mjs <pasta-em-dashboards> [--sem-vitrine]"); process.exit(1); }
-const DIR = path.join(RAIZ, "dashboards", nome);
+const DIR = nome.includes("/") ? path.resolve(RAIZ, nome) : path.join(RAIZ, "dashboards", nome);
 const planta = JSON.parse(fs.readFileSync(path.join(DIR, "planta.json"), "utf8"));
 if (planta.versao_motor !== 2) throw new Error("planta.json precisa de versao_motor: 2");
 const CAMPOS = planta.campos, NOMES = Object.keys(CAMPOS);
@@ -112,7 +113,7 @@ function plantaPublica(p) {
   return q;
 }
 
-function montar(p, dados, destino) {
+function montar(p, dados, destino, arquivoPrevia) {
   const limpa = (f) => fs.readFileSync(path.join(RAIZ, "marca", f), "utf8").replace(/<\?xml[^>]*\?>/, "").trim();
   const lm = p.tema === "lm";
   const topo = lm ? limpa("logo-horizontal-negativo.svg") : p.tema === "cliente" ? `<b>${(p.cliente || "").replace(/</g, "&lt;")}</b>` : "";
@@ -130,6 +131,7 @@ function montar(p, dados, destino) {
     "/*__DADOS__*/null": json(dados),
   };
   for (const [k, v] of Object.entries(subs)) { if (!html.includes(k)) throw new Error(`Modelo sem ${k}`); html = html.split(k).join(v); }
+  if (arquivoPrevia) { fs.writeFileSync(arquivoPrevia, html); return `${path.relative(RAIZ, arquivoPrevia)} (${(html.length / 1024).toFixed(0)} KB, ${p.tier}, tema ${p.tema})`; }
   const saida = path.join(RAIZ, "apps", destino);
   fs.mkdirSync(saida, { recursive: true });
   fs.writeFileSync(path.join(saida, "index.html"), html);
@@ -152,6 +154,7 @@ for (const [campo, prefixo] of Object.entries(planta.dados.codificar || {})) {
     console.log(`ℹ Mapa de códigos de "${campo}" salvo FORA do repositório: ${destinoMapa}`);
   }
 }
+if (flags.includes("--previa")) { console.log(`✔ Prévia: ${montar(planta, base, null, path.join(DIR, "previa.html"))} · ${base.linhas.length} registros`); process.exit(0); }
 console.log(`✔ Oficial: ${montar(planta, base, planta.app.pasta)} · ${base.linhas.length} registros`);
 
 if (!flags.includes("--sem-vitrine") && planta.vitrine !== false) {

@@ -1,0 +1,153 @@
+{
+  "versao_motor": 2,
+  "modelo": {
+    "id": "painel-simples-atendimento",
+    "nome": "Painel simples · Atendimento",
+    "modo": "simples",
+    "segmento": "Atendimento ao cliente",
+    "descricao": "Volume, resolução, tempo médio e nota, por canal e assunto. Pronto em poucas horas."
+  },
+  "tier": "demo",
+  "tema": "lm",
+  "app": {
+    "pasta": "atendimento-simples",
+    "nome": "Painel de Atendimento",
+    "subtitulo": "Volume, resolução e satisfação",
+    "id": "br.com.leonardomiguel.atendimentosimples",
+    "versao": "1.0.0"
+  },
+  "dados": {
+    "arquivo": "dados-demo.csv",
+    "separador": ";"
+  },
+  "demo_dados": true,
+  "campos": {
+    "data": {
+      "tipo": "data",
+      "rotulo": "Data",
+      "obrigatorio": true
+    },
+    "canal": {
+      "tipo": "texto",
+      "rotulo": "Canal",
+      "publico": true
+    },
+    "assunto": {
+      "tipo": "texto",
+      "rotulo": "Assunto",
+      "publico": true,
+      "sinonimos": [
+        "motivo",
+        "categoria"
+      ]
+    },
+    "resolvido": {
+      "tipo": "flag",
+      "rotulo": "Resolvido",
+      "sinonimos": [
+        "status",
+        "solucionado"
+      ]
+    },
+    "tempo_min": {
+      "tipo": "numero",
+      "rotulo": "Tempo (min)",
+      "sinonimos": [
+        "tempo",
+        "duracao",
+        "tma"
+      ]
+    },
+    "nota": {
+      "tipo": "numero",
+      "rotulo": "Nota",
+      "sinonimos": [
+        "csat",
+        "avaliacao"
+      ]
+    },
+    "atendente": {
+      "tipo": "texto",
+      "rotulo": "Atendente"
+    }
+  },
+  "periodo": {
+    "campo": "data",
+    "grao": "mes"
+  },
+  "filtros": [
+    "canal"
+  ],
+  "blocos": [
+    {
+      "tipo": "kpi",
+      "titulo": "Atendimentos",
+      "metrica": "contagem",
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Resolvidos",
+      "metrica": "taxa:resolvido",
+      "formato": "percentual",
+      "destaque": true,
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Tempo médio (min)",
+      "metrica": "media:tempo_min",
+      "formato": "decimal",
+      "inverso": true,
+      "largura": 3
+    },
+    {
+      "tipo": "kpi",
+      "titulo": "Nota média",
+      "metrica": "media:nota",
+      "formato": "decimal",
+      "largura": 3
+    },
+    {
+      "tipo": "serie",
+      "titulo": "Atendimentos por mês",
+      "tipo_grafico": "barras",
+      "series": [
+        {
+          "nome": "Atendimentos",
+          "metrica": "contagem"
+        }
+      ],
+      "largura": 8
+    },
+    {
+      "tipo": "rosca",
+      "titulo": "Por canal",
+      "dimensao": "canal",
+      "metrica": "contagem",
+      "largura": 4
+    },
+    {
+      "tipo": "tabela",
+      "titulo": "Assuntos",
+      "dimensao": "assunto",
+      "colunas": [
+        {
+          "nome": "Volume",
+          "metrica": "contagem"
+        },
+        {
+          "nome": "Resolvidos",
+          "metrica": "taxa:resolvido",
+          "formato": "percentual"
+        },
+        {
+          "nome": "Tempo médio",
+          "metrica": "media:tempo_min",
+          "formato": "decimal"
+        }
+      ],
+      "largura": 12
+    }
+  ]
+}
