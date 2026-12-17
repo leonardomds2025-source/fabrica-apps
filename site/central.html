@@ -89,6 +89,47 @@
   footer img { height:28px; width:auto; display:block; }
   footer small { color:var(--ardosia); font-size:12px; }
 
+  /* Estúdio */
+  [hidden] { display:none !important; }
+  .estudio-topo { display:flex; gap:14px; justify-content:space-between; align-items:center; flex-wrap:wrap; margin-bottom:6px; }
+  .estudio-topo p { font-size:14px; color:var(--ardosia); max-width:620px; }
+  .estudio-acoes { display:flex; gap:8px; flex-wrap:wrap; }
+  button.sec { background:transparent; color:var(--indigo); box-shadow: inset 0 0 0 1.5px var(--indigo); }
+  dialog { border:0; border-radius:18px; padding:0; width:min(560px, 100% - 24px); max-height:calc(100dvh - 24px); background:var(--branco); color:var(--tinta); box-shadow:0 24px 60px rgba(20,23,46,.35); }
+  dialog::backdrop { background:rgba(20,23,46,.55); }
+  dialog[open] { animation: dlg-entra .22s cubic-bezier(.2,.8,.2,1); }
+  @keyframes dlg-entra { from { opacity:0; transform:translateY(12px) scale(.98); } }
+  dialog form, .dlg-corpo { padding:18px; display:grid; gap:12px; }
+  dialog header { display:flex; justify-content:space-between; align-items:center; }
+  dialog h3 { font-size:17px; color:var(--indigo); }
+  dialog .x { background:transparent; color:var(--ardosia); font-size:24px; line-height:1; padding:4px 10px; min-height:auto; }
+  dialog label { display:grid; gap:5px; font-size:13px; font-weight:600; color:var(--indigo); }
+  dialog input:not([type=file]):not([type=color]), dialog select, dialog textarea { font:inherit; font-weight:400; font-size:15px; color:var(--tinta); border:1px solid var(--linha); border-radius:10px; padding:10px 12px; background:var(--creme); width:100%; }
+  dialog input:focus, dialog select:focus, dialog textarea:focus { outline:2px solid var(--ardosia); outline-offset:1px; }
+  dialog input[type=color] { width:100%; height:42px; border:1px solid var(--linha); border-radius:10px; padding:4px; background:var(--creme); }
+  dialog footer { display:flex; justify-content:flex-end; gap:8px; margin-top:4px; }
+  dialog p { font-size:13px; color:var(--ardosia); }
+  .duas { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .campo-arq { display:grid; gap:5px; align-content:start; }
+  .rot-arq { font-size:13px; font-weight:600; color:var(--indigo); }
+  dialog label.btn-arq { display:inline-flex; justify-content:center; align-items:center; min-height:42px; border-radius:10px; border:1.5px dashed var(--nevoa); background:var(--creme); font-weight:600; cursor:pointer; }
+  dialog label.btn-arq:hover { border-color:var(--indigo); }
+  .oculto { position:absolute; opacity:0; width:1px; height:1px; pointer-events:none; }
+  .nome-arq { font-size:12px; color:var(--ardosia); overflow-wrap:anywhere; }
+  .arq { display:flex; flex-direction:column; gap:4px; font-weight:400; }
+  .arq input { font-size:12px; max-width:100%; }
+  .arq span { font-size:12px; color:var(--ardosia); }
+  .alvo { border:2px dashed var(--nevoa); border-radius:14px; min-height:150px; display:grid; place-items:center; text-align:center; padding:12px; cursor:pointer; position:relative; background:var(--creme); transition:border-color .2s, background .2s; }
+  .alvo:hover, .alvo:focus-visible, .alvo.arrastando { border-color:var(--indigo); background:#EFEBE2; outline:none; }
+  .alvo-txt { font-size:13px; color:var(--ardosia); }
+  .alvo.com-imagem .alvo-txt { display:none; }
+  #est-previa img { max-width:100%; max-height:220px; border-radius:8px; display:block; }
+  .est-msg { min-height:18px; font-size:13px; }
+  .est-msg.erro { color:var(--falha); } .est-msg.ok { color:var(--ok); font-weight:600; }
+  .passos { font-size:13px; color:var(--tinta); padding-left:20px; display:grid; gap:6px; }
+  .passos code { font-size:12px; background:var(--creme); padding:1px 5px; border-radius:4px; }
+  @media (max-width:520px) { .duas { grid-template-columns:1fr; } dialog footer button { flex:1; } }
+
   @media (max-width: 640px) {
     .tabela-apps thead { display:none; }
     .tabela-apps tr { display:grid; grid-template-columns:1fr auto; gap:6px 10px; padding:12px 0; border-bottom:1px solid var(--linha); }
@@ -129,6 +170,19 @@
       <thead><tr><th>App</th><th>Status</th><th>Versão</th><th>Entrega</th><th>Links</th></tr></thead>
       <tbody id="apps"><tr><td colspan="5" class="vazio">Carregando…</td></tr></tbody>
     </table>
+  </section>
+
+  <section id="estudio" aria-labelledby="t-estudio" data-revelar style="--i:5;grid-column:1/-1">
+    <h2 id="t-estudio">Estúdio de dashboards <small id="estudio-acesso-txt"></small></h2>
+    <div class="estudio-topo">
+      <p>Envie um print de referência (e, se quiser, a planilha). Ele entra na fila e vira um dashboard com a sua marca quando você pedir <b>“processa a fila”</b> no chat.</p>
+      <div class="estudio-acoes">
+        <button type="button" id="est-abrir">Enviar print</button>
+        <button type="button" class="sec" id="est-acesso">Acesso</button>
+        <button type="button" class="sec" id="fila-atualizar">Atualizar fila</button>
+      </div>
+    </div>
+    <div class="lista" id="fila-lista"></div>
   </section>
 
   <div class="grade2">
@@ -172,6 +226,45 @@
   </div>
 </main>
 
+<dialog id="dlg-estudio" aria-labelledby="dlg-estudio-t">
+  <form id="est-form" novalidate>
+    <header><h3 id="dlg-estudio-t">Novo dashboard a partir de print</h3><button type="button" class="x" data-fechar="dlg-estudio" aria-label="Fechar">×</button></header>
+    <div id="est-alvo" class="alvo" tabindex="0" role="button" aria-label="Escolher print">
+      <div id="est-previa"></div>
+      <span class="alvo-txt"><b>Toque para escolher o print</b><br>ou arraste e solte, ou cole (Ctrl+V)</span>
+    </div>
+    <input type="file" id="est-print" accept="image/*" hidden>
+    <label>Nome do dashboard<input id="est-nome" maxlength="60" placeholder="Ex.: Painel de Vendas da Loja"></label>
+    <div class="duas">
+      <label>Marca<select id="est-marca"><option value="leonardo-miguel">Leonardo Miguel</option><option value="cliente">Marca do cliente</option></select></label>
+      <div class="campo-arq"><span class="rot-arq">Planilha (opcional)</span><label class="btn-arq" for="est-csv">Escolher planilha</label><input type="file" id="est-csv" accept=".csv,.xlsx,.xls,text/csv" class="oculto"><span id="est-csv-nome" class="nome-arq">nenhuma (usa dados de demonstração)</span></div>
+    </div>
+    <div class="duas" id="est-cliente-campos" hidden>
+      <label>Nome do cliente<input id="est-cliente" maxlength="60"></label>
+      <label>Cor principal<input type="color" id="est-cor" value="#1F2550"></label>
+    </div>
+    <label>O que o dashboard precisa responder? (opcional)<textarea id="est-obs" rows="3" maxlength="600" placeholder="Ex.: acompanhar vendas por vendedor e meta do mês"></textarea></label>
+    <p id="est-msg" class="est-msg" role="status" aria-live="polite"></p>
+    <footer><button type="button" class="sec" data-fechar="dlg-estudio">Cancelar</button><button type="submit" id="est-enviar">Enviar para a fila</button></footer>
+  </form>
+</dialog>
+
+<dialog id="dlg-acesso" aria-labelledby="dlg-acesso-t">
+  <div class="dlg-corpo">
+    <header><h3 id="dlg-acesso-t">Acesso ao repositório</h3><button type="button" class="x" data-fechar="dlg-acesso" aria-label="Fechar">×</button></header>
+    <p>Para a Central enviar prints, ela usa uma chave do GitHub guardada <b>somente neste aparelho</b>. Ninguém mais vê, e ela não fica no código.</p>
+    <ol class="passos">
+      <li>No GitHub: <b>Settings → Developer settings → Fine-grained tokens → Generate new token</b>.</li>
+      <li>Repository access: <b>Only select repositories → fabrica-apps</b>.</li>
+      <li>Permissions: <b>Contents: Read and write</b>. Validade sugerida: 90 dias.</li>
+      <li>Copie a chave (começa com <code>github_pat_</code>) e cole abaixo.</li>
+    </ol>
+    <label>Chave<input type="password" id="acesso-token" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></label>
+    <p id="acesso-msg" class="est-msg" role="status" aria-live="polite"></p>
+    <footer><button type="button" class="sec" id="acesso-remover">Remover deste aparelho</button><button type="button" id="acesso-salvar">Salvar e testar</button></footer>
+  </div>
+</dialog>
+
 <footer>
   <div class="wrap">
     <img src="marca/assinatura-rodape-cor.svg" alt="Leo Miguel — Direção que gera evolução">
@@ -181,6 +274,7 @@
 
 <script src="js/movimento.js"></script>
 <script src="js/fabrica.js"></script>
+<script src="js/estudio.js"></script>
 <script>
 (function () {
   function $(id) { return document.getElementById(id); }

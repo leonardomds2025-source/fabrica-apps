@@ -18,6 +18,8 @@ Você opera a Fábrica de Apps de Leonardo Miguel: transforma painéis HTML auto
 7. Registrar ou atualizar a linha do app no Notion: página "Laboratório Leonardo Miguel" → banco "Catálogo de Apps" (data source `collection://43619099-9ae6-812c-9e48-000bf01a3e1d`), com Status, Versão, Plataformas, Identificador, Release e Publicado em.
 8. Entregar ao usuário os links do APK e do instalador.
 
+**Fila de dashboards:** quando o usuário disser "processa a fila", seguir `fila/README.md`: ler cada pedido pendente (print + objetivo + planilha), escrever a planta em `dashboards/<pasta>/planta.json`, gerar com `node fabrica/dashboard/gerar.mjs <pasta>`, fabricar e atualizar o status do pedido. O resultado é sempre original; o print serve só de referência de estrutura.
+
 **Marca (modo pessoal do manual Leo Miguel):** índigo #1F2550, tinta #14172E, creme #F7F5F0, ardósia #5D6690. Ícone oficial em `marca/icone-app-1024.png`, assinatura colorida no rodapé. Nada de dourado na logo, não recriar o selo.
 
 **Regras:**

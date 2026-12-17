@@ -2,6 +2,12 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [0.6.0] - 2026-12-16
+### Adicionado
+- Estúdio de dashboards na Central: enviar print (escolher, arrastar ou colar), planilha opcional, marca própria ou do cliente e objetivo; o pedido entra em `fila/`.
+- Fila com status (na fila, em produção, pronto, precisa de ajuste) visível na Central.
+- Acesso por chave do GitHub guardada só no aparelho, com teste de permissão.
+
 ## [0.5.0] - 2026-12-15
 ### Adicionado
 - App `estudio-3d` (Estúdio de Logo 3D) v1.0.0: vinhetas 3D offline com three.js, fontes e modelos da marca embutidos; modo sem marca para clientes.
