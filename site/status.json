@@ -1,11 +1,11 @@
 {
-  "estado": "sucesso",
-  "app": "painel-logistica",
-  "nome": "Painel Logística",
+  "estado": "fabricando",
+  "app": "retencao-em-foco",
+  "nome": "Retenção em foco",
   "versao": "1.0.0",
-  "build": 6,
-  "inicio": "2026-12-17T00:44:44.764Z",
-  "fim": "2026-12-17T00:49:19.229Z",
-  "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49944179226",
-  "atualizado_em": "2026-12-17T00:49:19.229Z"
+  "build": 7,
+  "inicio": "2026-12-17T02:03:21.867Z",
+  "fim": null,
+  "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49955879317",
+  "atualizado_em": "2026-12-17T02:03:21.867Z"
 }
