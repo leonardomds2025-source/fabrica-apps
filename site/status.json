@@ -1,11 +1,11 @@
 {
-  "estado": "sucesso",
-  "app": "estudio-3d",
-  "nome": "Estúdio de Logo 3D",
+  "estado": "fabricando",
+  "app": "painel-logistica",
+  "nome": "Painel Logística",
   "versao": "1.0.0",
-  "build": 5,
-  "inicio": "2026-12-16T01:44:47.012Z",
-  "fim": "2026-12-16T01:50:27.424Z",
-  "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49695413813",
-  "atualizado_em": "2026-12-16T01:50:27.424Z"
+  "build": 6,
+  "inicio": "2026-12-17T00:44:44.764Z",
+  "fim": null,
+  "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49944179226",
+  "atualizado_em": "2026-12-17T00:44:44.764Z"
 }
