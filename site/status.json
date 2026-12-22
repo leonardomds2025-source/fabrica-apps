@@ -1,11 +1,11 @@
 {
-  "estado": "fabricando",
+  "estado": "sucesso",
   "app": "meu-espaco",
   "nome": "Meu Espaço",
   "versao": "1.0.0",
   "build": 9,
   "inicio": "2026-12-22T22:14:22.392Z",
-  "fim": null,
+  "fim": "2026-12-22T22:16:13.410Z",
   "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/51183737793",
-  "atualizado_em": "2026-12-22T22:14:22.392Z"
+  "atualizado_em": "2026-12-22T22:16:13.410Z"
 }
