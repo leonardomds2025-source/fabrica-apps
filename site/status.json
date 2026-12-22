@@ -1,11 +1,11 @@
 {
-  "estado": "sucesso",
-  "app": "retencao-em-foco",
-  "nome": "Retenção em foco",
+  "estado": "fabricando",
+  "app": "meu-espaco",
+  "nome": "Meu Espaço",
   "versao": "1.0.0",
-  "build": 8,
-  "inicio": "2026-12-17T02:05:14.224Z",
-  "fim": "2026-12-17T02:11:35.209Z",
-  "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49956225340",
-  "atualizado_em": "2026-12-17T02:11:35.209Z"
+  "build": 9,
+  "inicio": "2026-12-22T22:14:22.392Z",
+  "fim": null,
+  "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/51183737793",
+  "atualizado_em": "2026-12-22T22:14:22.392Z"
 }
