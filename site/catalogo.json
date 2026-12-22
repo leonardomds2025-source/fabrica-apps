@@ -1,7 +1,7 @@
 {
   "laboratorio": "Laboratório Leonardo Miguel",
   "repositorio": "leonardomds2025-source/fabrica-apps",
-  "gerado_em": "2026-12-17T02:11:25.320Z",
+  "gerado_em": "2026-12-22T22:15:56.197Z",
   "apps": [
     {
       "pasta": "estudio-3d",
@@ -62,6 +62,51 @@
       }
     },
     {
+      "pasta": "logistica-demo",
+      "nome": "Painel Logística",
+      "descricao": "Entregas, fretes e transportadoras",
+      "versao": "1.0.0",
+      "cor": "#1F2550",
+      "icone": "icones/logistica-demo.png",
+      "status": "em preparo",
+      "publicado_em": null,
+      "versao_publicada": null,
+      "release": null,
+      "downloads": {}
+    },
+    {
+      "pasta": "logistica-demo-vitrine",
+      "nome": "Painel Logística",
+      "descricao": "Modelo de vitrine do Estúdio de Dashboards",
+      "versao": "1.0.0",
+      "cor": "#1F2550",
+      "icone": "icones/logistica-demo-vitrine.png",
+      "status": "em preparo",
+      "publicado_em": null,
+      "versao_publicada": null,
+      "release": null,
+      "downloads": {}
+    },
+    {
+      "pasta": "meu-espaco",
+      "nome": "Meu Espaço",
+      "descricao": "Refúgio mental pessoal: conversas com IA, mural de investigação, UAP, espiritual e ferramentas",
+      "versao": "1.0.0",
+      "cor": "#1F2550",
+      "icone": "icones/meu-espaco.png",
+      "status": "publicado",
+      "publicado_em": "2026-12-22T22:15:55Z",
+      "versao_publicada": "1.0.0",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/meu-espaco-v1.0.0-b9",
+      "downloads": {
+        "android": {
+          "arquivo": "meu-espaco-1.0.0-android.apk",
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/meu-espaco-v1.0.0-b9/meu-espaco-1.0.0-android.apk",
+          "mb": 6.1
+        }
+      }
+    },
+    {
       "pasta": "painel-logistica",
       "nome": "Painel Logística",
       "descricao": "Piloto print → dashboard: logística e transportes",
@@ -118,9 +163,49 @@
           "mb": 1.7
         }
       }
+    },
+    {
+      "pasta": "retencao-premium",
+      "nome": "Retenção em foco",
+      "descricao": "Motivos de cancelamento, alavancas e equipes",
+      "versao": "1.0.0",
+      "cor": "#12141C",
+      "icone": "icones/retencao-premium.png",
+      "status": "em preparo",
+      "publicado_em": null,
+      "versao_publicada": null,
+      "release": null,
+      "downloads": {}
+    },
+    {
+      "pasta": "retencao-premium-vitrine",
+      "nome": "Painel de Retenção",
+      "descricao": "Modelo de vitrine do Estúdio de Dashboards",
+      "versao": "1.0.0",
+      "cor": "#1F2550",
+      "icone": "icones/retencao-premium-vitrine.png",
+      "status": "em preparo",
+      "publicado_em": null,
+      "versao_publicada": null,
+      "release": null,
+      "downloads": {}
     }
   ],
   "historico": [
+    {
+      "app": "meu-espaco",
+      "versao": "1.0.0",
+      "build": 9,
+      "publicado_em": "2026-12-22T22:15:55Z",
+      "release": "https://github.com/leonardomds2025-source/fabrica-apps/releases/tag/meu-espaco-v1.0.0-b9",
+      "arquivos": [
+        {
+          "nome": "meu-espaco-1.0.0-android.apk",
+          "mb": 6.1,
+          "url": "https://github.com/leonardomds2025-source/fabrica-apps/releases/download/meu-espaco-v1.0.0-b9/meu-espaco-1.0.0-android.apk"
+        }
+      ]
+    },
     {
       "app": "retencao-em-foco",
       "versao": "1.0.0",
@@ -268,11 +353,19 @@
   ],
   "esteira": [
     {
+      "numero": 9,
+      "status": "completed",
+      "resultado": "success",
+      "inicio": "2026-12-22T22:14:12Z",
+      "fim": "2026-12-22T22:15:56.555Z",
+      "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/51183737793"
+    },
+    {
       "numero": 8,
       "status": "completed",
       "resultado": "success",
       "inicio": "2026-12-17T02:05:08Z",
-      "fim": "2026-12-17T02:11:25.641Z",
+      "fim": "2026-12-17T02:11:39Z",
       "url": "https://github.com/leonardomds2025-source/fabrica-apps/actions/runs/49956225340"
     },
     {
