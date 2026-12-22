@@ -1,0 +1,10 @@
+{
+  "nome": "Meu Espaço",
+  "id": "br.com.leonardomiguel.meuespaco",
+  "versao": "1.0.0",
+  "cor": "#1F2550",
+  "entrada": "index.html",
+  "descricao": "Refúgio mental pessoal: conversas com IA, mural de investigação, UAP, espiritual e ferramentas",
+  "autor": "Leonardo Miguel",
+  "janela": { "largura": 1280, "altura": 800 }
+}

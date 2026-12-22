@@ -2,6 +2,10 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [Não lançado] - 2026-12-22
+### Adicionado
+- App `apps/meu-espaco` (Meu Espaço v1.0.0, Android): refúgio mental pessoal com bibliotecas (jsPDF 4.2.1, Leaflet 1.9.4, Astronomy Engine 2.1.19) e fontes (Sora, Inter via Fontsource) embutidas em `vendor/` e `fonts/` para uso offline.
+
 ## [0.9.0] - 2026-12-17
 ### Adicionado
 - Biblioteca de modelos (`biblioteca/`): Padrão Leonardo Miguel · Vendas, Painel simples · Atendimento, Logística e Retenção, cada um com planta, base fictícia e prévia.
