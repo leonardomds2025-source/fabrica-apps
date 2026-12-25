@@ -2,6 +2,10 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [Não lançado] - 2026-12-25
+### Segurança
+- Removidos do repositório e do histórico os painéis e bases derivados de dados de operação de terceiros.
+
 ## [Não lançado] - 2026-12-22
 ### Adicionado
 - App `apps/meu-espaco` (Meu Espaço v1.0.0, Android): refúgio mental pessoal com bibliotecas (jsPDF 4.2.1, Leaflet 1.9.4, Astronomy Engine 2.1.19) e fontes (Sora, Inter via Fontsource) embutidas em `vendor/` e `fonts/` para uso offline.
@@ -23,7 +27,7 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 - Demo: selo e marca-d'água "Demonstração", sem importação nem exportação.
 - `fabrica/dashboard/gerar2.mjs`: lê planta v2 + CSV/XLSX/JSON, codifica campos (ex.: operador → OP-xx, mapa salvo fora do repositório) e gera em paralelo a versão vitrine (marca LM, rótulos genéricos, amostra de 60–85% das linhas, números e flags alterados, termos da empresa trocados).
 - Página `site/modelos.html` e publicação automática dos modelos de vitrine em `/modelos/`.
-- Plantas `dashboards/logistica-v2` (demo) e `dashboards/retencao-v2` (premium, CLT); apps `logistica-demo`, `retencao-premium` e suas vitrines.
+- Planta `dashboards/logistica-v2` (demo); app `logistica-demo` e sua vitrine.
 ### Segurança
 - Bases originais ficam em `dashboards/*/privado/` (ignorado pelo Git); a planta embutida no painel não leva caminhos, filtros de origem nem trocas da vitrine.
 
@@ -32,7 +36,6 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 - Biblioteca de modelos de dashboard (`fabrica/dashboard/modelos/`); o gerador aceita `planta.modelo`, dados em JSON e modo de marca CLT.
 - Modelo `retencao`: medidores, motivos em espelho (% retido × % cancelado), alavancas, ritmo diário, linha de negócio, supervisores, regionais, operadores codificados, leitura automática; filtros por linha e supervisor.
 - `dashboards/retencao/preparar_dados.py`: anonimiza a exportação (remove cliente, CPF, telefone, protocolo; operadores viram OP-xx).
-- App `retencao-em-foco` 1.0.0 (pedido da fila).
 ### Segurança
 - Planilhas com dados pessoais removidas do histórico do repositório.
 
